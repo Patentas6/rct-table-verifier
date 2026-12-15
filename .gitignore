@@ -1,0 +1,25 @@
+# Environments & caches
+.venv*/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Workspace internals & local tooling
+.agents/
+.licenses/
+sanity_test/
+app/
+
+# Raw bulk caches (re-downloadable via Europe PMC / OpenAlex / ClinicalTrials.gov)
+corpus/pdfs/
+corpus/xml/
+corpus/trials/
+corpus/europepmc_search*.json
+corpus/alzheimers_rct_dataset.json
+
+# Private human-review outreach drafts (never commit personal correspondence templates publicly)
+corpus/author_outreach_drafts.md
+corpus/top_outreach_ready.md

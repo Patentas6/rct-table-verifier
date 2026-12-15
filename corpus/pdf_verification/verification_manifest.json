@@ -1,0 +1,109 @@
+[
+  {
+    "pmcid": "PMC13006054",
+    "table_idx": 0,
+    "doi": "10.1093/geroni/igaf145",
+    "status": "gated",
+    "png": null
+  },
+  {
+    "pmcid": "PMC12556587",
+    "table_idx": 0,
+    "doi": "10.1002/alz.70727",
+    "status": "cached",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC12556587_table1.png"
+  },
+  {
+    "pmcid": "PMC12231701",
+    "table_idx": 0,
+    "doi": "10.1186/s13195-025-01791-x",
+    "status": "gated",
+    "png": null
+  },
+  {
+    "pmcid": "PMC10598907",
+    "table_idx": 0,
+    "doi": "10.1186/s12877-023-04342-x",
+    "status": "cached",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC10598907_table1.png"
+  },
+  {
+    "pmcid": "PMC7489025",
+    "table_idx": 0,
+    "doi": "10.1186/s13195-020-00678-3",
+    "status": "cached",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC7489025_table1.png"
+  },
+  {
+    "pmcid": "PMC9486160",
+    "table_idx": 0,
+    "doi": "10.3389/fmed.2022.951889",
+    "status": "cached",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC9486160_table1.png"
+  },
+  {
+    "pmcid": "PMC9486160",
+    "table_idx": 2,
+    "doi": "10.3389/fmed.2022.951889",
+    "status": "cached",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC9486160_table3.png"
+  },
+  {
+    "pmcid": "PMC10976912",
+    "table_idx": 0,
+    "doi": "10.1093/geroni/igae020",
+    "status": "gated",
+    "png": null
+  },
+  {
+    "pmcid": "PMC9972756",
+    "table_idx": 0,
+    "doi": "10.1186/s13195-023-01169-x",
+    "status": "cached",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC9972756_table1.png"
+  },
+  {
+    "pmcid": "PMC8527762",
+    "table_idx": 0,
+    "doi": "10.1186/s12877-021-02511-4",
+    "status": "gated",
+    "png": null
+  },
+  {
+    "pmcid": "PMC10239917",
+    "table_idx": 2,
+    "doi": "10.3389/fnagi.2023.1167616",
+    "status": "cached",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC10239917_table3.png"
+  },
+  {
+    "pmcid": "PMC9979490",
+    "table_idx": 3,
+    "doi": "10.1186/s12877-023-03815-3",
+    "status": "cached",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC9979490_table4.png"
+  },
+  {
+    "pmcid": "PMC9433972",
+    "table_idx": 0,
+    "doi": "10.3389/fpsyt.2022.949393",
+    "status": "cached",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC9433972_table1.png"
+  },
+  {
+    "pmcid": "PMC4431827",
+    "table_idx": 0,
+    "doi": "10.1371/journal.pone.0126102",
+    "page": 9,
+    "status": "rendered",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC4431827_table1.png"
+  },
+  {
+    "pmcid": "PMC11674981",
+    "table_idx": -1,
+    "doi": "10.3390/brainsci14121260",
+    "page": 1,
+    "status": "rendered",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC11674981_inline.png"
+  }
+]

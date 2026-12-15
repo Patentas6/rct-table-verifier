@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rct-table-verifier"
+version = "0.1.0"
+description = "Deterministic, zero-LLM verification engine for clinical trial JATS XML tables and ClinicalTrials.gov alignment."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Nikolas Panagiotou" }]
+keywords = ["clinical-trials", "meta-research", "biostatistics", "reproducibility", "statcheck", "alzheimers"]
+dependencies = [
+    "lxml>=5.0",
+    "pandas>=2.0",
+    "pillow>=10.0",
+    "pypdfium2>=4.0",
+    "scipy>=1.11",
+]
+
+[project.scripts]
+rct-verify = "engine.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["engine*"]
