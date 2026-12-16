@@ -19,10 +19,10 @@ Across three complete, non-overlapping Europe PMC `CC-BY`/`CC0` RCT cohorts (**`
 | **Parkinson's Disease (`2015–2026`)** | `84` (`266` tables) | **`13 / 84` (`15.5%`)** (`4/4` top verified) | `73 / 84` (`86.9%`) | [verified_findings.md](corpus_parkinsons/verified_findings.md) · [Audit Report](corpus_parkinsons/parkinsons_rct_audit_report.md) |
 | **Cross-Medicine `Phase 3` (`2024–2026`)** | `73` (`229` tables) | **`7 / 73` (`9.6%`)** (`5/5` top verified) | `45 / 73` (`61.6%`) | [verified_findings.md](corpus_phase3/verified_findings.md) · [Audit Report](corpus_phase3/phase3_rct_audit_report.md) |
 
-- **Unit Tests:** **`20 / 20` passing** (including `.docx`/`.xlsx`/HTML pre-submission QC reports, Carlisle–Stouffer, GRIMMER, copy-paste duplication, and cross-specialty regressions).
+- **Unit Tests:** **`22 / 22` passing** (including offline desktop app & Excel workbook export, `.docx`/`.xlsx`/HTML pre-submission QC reports, Carlisle–Stouffer, GRIMMER, copy-paste duplication, and cross-specialty regressions).
 - **Weekly Watchdog:** Automated weekly scanner ([engine/watchdog.py](engine/watchdog.py) + [.github/workflows/weekly_watchdog.yml](.github/workflows/weekly_watchdog.yml)) for newly published Europe PMC `CC-BY` RCTs.
 
-See the full write-up in [corpus/preprint_meta_research_note.md](corpus/preprint_meta_research_note.md) and visual PDF/PMC evidence across [corpus/pdf_verification/](corpus/pdf_verification/) and [corpus_parkinsons/pdf_verification/](corpus_parkinsons/pdf_verification/).
+See the upgraded **`279`-trial** write-up in [corpus/preprint_meta_research_note.md](corpus/preprint_meta_research_note.md) and visual PDF/PMC evidence across [corpus/pdf_verification/](corpus/pdf_verification/) and [corpus_parkinsons/pdf_verification/](corpus_parkinsons/pdf_verification/).
 
 ---
 
@@ -42,7 +42,14 @@ pip install -e .
 python -m unittest discover -s engine/tests -v
 ```
 
-### 3. Pre-Submission QC on Word (`.docx`), Excel (`.xlsx`), or JATS `.xml`
+### 3. 1-Click Offline Desktop App & Verified Excel Export (No Terminal)
+Double-click **[Launch_RCT_Verifier.bat](Launch_RCT_Verifier.bat)** on Windows (or drag and drop a `.docx`, `.xlsx`, or `.xml` file onto it), or launch from Python on any OS:
+```bash
+python -m engine.desktop_app
+```
+Inside the desktop window (**100% offline · uses no AI · zero data leaves your PC**), choose any Word or Excel trial table file to inspect flagged cells immediately, open a visual HTML QC report, or export a multi-sheet `.xlsx` workbook ([engine/export_tables.py](engine/export_tables.py)) containing `QC_Summary` plus color-highlighted `Table_N` worksheets (`export_verified_workbook`).
+
+### 4. CLI Pre-Submission QC on Word (`.docx`), Excel (`.xlsx`), or JATS `.xml`
 All checks run **100% locally and offline** (never uploading confidential unpublished manuscripts):
 ```bash
 # Check an unpublished Word manuscript and generate an offline HTML QC report
