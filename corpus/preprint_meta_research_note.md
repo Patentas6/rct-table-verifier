@@ -2,7 +2,7 @@
 
 **Author:** Nikolas Panagiotou  
 **Date:** December 2026  
-**Code & Data Status:** Complete `2015–2026` Europe PMC `CC-BY`/`CC0` open-access RCT pool (`122` validated papers, `415` tables, `114` unique ClinicalTrials.gov trials); `100%` human visually verified `HARD_ERROR` subset (`14/14` papers).
+**Code & Data Status:** Complete `2015–2026` Europe PMC `CC-BY`/`CC0` open-access RCT pool (`122` validated papers, `415` tables, `114` unique ClinicalTrials.gov trials); `100%` human visually verified `HARD_ERROR` subset (`15/15` papers).
 
 ---
 
@@ -12,9 +12,9 @@
 
 **Methods:** We screened the entire `2015–2026` Europe PMC open-access subset under commercially permissive licenses (`CC-BY` / `CC0`) for completed Alzheimer's disease and dementia randomized controlled trials (RCTs) containing structured JATS XML tables and linked `NCT` identifiers. We applied an 18-rule deterministic Python/SciPy verification engine (`±0.5` unit-in-last-place rounding bounds; Student/Welch, Pearson/Yates/Fisher, and Normal/t_10 test envelopes; Law of Total Variance; Altman–Bland CI-implied *p*-values; physiological bounds; `statcheck`; and ClinicalTrials.gov API v2 cross-checks). Every flagged `HARD_ERROR` was visually inspected verbatim against its published PDF or live PubMed Central HTML rendering.
 
-**Results:** Of `229` screened `2015–2026` `CC-BY`/`CC0` candidates, `122` validated completed RCT results papers (`415` JATS XML tables; `114` unique ClinicalTrials.gov records) met full inclusion criteria (`121` `CC-BY`/`CC-BY 4.0`, `1` `CC0 1.0`). Across `122` papers, deterministic auditing identified **`37` `HARD_ERROR` findings in `14` papers (`11.5%`)**, all **`14/14` (`100%`) confirmed verbatim in published PDFs or PubMed Central renderings** (swapped blood-pressure rows, transposed patient/caregiver `Total` blocks, shifted `Intervention` vs. `Total` columns, numerator `n > N` overflows, inverted `min–max` bounds, missing digits in percentages, mismatched 2×2 *p*-values, and ANOVA/`χ²` test-label swaps). Additionally, **`92/122` papers (`75.4%`)** exhibited ClinicalTrials.gov alignment flags, including **`63` trials** marked `COMPLETED` (>12 months past completion) without posted registry results, **`15` trials** still listed as `UNKNOWN` status, and **`38` papers** with `>25%` enrollment-count discrepancies.
+**Results:** Of `229` screened `2015–2026` `CC-BY`/`CC0` candidates, `122` validated completed RCT results papers (`415` JATS XML tables; `114` unique ClinicalTrials.gov records) met full inclusion criteria (`121` `CC-BY`/`CC-BY 4.0`, `1` `CC0 1.0`). Across `122` papers, deterministic auditing identified **`38` `HARD_ERROR` findings in `15` papers (`12.3%`)**, all **`15/15` (`100%`) confirmed verbatim in published PDFs or PubMed Central renderings** (swapped blood-pressure rows, transposed patient/caregiver `Total` blocks, shifted `Intervention` vs. `Total` columns, numerator `n > N` overflows, inverted `min–max` bounds, mixed Total SD vs. subgroup SEs, missing digits in percentages, mismatched 2×2 *p*-values, and ANOVA/`χ²` test-label swaps). Additionally, **`92/122` papers (`75.4%`)** exhibited ClinicalTrials.gov alignment flags, including **`63` trials** marked `COMPLETED` (>12 months past completion) without posted registry results, **`15` trials** still listed as `UNKNOWN` status, and **`38` papers** with `>25%` enrollment-count discrepancies.
 
-**Conclusions:** Fully deterministic table auditing paired with visual verification detects concrete, correctable reporting errors in `11.5%` of open-access Alzheimer's & dementia RCT publications and surfaces widespread ClinicalTrials.gov reporting gaps (`75.4%`) with zero LLM inference in the checking pipeline.
+**Conclusions:** Fully deterministic table auditing paired with visual verification detects concrete, correctable reporting errors in `12.3%` of open-access Alzheimer's & dementia RCT publications and surfaces widespread ClinicalTrials.gov reporting gaps (`75.4%`) with zero LLM inference in the checking pipeline.
 
 ---
 
@@ -52,14 +52,14 @@ The verification pipeline (`engine/`) executes purely deterministic rules across
 - **Registry Alignment:** ClinicalTrials.gov API v2 cross-checks (`>12` months past completion without posted results, `UNKNOWN` overall status despite published RCT results, and `>25%` enrollment-count mismatch).
 
 ### 2.3 Visual Verification & AI-Assisted Development Disclosure
-Every `HARD_ERROR` paper was independently verified by human visual inspection of either its CPU-rendered published PDF (`pypdfium2`, `10` papers) or live open-access PubMed Central HTML rendering (`4` papers where OpenAlex hosted PDF retrieval required an API key). Software development of the deterministic Python codebase was AI-assisted; however, **zero LLMs or generative models execute inside the verification engine**, and **zero findings are reported without deterministic mathematical proof and verbatim visual confirmation**.
+Every `HARD_ERROR` paper was independently verified by human visual inspection of either its CPU-rendered published PDF (`pypdfium2`, `10` papers) or live open-access PubMed Central HTML rendering (`5` papers where OpenAlex hosted PDF retrieval required an API key). Software development of the deterministic Python codebase was AI-assisted; however, **zero LLMs or generative models execute inside the verification engine**, and **zero findings are reported without deterministic mathematical proof and verbatim visual confirmation**.
 
 ---
 
 ## 3. Results
 
-### 3.1 Table & Statistical `HARD_ERROR` Prevalence (`14/122` Papers; `11.5%`)
-After 5 iterative calibration passes against raw JATS XML, the engine flagged **`37` `HARD_ERROR` findings across `14/122` papers (`11.5%`)**, with **`14/14` papers (`100%` of audited `HARD_ERROR`s)** visually confirmed verbatim on the published pages:
+### 3.1 Table & Statistical `HARD_ERROR` Prevalence (`15/122` Papers; `12.3%`)
+After 6 iterative calibration passes against raw JATS XML, the engine flagged **`38` `HARD_ERROR` findings across `15/122` papers (`12.3%`)**, with **`15/15` papers (`100%` of audited `HARD_ERROR`s)** visually confirmed verbatim on the published pages:
 
 | Check Rule (`HARD_ERROR`) | Flag Count | Distinct Patterns Observed |
 | :--- | ---: | :--- |
@@ -70,9 +70,10 @@ After 5 iterative calibration passes against raw JATS XML, the engine flagged **
 | `n_gt_N` | `3` | Group numerator (`405, 221, 184`) exceeding header denominator (`391, 213, 178`) across all 3 columns (`PMC12556587`) |
 | `sbp_dbp_inverted` | `3` | Systolic BP (`76.0–78.0 mmHg`) and Diastolic BP (`124.0–126.0 mmHg`) rows swapped across all 3 arms (`PMC7489025`) |
 | `min_max_inverted` | `1` | Inverted min–max range printed as `4 ± 5 (12–0)` (`PMC10598907`) |
-| **Total Verified `HARD_ERROR`s** | **`37`** | **Across `14/122` papers (`415` tables)** |
+| `total_sd_impossible` | `1` | Pooled Total SD (`10.3 ± 3.3`) mixed with subgroup SEs (`8.6 ± 0.4`, `11.0 ± 0.2`) violating the Law of Total Variance (`PMC8442311`) |
+| **Total Verified `HARD_ERROR`s** | **`38`** | **Across `15/122` papers (`415` tables)** |
 
-Additionally, `269` `SOFT_CHECK` items (`152` minor `%` rounding variances `0.1–1.0 pp`, `95` plausible missing-data `%` shifts, `10` minor 2×2 and `7` minor *t*-test *p*-value variances, `2` `grim_integer_scale`, `2` `total_sd_mismatch_minor`, `1` `total_weighted_mean_mismatch`) and `2` `OCR_WARNING` items (`1` comma decimal, `1` garbled number) were cataloged without elevating them to hard errors.
+Additionally, `270` `SOFT_CHECK` items (`152` minor `%` rounding variances `0.1–1.0 pp`, `95` plausible missing-data `%` shifts, `10` minor 2×2 and `7` minor *t*-test *p*-value variances, `3` `total_sd_mismatch_minor`, `2` `grim_integer_scale`, `1` `total_weighted_mean_mismatch`) and `2` `OCR_WARNING` items (`1` comma decimal, `1` garbled number) were cataloged without elevating them to hard errors.
 
 ### 3.2 ClinicalTrials.gov Compliance & Alignment (`92/122` Papers; `75.4%`)
 Across `122` published RCTs linked to `114` unique `NCT` records, **`92/122` papers (`75.4%`)** had `116` total registry alignment flags:
@@ -97,7 +98,7 @@ By separating **deterministic hard bounds** from **missing-data/adjustment soft 
 ## 5. Data & Code Availability and Source Attributions
 
 - Verified findings summary: [verified_findings.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/verified_findings.md)
-- Human-review-only outreach drafts (`14` papers): [author_outreach_drafts.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/author_outreach_drafts.md)
+- Human-review-only outreach drafts (`15` papers): [author_outreach_drafts.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/author_outreach_drafts.md)
 - Full audit report & dataset: [alzheimers_rct_audit_report.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/alzheimers_rct_audit_report.md), [alzheimers_rct_summary.csv](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/alzheimers_rct_summary.csv)
 - License & data source compliance review: [DATA_LICENSES_AND_TERMS.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/DATA_LICENSES_AND_TERMS.md)
 

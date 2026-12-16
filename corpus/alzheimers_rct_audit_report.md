@@ -1,9 +1,9 @@
 # Alzheimer's & Dementia CC-BY RCT Audit Report
 
 - **Corpus Size:** 122 completed `CC-BY`/`CC0` RCT results papers (415 extracted JATS XML tables)
-- **Papers with `>= 1` HARD_ERROR:** 14/122
+- **Papers with `>= 1` HARD_ERROR:** 15/122
 - **Papers with `>= 1` REGISTRY_FLAG:** 92/122
-- **Severity Totals:** {'REGISTRY_FLAG': 116, 'SOFT_CHECK': 269, 'HARD_ERROR': 37, 'OCR_WARNING': 2}
+- **Severity Totals:** {'REGISTRY_FLAG': 116, 'SOFT_CHECK': 270, 'HARD_ERROR': 38, 'OCR_WARNING': 2}
 
 ## Breakdown by Check Rule
 
@@ -16,6 +16,7 @@
 | HARD_ERROR | `n_gt_N` | 3 |
 | HARD_ERROR | `sbp_dbp_inverted` | 3 |
 | HARD_ERROR | `min_max_inverted` | 1 |
+| HARD_ERROR | `total_sd_impossible` | 1 |
 | OCR_WARNING | `comma_decimal_notation` | 1 |
 | OCR_WARNING | `garbled_or_rotated_number` | 1 |
 | REGISTRY_FLAG | `completed_without_posted_results` | 63 |
@@ -25,7 +26,7 @@
 | SOFT_CHECK | `possible_missing_data_or_pct_mismatch` | 95 |
 | SOFT_CHECK | `pvalue_from_2x2_mismatch_minor` | 10 |
 | SOFT_CHECK | `pvalue_from_mean_sd_mismatch_minor` | 7 |
-| SOFT_CHECK | `total_sd_mismatch_minor` | 2 |
+| SOFT_CHECK | `total_sd_mismatch_minor` | 3 |
 | SOFT_CHECK | `grim_integer_scale` | 2 |
 | SOFT_CHECK | `total_weighted_mean_mismatch` | 1 |
 
@@ -81,6 +82,9 @@
 - **PMC8527762** ([EuropePMC](https://europepmc.org/article/PMC/PMC8527762) | `NCT01892579`) — **Table 1** | row=`≤High school` | col=`Total(n = 250)` | cell=`Total=46 vs Arms=58 + 57 (115)` -> Arm counts sum to 115, which disagrees with reported Total 46.
 - **PMC8527762** ([EuropePMC](https://europepmc.org/article/PMC/PMC8527762) | `NCT01892579`) — **Table 1** | row=`Some college` | col=`Total(n = 250)` | cell=`Total=86 vs Arms=24 + 20 (44)` -> Arm counts sum to 44, which disagrees with reported Total 86.
 - **PMC8527762** ([EuropePMC](https://europepmc.org/article/PMC/PMC8527762) | `NCT01892579`) — **Table 1** | row=`≥College` | col=`Total(n = 250)` | cell=`Total=117 vs Arms=44 + 46 (90)` -> Arm counts sum to 90, which disagrees with reported Total 117.
+
+### `total_sd_impossible` (1 flags)
+- **PMC8442311** ([EuropePMC](https://europepmc.org/article/PMC/PMC8442311) | `NCT04043364`) — **Table 2** | row=`PADL scored` | col=`Total population n = 276` | cell=`Total=10.3 ± 3.3 | Technology | No n = 74 (26.5)=8.6±0.4, Technology | Yes n = 202 (73.5)=11.0±0.2` -> Reported Total SD (3.3) violates pooled ANOVA Law of Total Variance: exact pooled SD lies in [1.002, 1.197].
 
 ## `SOFT_CHECK` Summary (Sample up to 25)
 
@@ -145,8 +149,9 @@
 - **PMC5946471** (Table 1, `MMSE (0–30),Mean ± S.D.`): Summary t-test p in [0.1593, 0.1943] vs reported p=0.091 (could reflect unstated covariate adjustment or subgroup N).
 - **PMC8277089** (Table 2, `Age (y)`): Summary t-test p in [0.9115, 0.9294] vs reported p=.85 (could reflect unstated covariate adjustment or subgroup N).
 
-### `total_sd_mismatch_minor` (2 flags)
+### `total_sd_mismatch_minor` (3 flags)
 - **PMC12687098** (Table 1, `ADAS-Cog-13 score`): Reported Total SD (5.4) slightly outside pooled SD interval [4.932, 5.033].
+- **PMC8442311** (Table 2, `Cg age (years)`): Reported Total SD (12.4) slightly outside pooled SD interval [11.643, 11.796].
 - **PMC4481070** (Table 2, `ADCS-ADL`): Reported Total SD (13.76) slightly outside pooled SD interval [13.171, 13.185].
 
 ### `total_weighted_mean_mismatch` (1 flags)

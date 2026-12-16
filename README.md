@@ -1,11 +1,11 @@
-# RCT Table Verifier (`v0.1.0`)
+# RCT Table Verifier (`v0.2.0`)
 
-**A 100% deterministic, zero-LLM verification engine for published clinical trial tables and ClinicalTrials.gov registry alignment.**
+**A 100% deterministic, zero-LLM pre-submission & literature verification engine for clinical trial tables (`.docx`, `.xlsx`, and JATS `.xml`) and ClinicalTrials.gov alignment.**
 
 Every single `HARD_ERROR` flag is grounded purely in exact arithmetic, interval rounding bounds (`±0.5 ULP`), classical test-family envelopes (`Student/Welch`, `Pearson/Yates/Fisher`, `Normal/t`), Law of Total Variance, Altman–Bland CI checks, physiological bounds, and `statcheck` — with **no generative AI or LLM inference inside the verification pipeline**.
 
 > [!NOTE]
-> Software development of this Python codebase was AI-assisted; the runtime verification engine itself is **100% deterministic Python/SciPy**, and **every `HARD_ERROR` finding in the benchmark corpus (`14/14` flagged papers)** was independently confirmed verbatim by human visual inspection of published PDFs or open-access PubMed Central pages.
+> Software development of this Python codebase was AI-assisted; the runtime verification engine itself is **100% deterministic Python/SciPy**, and **every `HARD_ERROR` finding in the benchmark corpus (`15/15` flagged papers)** was independently confirmed verbatim by human visual inspection of published PDFs or open-access PubMed Central pages.
 
 ---
 
@@ -15,10 +15,10 @@ Across the complete `2015–2026` Europe PMC `CC-BY`/`CC0` candidate pool (`229`
 
 | Metric | Verified Result | Notes |
 | :--- | :---: | :--- |
-| **Papers with `>= 1` `HARD_ERROR`** | **`14 / 122` (`11.5%`)** | **`37` verified hard errors (`14/14` visually confirmed verbatim by eye)** |
+| **Papers with `>= 1` `HARD_ERROR`** | **`15 / 122` (`12.3%`)** | **`38` verified hard errors (`15/15` visually confirmed verbatim by eye)** |
 | **Papers with `>= 1` `REGISTRY_FLAG`** | **`92 / 122` (`75.4%`)** | `63` completed >12mo with no results posted, `15` `UNKNOWN` status, `38` enrollment mismatches (`>25%`) |
-| **`SOFT_CHECK`s / `OCR_WARNING`s** | `269` / `2` | Separated cleanly from hard bounds (minor rounding `0.1–1.0 pp`, possible missing-data `%` shifts) |
-| **Unit Tests** | **`10 / 10` passing** | Tested regression guards against `mean(SD)`, `IQR`, regression `B`, paired dyads, & `rowspan` RxC blocks |
+| **`SOFT_CHECK`s / `OCR_WARNING`s** | `270` / `2` | Separated cleanly from hard bounds (minor rounding `0.1–1.0 pp`, possible missing-data `%` shifts) |
+| **Unit Tests** | **`13 / 13` passing** | Tested regression guards + `.docx`, `.xlsx`, and offline HTML pre-submission QC reports |
 
 See the full write-up in [corpus/preprint_meta_research_note.md](corpus/preprint_meta_research_note.md) and paper-by-paper visual evidence in [corpus/verified_findings.md](corpus/verified_findings.md) + [corpus/pdf_verification/](corpus/pdf_verification/).
 
@@ -40,10 +40,16 @@ pip install -e .
 python -m unittest discover -s engine/tests -v
 ```
 
-### 3. Audit a Clinical Trial JATS XML File
+### 3. Pre-Submission QC on Word (`.docx`), Excel (`.xlsx`), or JATS `.xml`
+All checks run **100% locally and offline** (never uploading confidential unpublished manuscripts):
 ```bash
-python -m engine.cli path/to/paper.xml
-# Optional: include ClinicalTrials.gov API v2 JSON or emit JSON output
+# Check an unpublished Word manuscript and generate an offline HTML QC report
+python -m engine.cli manuscript_draft.docx --report-html qc_report.html
+
+# Check an Excel statistical table workbook
+python -m engine.cli trial_tables.xlsx --report-html tables_qc.html
+
+# Check a JATS XML paper with optional ClinicalTrials.gov API v2 JSON or JSON output
 python -m engine.cli path/to/paper.xml --trial-json path/to/NCT12345678.json --json
 ```
 

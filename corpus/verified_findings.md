@@ -1,13 +1,13 @@
 # Verified Findings: 122-Paper `CC-BY`/`CC0` Alzheimer's & Dementia RCT Audit (`2015–2026`)
 
-**Calibration & Visual Verification Outcome:** Exhausting all **229** `2015–2026` Europe PMC `CC-BY`/`CC0` Alzheimer's & dementia RCT candidates produced **122 validated completed RCT results papers (`415` JATS XML tables, `114` unique ClinicalTrials.gov records)**. Running our 18-rule deterministic verification engine across all 122 papers and calibrating against raw XML produced **`37` `HARD_ERROR` flags across `14/122` papers (`11.5%`, `37/37 = 100%` XML precision)**. **All 14 out of 14 flagged papers (`100%`) are now visually confirmed verbatim by eye** (`10` via CPU-rendered published PDFs, `4` via live open-access PubMed Central HTML inspection). Polite, human-review-only verification drafts for all 14 confirmed papers (signed by **Nikolas Panagiotou**) are ready in [author_outreach_drafts.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/author_outreach_drafts.md).
+**Calibration & Visual Verification Outcome:** Exhausting all **229** `2015–2026` Europe PMC `CC-BY`/`CC0` Alzheimer's & dementia RCT candidates produced **122 validated completed RCT results papers (`415` JATS XML tables, `114` unique ClinicalTrials.gov records)**. Running our 18-rule deterministic verification engine across all 122 papers and calibrating against raw XML produced **`38` `HARD_ERROR` flags across `15/122` papers (`12.3%`, `38/38 = 100%` XML precision)**. **All 15 out of 15 flagged papers (`100%`) are now visually confirmed verbatim by eye** (`10` via CPU-rendered published PDFs, `5` via live open-access PubMed Central HTML inspection). Polite, human-review-only verification drafts for all 15 confirmed papers (signed by **Nikolas Panagiotou**) are ready in [author_outreach_drafts.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/author_outreach_drafts.md).
 
 > [!NOTE]
 > These findings reflect objective arithmetic, physiological, statistical, or registry-record discrepancies in published tables and metadata. They do **not** imply misconduct—most are copy-paste, column-shift, denominator-carryover, test-label, or reporting typos that can distort downstream meta-analyses if ingested unverified.
 
 ---
 
-## 1. Visually Confirmed Table & Statcheck Findings (14 Papers / 37 `HARD_ERROR` Flags)
+## 1. Visually Confirmed Table & Statcheck Findings (15 Papers / 38 `HARD_ERROR` Flags)
 
 | Paper / Trial | Visual Verification | Table & Check | Exact Discrepancy Verified |
 | :--- | :--- | :--- | :--- |
@@ -25,18 +25,19 @@
 | **`PMC9433972`** ([EuropePMC](https://europepmc.org/article/PMC/PMC9433972) · [DOI](https://doi.org/10.3389/fpsyt.2022.949393) · [NCT04043364](https://clinicaltrials.gov/study/NCT04043364)) | **PDF Confirmed** ([Table 1 PNG](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/pdf_verification/PMC9433972_table1.png)) | Table 1 (`n_pct_mismatch`, 1 flag) | `MMSE -> Missing, n (%)` in `Total sample (n = 63)` prints `7(9.5)` (`1 + 6 = 7`, and `7/63 = 11.1%` whereas `6/63 = 9.52%`). |
 | **`PMC4431827`** ([EuropePMC](https://europepmc.org/article/PMC/PMC4431827) · [DOI](https://doi.org/10.1371/journal.pone.0126102) · [NCT02262104](https://clinicaltrials.gov/study/NCT02262104)) | **PDF Confirmed** ([Table 1 PNG](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/pdf_verification/PMC4431827_table1.png)) | Table 1 (`n_pct_mismatch`, 1 flag) | `Psychiatric disease n (%)` in `Intervention n = 82` prints `16 (9.5)` (`16/82 = 19.51%`; omitted leading `1`). |
 | **`PMC11674981`** ([EuropePMC](https://europepmc.org/article/PMC/PMC11674981) · [DOI](https://doi.org/10.3390/brainsci14121260) · [NCT05232526](https://clinicaltrials.gov/study/NCT05232526)) | **PDF Confirmed** ([Table 1 PNG](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/pdf_verification/PMC11674981_inline.png)) | Table 1 (`statcheck_p_mismatch`, 5 flags) | Five categorical rows print `χ²(2, N = 160)` test labels paired with one-way ANOVA `F(2, 157)` *p*-values (`1.27, p=0.28` vs `χ² p=0.530`; `0.19, p=0.82` vs `0.909`; `0.14, p=0.86` vs `0.932`; `2.87, p=0.06` vs `0.238` [actual 3×2 `χ² p=0.002`]; `2.37, p=0.09` vs `0.306`). |
+| **`PMC8442311`** ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8442311/) · [DOI](https://doi.org/10.1186/s12911-021-01627-2) · [NCT04043364](https://clinicaltrials.gov/study/NCT04043364)) | **PMC Confirmed** ([Table 2 PNG](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/pdf_verification/PMC8442311_pmc_table2.png)) | Table 2 (`total_sd_impossible`, 1 flag) | Footnote specifies `mean (± standard deviation)`, yet `PADL score` mixes Total SD (`10.3 ± 3.3`, `n = 276`) with subgroup SEs (`8.6 ± 0.4`, `n = 74`; `11.0 ± 0.2`, `n = 202`), violating the pooled ANOVA Law of Total Variance (expected SD in `[1.002, 1.197]`). |
 
 ---
 
 ## 2. Calibrated Rule Precision Across 122 Papers (415 Tables)
 
-- **Hard Errors (`37` total across `14/122` papers):** `n_pct_mismatch` (`14`), `total_arm_sum_mismatch` (`7`), `statcheck_p_mismatch` (`5`), `pvalue_from_2x2_mismatch` (`4`), `n_gt_N` (`3`), `sbp_dbp_inverted` (`3`), `min_max_inverted` (`1`).
-- **False Positives Eliminated Across Calibration Passes 1–5:**
+- **Hard Errors (`38` total across `15/122` papers):** `n_pct_mismatch` (`14`), `total_arm_sum_mismatch` (`7`), `statcheck_p_mismatch` (`5`), `pvalue_from_2x2_mismatch` (`4`), `n_gt_N` (`3`), `sbp_dbp_inverted` (`3`), `min_max_inverted` (`1`), `total_sd_impossible` (`1`).
+- **False Positives Eliminated Across Calibration Passes 1–6:**
   - *Wave 1:* Subgroup BMI threshold rows (`(events, n)`) (`18` flags) and numbered footnote p-value columns (`P11`, `P22`, `P33`) (`5` flags).
   - *Wave 2:* Intervening modeled effect-estimate/OR CI columns (`PMC9972756` T2) and paired-dyad comparisons (`PwD` vs `Cg` in `PMC10239917` T3).
   - *Wave 3 + Checks 17–18:* Replaced flat-row `category_sum_gt_N` with Altman–Bland `ci_implied_pvalue_mismatch` (excluding ICC/ANOVA/`97.5% CI`) + `total_sd_impossible`; added `rowspan`-expanded RxC block guard (`PMC9979490` T4, `3` flags).
-  - *Wave 4 (Final Drain):* Excluded regression coefficient columns (`B`/`beta` in `PMC4431827` T3–4), composite `df, p-Value` headers (`PMC11674981` T2), and per-row valid-`N` Total columns (`PMC8277089` T2–3) via `col_is_per_row_n_column()`.
-- **Soft Checks (`269` total):** `n_pct_mismatch_rounding` (`152`), `possible_missing_data_or_pct_mismatch` (`95`), `pvalue_from_2x2_mismatch_minor` (`10`), `pvalue_from_mean_sd_mismatch_minor` (`7`), `total_sd_mismatch_minor` (`2`), `grim_integer_scale` (`2`), `total_weighted_mean_mismatch` (`1`).
+  - *Wave 4 (Final Drain) + Merged Spanner Fix:* Excluded regression coefficient columns (`B`/`beta` in `PMC4431827` T3–4), composite `df, p-Value` headers (`PMC11674981` T2), and per-row valid-`N` Total columns (`PMC8277089` T2–3) via `col_is_per_row_n_column()`, and preserved distinct arm leaves under shared merged spanners in `_identify_arm_and_total_cols()`.
+- **Soft Checks (`270` total):** `n_pct_mismatch_rounding` (`152`), `possible_missing_data_or_pct_mismatch` (`95`), `pvalue_from_2x2_mismatch_minor` (`10`), `pvalue_from_mean_sd_mismatch_minor` (`7`), `total_sd_mismatch_minor` (`3`), `grim_integer_scale` (`2`), `total_weighted_mean_mismatch` (`1`).
 - **OCR/Formatting Warnings (`2` total):** `1` `comma_decimal_notation`, `1` `garbled_or_rotated_number`.
 
 ---

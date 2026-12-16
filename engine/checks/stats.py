@@ -159,11 +159,12 @@ def _identify_arm_and_total_cols(
             raw_arm_cols.append(ci)
 
     arm_cols: list[int] = []
-    seen_prefixes: set[str] = set()
+    seen_arm_keys: set[str] = set()
     for ci in raw_arm_cols:
-        pref, _ = split_header_parts(table.headers[ci])
-        if pref not in seen_prefixes:
-            seen_prefixes.add(pref)
+        pref, leaf = split_header_parts(table.headers[ci])
+        arm_key = pref if leaf in ("case", "cases", "n", "count", "counts") else f"{pref}|{leaf}"
+        if arm_key not in seen_arm_keys:
+            seen_arm_keys.add(arm_key)
             arm_cols.append(ci)
 
     total_col = total_candidates[0] if len(total_candidates) == 1 else None

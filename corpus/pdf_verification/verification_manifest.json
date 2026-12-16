@@ -91,19 +91,24 @@
     "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC9433972_table1.png"
   },
   {
+    "pmcid": "PMC8442311",
+    "table_idx": 1,
+    "doi": "10.1186/s12911-021-01627-2",
+    "status": "gated",
+    "png": null
+  },
+  {
     "pmcid": "PMC4431827",
     "table_idx": 0,
     "doi": "10.1371/journal.pone.0126102",
-    "page": 9,
-    "status": "rendered",
+    "status": "cached",
     "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC4431827_table1.png"
   },
   {
     "pmcid": "PMC11674981",
     "table_idx": -1,
     "doi": "10.3390/brainsci14121260",
-    "page": 1,
-    "status": "rendered",
+    "status": "cached",
     "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus\\pdf_verification\\PMC11674981_inline.png"
   }
 ]
