@@ -19,8 +19,16 @@ corpus/xml/
 corpus/trials/
 corpus/europepmc_search*.json
 corpus/alzheimers_rct_dataset.json
+corpus_*/pdfs/
+corpus_*/xml/
+corpus_*/trials/
+corpus_*/europepmc_search*.json
+corpus_*/*_rct_dataset.json
+corpus_*/failed_xmls.json
+uv.lock
 
 # Private human-review outreach drafts & generated OSF manuscript exports
 corpus/author_outreach_drafts.md
 corpus/top_outreach_ready.md
 corpus/preprint_meta_research_note.docx
+corpus/preprint_meta_research_note.pdf

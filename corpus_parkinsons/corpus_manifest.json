@@ -1,0 +1,1268 @@
+[
+  {
+    "pmcid": "PMC6237042",
+    "pmid": "30428907",
+    "doi": "10.1186/s13063-018-2958-z",
+    "title": "Recruitment of patients with de novo Parkinson disease: successful strategies in a randomized exercise clinical trial.",
+    "journal": "Trials",
+    "pub_year": "2018",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC6237042",
+    "primary_nct": "NCT01506479",
+    "all_ncts": [
+      "NCT01506479"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC6026338",
+    "pmid": "29988514",
+    "doi": "10.1186/s40035-018-0119-7",
+    "title": "Adjunct rasagiline to treat Parkinson's disease with motor fluctuations: a randomized, double-blind study in China.",
+    "journal": "Translational neurodegeneration",
+    "pub_year": "2018",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC6026338",
+    "primary_nct": "NCT01479530",
+    "all_ncts": [
+      "NCT01479530"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC5992388",
+    "pmid": "29910764",
+    "doi": "10.3389/fneur.2018.00348",
+    "title": "The Use of Footstep Sounds as Rhythmic Auditory Stimulation for Gait Rehabilitation in Parkinson's Disease: A Randomized Controlled Trial.",
+    "journal": "Frontiers in neurology",
+    "pub_year": "2018",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC5992388",
+    "primary_nct": "NCT03228888",
+    "all_ncts": [
+      "NCT03228888"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC5055076",
+    "pmid": "27686862",
+    "doi": "10.1038/srep34478",
+    "title": "Neural Stem Cell Tumorigenicity and Biodistribution Assessment for Phase I Clinical Trial in Parkinson's Disease.",
+    "journal": "Scientific reports",
+    "pub_year": "2016",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC5055076",
+    "primary_nct": "NCT02452723",
+    "all_ncts": [
+      "NCT02452723"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13473014",
+    "pmid": "42297980",
+    "doi": "10.1038/s41591-026-04434-2",
+    "title": "Adaptive deep brain stimulation for dynamic gait control in Parkinson's disease: a randomized feasibility trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13473014",
+    "primary_nct": "NCT04675398",
+    "all_ncts": [
+      "NCT03582891",
+      "NCT04675398"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13401142",
+    "pmid": "42499269",
+    "doi": "10.1002/cns.71055",
+    "title": "Theta tACS Over the Medial Frontal Cortex Modulates Executive Function in Parkinson's Disease: A Randomized, Sham-Controlled Study.",
+    "journal": "CNS neuroscience & therapeutics",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13401142",
+    "primary_nct": "NCT07240272",
+    "all_ncts": [
+      "NCT07240272"
+    ],
+    "xml_table_count": 1
+  },
+  {
+    "pmcid": "PMC13612825",
+    "pmid": "42399256",
+    "doi": "10.1038/s41531-026-01448-y",
+    "title": "Sternum-worn vibrotactile device in Parkinson's disease: a randomised, double-blind, placebo-controlled pilot trial.",
+    "journal": "NPJ Parkinson's disease",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13612825",
+    "primary_nct": "NCT06174948",
+    "all_ncts": [
+      "NCT06174948"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13125604",
+    "pmid": "42034654",
+    "doi": "10.1038/s41531-026-01364-1",
+    "title": "Probiotic supplementation for anxiety symptoms in people with Parkinson's disease: a randomized, double-blind, placebo-controlled trial.",
+    "journal": "NPJ Parkinson's disease",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13125604",
+    "primary_nct": "NCT03968133",
+    "all_ncts": [
+      "NCT03968133"
+    ],
+    "xml_table_count": 5
+  },
+  {
+    "pmcid": "PMC13598829",
+    "pmid": "42781380",
+    "doi": "10.3389/fnagi.2026.1925159",
+    "title": "Integrating Baduanjin exercise into Parkinson's rehabilitation: a randomized controlled trial.",
+    "journal": "Frontiers in aging neuroscience",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13598829",
+    "primary_nct": "NCT07306169",
+    "all_ncts": [
+      "NCT07306169"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13253261",
+    "pmid": "42290958",
+    "doi": "10.3389/fncel.2026.1760593",
+    "title": "Intensive multidisciplinary rehabilitation modulates serum &lt;i&gt;\u03b1&lt;/i&gt;-synuclein and miRNA expression in Parkinson's disease: preliminary results of a randomized study.",
+    "journal": "Frontiers in cellular neuroscience",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13253261",
+    "primary_nct": "NCT05452655",
+    "all_ncts": [
+      "NCT05452655"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC12710184",
+    "pmid": "41126787",
+    "doi": "10.1002/mds.70047",
+    "title": "Effects of a Four-Strain Probiotic on Gut Microbiota, Inflammation, and Symptoms in Parkinson's Disease: A Randomized Clinical Trial.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12710184",
+    "primary_nct": "NCT05146921",
+    "all_ncts": [
+      "NCT05146921"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12081955",
+    "pmid": "40385486",
+    "doi": "10.3389/fphar.2025.1497261",
+    "title": "Randomized, double-blind, placebo-controlled pilot study of metformin as an adjunctive therapy in Parkinson's disease.",
+    "journal": "Frontiers in pharmacology",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12081955",
+    "primary_nct": "NCT05781711",
+    "all_ncts": [
+      "NCT05781711"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC11785990",
+    "pmid": "39890864",
+    "doi": "10.1038/s43856-025-00744-7",
+    "title": "Accelerated symptom improvement in Parkinson's disease via remote internet-based optimization of deep brain stimulation therapy: a randomized controlled multicenter trial.",
+    "journal": "Communications medicine",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC11785990",
+    "primary_nct": "NCT05269862",
+    "all_ncts": [
+      "NCT04071847",
+      "NCT05269862"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC11733689",
+    "pmid": "39816194",
+    "doi": "10.1093/braincomms/fcae478",
+    "title": "Multi-omics characterization of improved cognitive functions in Parkinson's disease patients after the combined metabolic activator treatment: a randomized, double-blinded, placebo-controlled phase II trial.",
+    "journal": "Brain communications",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC11733689",
+    "primary_nct": "NCT04044131",
+    "all_ncts": [
+      "NCT04044131"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC11513109",
+    "pmid": "39461964",
+    "doi": "10.1038/s41531-024-00812-0",
+    "title": "Randomized crossover trial on motor and non-motor outcome of directional deep brain stimulation in Parkinson's disease.",
+    "journal": "NPJ Parkinson's disease",
+    "pub_year": "2024",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC11513109",
+    "primary_nct": "NCT03548506",
+    "all_ncts": [
+      "NCT03548506"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC11408616",
+    "pmid": "39289373",
+    "doi": "10.1038/s41531-024-00772-5",
+    "title": "Sensing data and methodology from the Adaptive DBS Algorithm for Personalized Therapy in Parkinson's Disease (ADAPT-PD) clinical trial.",
+    "journal": "NPJ Parkinson's disease",
+    "pub_year": "2024",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC11408616",
+    "primary_nct": "NCT04547712",
+    "all_ncts": [
+      "NCT04547712"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC11299373",
+    "pmid": "39103947",
+    "doi": "10.1186/s12984-024-01427-5",
+    "title": "Clinical and neurophysiological effects of bilateral repetitive transcranial magnetic stimulation and EEG-guided neurofeedback in Parkinson's disease: a randomized, four-arm controlled trial.",
+    "journal": "Journal of neuroengineering and rehabilitation",
+    "pub_year": "2024",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC11299373",
+    "primary_nct": "NCT04017481",
+    "all_ncts": [
+      "NCT04017481"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC11055236",
+    "pmid": "38678241",
+    "doi": "10.1186/s12984-024-01363-4",
+    "title": "Vertical locomotion improves horizontal locomotion: effects of climbing on gait and other mobility aspects in Parkinson's disease. A secondary analysis from a randomized controlled trial.",
+    "journal": "Journal of neuroengineering and rehabilitation",
+    "pub_year": "2024",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC11055236",
+    "primary_nct": "NCT04569981",
+    "all_ncts": [
+      "NCT04569981"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC10019775",
+    "pmid": "36937520",
+    "doi": "10.3389/fneur.2023.1104759",
+    "title": "Fecal microbiota transplantation in Parkinson's disease-A randomized repeat-dose, placebo-controlled clinical pilot study.",
+    "journal": "Frontiers in neurology",
+    "pub_year": "2023",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC10019775",
+    "primary_nct": "NCT03671785",
+    "all_ncts": [
+      "NCT03671785"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC9804489",
+    "pmid": "35959805",
+    "doi": "10.1002/mds.29170",
+    "title": "Phase 1/1b Studies of UCB0599, an Oral Inhibitor of \u03b1-Synuclein Misfolding, Including a Randomized Study in Parkinson's Disease.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "pub_year": "2022",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9804489",
+    "primary_nct": "NCT04658186",
+    "all_ncts": [
+      "NCT04658186",
+      "NCT04875962"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC9541463",
+    "pmid": "35899977",
+    "doi": "10.1002/cpdd.1147",
+    "title": "A Randomized Thorough QT Study of Apomorphine Sublingual Film in Patients With Parkinson's Disease.",
+    "journal": "Clinical pharmacology in drug development",
+    "pub_year": "2022",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9541463",
+    "primary_nct": "NCT03187301",
+    "all_ncts": [
+      "NCT03187301"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC9475118",
+    "pmid": "36119666",
+    "doi": "10.3389/fneur.2022.943918",
+    "title": "Efficacy of a multiple-component and multifactorial personalized fall prevention program in a mixed population of community-dwelling older adults with stroke, Parkinson's Disease, or frailty compared to usual care: The PRE.C.I.S.A. randomized controlled trial.",
+    "journal": "Frontiers in neurology",
+    "pub_year": "2022",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9475118",
+    "primary_nct": "NCT03592420",
+    "all_ncts": [
+      "NCT03592420"
+    ],
+    "xml_table_count": 8
+  },
+  {
+    "pmcid": "PMC7737147",
+    "pmid": "33315105",
+    "doi": "10.1001/jamaneurol.2020.4725",
+    "title": "Efficacy of Nilotinib in Patients With Moderately Advanced Parkinson Disease: A Randomized Clinical Trial.",
+    "journal": "JAMA neurology",
+    "pub_year": "2021",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC7737147",
+    "primary_nct": "NCT03205488",
+    "all_ncts": [
+      "NCT03205488"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC7754502",
+    "pmid": "32761955",
+    "doi": "10.1002/mds.28219",
+    "title": "Double-Blind, Randomized, Placebo-Controlled Trial of DA-9701 in Parkinson's Disease: PASS-GI Study.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "pub_year": "2020",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC7754502",
+    "primary_nct": "NCT02775591",
+    "all_ncts": [
+      "NCT02775591"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC6990742",
+    "pmid": "31841599",
+    "doi": "10.1001/jamaneurol.2019.4200",
+    "title": "Nilotinib Effects on Safety, Tolerability, and Potential Biomarkers in Parkinson Disease: A Phase 2 Randomized Clinical Trial.",
+    "journal": "JAMA neurology",
+    "pub_year": "2020",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC6990742",
+    "primary_nct": "NCT02954978",
+    "all_ncts": [
+      "NCT02954978"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC7779796",
+    "pmid": "33408684",
+    "doi": "10.3389/fneur.2020.584374",
+    "title": "Theta-Burst Stimulation for Cognitive Enhancement in Parkinson's Disease With Mild Cognitive Impairment: A Randomized, Double-Blind, Sham-Controlled Trial.",
+    "journal": "Frontiers in neurology",
+    "pub_year": "2020",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC7779796",
+    "primary_nct": "NCT03243214",
+    "all_ncts": [
+      "NCT03243214"
+    ],
+    "xml_table_count": 1
+  },
+  {
+    "pmcid": "PMC13435197",
+    "pmid": "42183643",
+    "doi": "10.1177/1877718x261453191",
+    "title": "Baseline predictors of response to a group-based speech and communication intervention in Parkinson's disease: A secondary analysis of a randomized controlled trial.",
+    "journal": "Journal of Parkinson's disease",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13435197",
+    "primary_nct": "NCT03213873",
+    "all_ncts": [
+      "NCT03213873"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13168863",
+    "pmid": "42137372",
+    "doi": "10.1155/padi/9934417",
+    "title": "Evaluation of Multiple Intravenous Infusions of Autologous Adipose-Derived Mesenchymal Stem Cells in Parkinson's Disease: A Randomized, Double-Blind Clinical Trial.",
+    "journal": "Parkinson's disease",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13168863",
+    "primary_nct": "NCT04928287",
+    "all_ncts": [
+      "NCT04928287"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC10943138",
+    "pmid": "38376645",
+    "doi": "10.1007/s10072-024-07396-w",
+    "title": "Role of zonisamide in advanced Parkinson's disease: a randomized placebo-controlled study.",
+    "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+    "pub_year": "2024",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC10943138",
+    "primary_nct": "NCT04182399",
+    "all_ncts": [
+      "NCT04182399"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC10511565",
+    "pmid": "37338615",
+    "doi": "10.1007/s00415-023-11814-y",
+    "title": "Efficacy and safety of clonidine for the treatment of impulse control disorder in Parkinson's disease: a multicenter, parallel, randomised, double-blind, Phase 2b Clinical trial.",
+    "journal": "Journal of neurology",
+    "pub_year": "2023",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC10511565",
+    "primary_nct": "NCT03552068",
+    "all_ncts": [
+      "NCT03552068"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC7132585",
+    "pmid": "32300475",
+    "doi": "10.1155/2020/2410863",
+    "title": "Feasibility Aspects of Exploring Exercise-Induced Neuroplasticity in Parkinson's Disease: A Pilot Randomized Controlled Trial.",
+    "journal": "Parkinson's disease",
+    "pub_year": "2020",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC7132585",
+    "primary_nct": "NCT03213873",
+    "all_ncts": [
+      "NCT03213873"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC7242852",
+    "pmid": "32176657",
+    "doi": "10.3233/jpd-191894",
+    "title": "Individually Tailored Internet-Based Cognitive-Behavioral Therapy for Daily Functioning in Patients with Parkinson's Disease: A Randomized Controlled Trial.",
+    "journal": "Journal of Parkinson's disease",
+    "pub_year": "2020",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC7242852",
+    "primary_nct": "NCT02627885",
+    "all_ncts": [
+      "NCT02627885"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13380101",
+    "pmid": "42472285",
+    "doi": "10.1016/j.eclinm.2026.104070",
+    "title": "Remote programming versus standard in-person programming following deep brain stimulation in patients with Parkinson's disease: a randomised controlled trial.",
+    "journal": "EClinicalMedicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13380101",
+    "primary_nct": "NCT06078397",
+    "all_ncts": [
+      "NCT06078397"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC11415969",
+    "pmid": "39309726",
+    "doi": "10.1016/j.eclinm.2024.102823",
+    "title": "Effectiveness of remotely delivered speech therapy in persons with Parkinson's disease - a randomised controlled trial.",
+    "journal": "EClinicalMedicine",
+    "pub_year": "2024",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC11415969",
+    "primary_nct": "NCT03963388",
+    "all_ncts": [
+      "NCT03963388"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC9065877",
+    "pmid": "35500536",
+    "doi": "10.1016/j.ebiom.2022.104021",
+    "title": "Safety, tolerability and pharmacokinetics of the oligomer modulator anle138b with exposure levels sufficient for therapeutic efficacy in a murine Parkinson model: A randomised, double-blind, placebo-controlled phase 1a trial.",
+    "journal": "EBioMedicine",
+    "pub_year": "2022",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9065877",
+    "primary_nct": "NCT04208152",
+    "all_ncts": [
+      "NCT04208152"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC6175318",
+    "pmid": "29701258",
+    "doi": "10.1002/mds.27376",
+    "title": "Evaluation of smartphone-based testing to generate exploratory outcome measures in a phase 1 Parkinson's disease clinical trial.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "pub_year": "2018",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC6175318",
+    "primary_nct": "NCT02157714",
+    "all_ncts": [
+      "NCT02157714"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC5838770",
+    "pmid": "29278279",
+    "doi": "10.1002/mds.27259",
+    "title": "A randomized, double-blind, placebo-controlled trial of camicinal in Parkinson's disease.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "pub_year": "2018",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC5838770",
+    "primary_nct": "NCT01602549",
+    "all_ncts": [
+      "NCT01602549"
+    ],
+    "xml_table_count": 1
+  },
+  {
+    "pmcid": "PMC6155540",
+    "pmid": "30252895",
+    "doi": "10.1371/journal.pone.0204478",
+    "title": "Effect of transcranial pulsed electromagnetic fields (T-PEMF) on functional rate of force development and movement speed in persons with Parkinson's disease: A randomized clinical trial.",
+    "journal": "PloS one",
+    "pub_year": "2018",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC6155540",
+    "primary_nct": "NCT02125032",
+    "all_ncts": [
+      "NCT02125032"
+    ],
+    "xml_table_count": 1
+  },
+  {
+    "pmcid": "PMC5431100",
+    "pmid": "28469157",
+    "doi": "10.1038/s41598-017-01402-2",
+    "title": "Brain iron chelation by deferiprone in a phase 2 randomised double-blinded placebo controlled clinical trial in Parkinson's disease.",
+    "journal": "Scientific reports",
+    "pub_year": "2017",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC5431100",
+    "primary_nct": "NCT01539837",
+    "all_ncts": [
+      "NCT01539837"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC5445595",
+    "pmid": "28649610",
+    "doi": "10.1038/s41531-017-0013-5",
+    "title": "Evaluation of the safety and immunomodulatory effects of sargramostim in a randomized, double-blind phase 1 clinical Parkinson's disease trial.",
+    "journal": "NPJ Parkinson's disease",
+    "pub_year": "2017",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC5445595",
+    "primary_nct": "NCT01882010",
+    "all_ncts": [
+      "NCT01882010"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC5388322",
+    "pmid": "28399152",
+    "doi": "10.1371/journal.pone.0174512",
+    "title": "Tackling psychosocial maladjustment in Parkinson's disease patients following subthalamic deep-brain stimulation: A randomised clinical trial.",
+    "journal": "PloS one",
+    "pub_year": "2017",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC5388322",
+    "primary_nct": "NCT02554370",
+    "all_ncts": [
+      "NCT02554370"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC4896907",
+    "pmid": "27375451",
+    "doi": "10.3389/fnbeh.2016.00111",
+    "title": "Functional Magnetic Resonance Imaging Neurofeedback-guided Motor Imagery Training and Motor Training for Parkinson's Disease: Randomized Trial.",
+    "journal": "Frontiers in behavioral neuroscience",
+    "pub_year": "2016",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC4896907",
+    "primary_nct": "NCT01867827",
+    "all_ncts": [
+      "NCT01867827"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13800539",
+    "pmid": "43088363",
+    "doi": "10.3390/brainsci16111247",
+    "title": "Trans-Spinal Theta Burst Stimulation for Persistent Gait Dysfunction in Parkinson's Disease After Deep Brain Stimulation: A Randomized Sham-Controlled Trial.",
+    "journal": "Brain sciences",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13800539",
+    "primary_nct": "NCT05008289",
+    "all_ncts": [
+      "NCT05008289"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13771020",
+    "pmid": "43035484",
+    "doi": "10.1038/s41531-026-01493-7",
+    "title": "Advance care planning and care coordination for people with parkinsonism: a randomized controlled trial.",
+    "journal": "NPJ Parkinson's disease",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13771020",
+    "primary_nct": "NCT05954013",
+    "all_ncts": [
+      "NCT05954013"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13203444",
+    "pmid": "42194244",
+    "doi": "10.3390/bioengineering13050487",
+    "title": "Improving Balance and Gait in Older People with Parkinson's Disease: A Randomized Controlled Trial of Technology-Assisted Rehabilitation Interventions.",
+    "journal": "Bioengineering (Basel, Switzerland)",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13203444",
+    "primary_nct": "NCT04087031",
+    "all_ncts": [
+      "NCT04087031"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13112034",
+    "pmid": "41888497",
+    "doi": "10.1002/brb3.71348",
+    "title": "The Effects of Color Therapy on Fatigue, Depression, and Quality of Life in Parkinson's Patients: A Randomized Controlled Trial.",
+    "journal": "Brain and behavior",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13112034",
+    "primary_nct": "NCT06154772",
+    "all_ncts": [
+      "NCT06154772"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13796341",
+    "pmid": "43094839",
+    "doi": "10.3389/fpsyg.2026.1871831",
+    "title": "Feasibility and acceptability of the spatiotemporal activity modifications (STEAM) program: a Phase I clinical trial in people with mild to moderate Parkinson's disease.",
+    "journal": "Frontiers in psychology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13796341",
+    "primary_nct": "NCT07697664",
+    "all_ncts": [
+      "NCT07697664"
+    ],
+    "xml_table_count": 1
+  },
+  {
+    "pmcid": "PMC12775376",
+    "pmid": "41436797",
+    "doi": "10.1038/s41539-025-00391-6",
+    "title": "Cardiovascular exercise enhances motor learning across multiple sessions in people with Parkinson's disease: a randomized controlled pilot trial.",
+    "journal": "NPJ science of learning",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12775376",
+    "primary_nct": "NCT04653285",
+    "all_ncts": [
+      "NCT04653285"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC12625100",
+    "pmid": "40662211",
+    "doi": "10.1002/mdc3.70231",
+    "title": "Opicapone in Parkinson's Disease on Levodopa-Carbidopa Intestinal Gel Treatment: A Pilot, Randomized Study.",
+    "journal": "Movement disorders clinical practice",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12625100",
+    "primary_nct": "NCT06432309",
+    "all_ncts": [
+      "NCT06432309"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12190367",
+    "pmid": "40563814",
+    "doi": "10.3390/brainsci15060644",
+    "title": "Exploring the Impact of Robotic Hand Rehabilitation on Functional Recovery in Parkinson's Disease: A Randomized Controlled Trial.",
+    "journal": "Brain sciences",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12190367",
+    "primary_nct": "NCT04045080",
+    "all_ncts": [
+      "NCT04045080"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC12160962",
+    "pmid": "40091754",
+    "doi": "10.1002/mds.30175",
+    "title": "NLX-112 Randomized Phase 2A Trial: Safety, Tolerability, Anti-Dyskinetic, and Anti-Parkinsonian Efficacy.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12160962",
+    "primary_nct": "NCT05148884",
+    "all_ncts": [
+      "NCT05148884"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC11727874",
+    "pmid": "39768489",
+    "doi": "10.3390/jcm13247566",
+    "title": "Transcutaneous Kilohertz High-Frequency Alternating Current at 10 kHz for Upper-Limb Tremor in People with Parkinson's Disease: A Double-Blind, Randomized, Crossover Study.",
+    "journal": "Journal of clinical medicine",
+    "pub_year": "2024",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC11727874",
+    "primary_nct": "NCT06247423",
+    "all_ncts": [
+      "NCT06247423"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC10916168",
+    "pmid": "38443801",
+    "doi": "10.1186/s12877-024-04845-1",
+    "title": "Effects of virtual reality versus motor imagery versus routine physical therapy in patients with parkinson's disease: a randomized controlled trial.",
+    "journal": "BMC geriatrics",
+    "pub_year": "2024",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC10916168",
+    "primary_nct": "NCT04884646",
+    "all_ncts": [
+      "NCT04884646"
+    ],
+    "xml_table_count": 6
+  },
+  {
+    "pmcid": "PMC11150807",
+    "pmid": "38841124",
+    "doi": "10.3389/fnhum.2024.1394948",
+    "title": "Narrative analysis in individuals with Parkinson's disease following intensive voice treatment: secondary outcome variables from a randomized controlled trial.",
+    "journal": "Frontiers in human neuroscience",
+    "pub_year": "2024",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC11150807",
+    "primary_nct": "NCT00123084",
+    "all_ncts": [
+      "NCT00123084"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC10707212",
+    "pmid": "38068255",
+    "doi": "10.3390/jcm12237204",
+    "title": "The Effect of Personalized Shoe Insoles on Parkinson's Disease Subjects: A Triple-Blind Randomized Controlled Trial.",
+    "journal": "Journal of clinical medicine",
+    "pub_year": "2023",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC10707212",
+    "primary_nct": "NCT04803565",
+    "all_ncts": [
+      "NCT04803565"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC9925741",
+    "pmid": "36781936",
+    "doi": "10.1038/s41598-023-29534-8",
+    "title": "Effects of an incentive spirometer versus a threshold inspiratory muscle trainer on lung functions in Parkinson's disease patients: a randomized trial.",
+    "journal": "Scientific reports",
+    "pub_year": "2023",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9925741",
+    "primary_nct": "NCT05201742",
+    "all_ncts": [
+      "NCT05201742"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC9690935",
+    "pmid": "36429537",
+    "doi": "10.3390/ijerph192214818",
+    "title": "The Effect of Non-Immersive Virtual Reality Exergames versus Traditional Physiotherapy in Parkinson's Disease Older Patients: Preliminary Results from a Randomized-Controlled Trial.",
+    "journal": "International journal of environmental research and public health",
+    "pub_year": "2022",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9690935",
+    "primary_nct": "NCT04087031",
+    "all_ncts": [
+      "NCT04087031"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC9266068",
+    "pmid": "35805505",
+    "doi": "10.3390/ijerph19137847",
+    "title": "Effects of Cycling Dual-Task on Cognitive and Physical Function in Parkinson's Disease: A Randomized Double-Blind Pilot Study.",
+    "journal": "International journal of environmental research and public health",
+    "pub_year": "2022",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9266068",
+    "primary_nct": "NCT05184608",
+    "all_ncts": [
+      "NCT05184608"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC9110743",
+    "pmid": "35577874",
+    "doi": "10.1038/s41598-022-12061-3",
+    "title": "Clinical evaluation and resting state fMRI analysis of virtual reality based training in Parkinson's disease through a randomized controlled trial.",
+    "journal": "Scientific reports",
+    "pub_year": "2022",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9110743",
+    "primary_nct": "NCT03637023",
+    "all_ncts": [
+      "NCT03637023"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC9104168",
+    "pmid": "35566669",
+    "doi": "10.3390/jcm11092543",
+    "title": "Improving Upper Extremity Bradykinesia in Parkinson's Disease: A Randomized Clinical Trial on the Use of Gravity-Supporting Exoskeletons.",
+    "journal": "Journal of clinical medicine",
+    "pub_year": "2022",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9104168",
+    "primary_nct": "NCT02721212",
+    "all_ncts": [
+      "NCT02721212"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC9303267",
+    "pmid": "35218231",
+    "doi": "10.1002/mds.28970",
+    "title": "A Randomized, Double-Blind, Controlled Phase II Study of Foliglurax in Parkinson's Disease.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "pub_year": "2022",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9303267",
+    "primary_nct": "NCT03162874",
+    "all_ncts": [
+      "NCT03162874"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC8698595",
+    "pmid": "34944695",
+    "doi": "10.3390/biomedicines9121881",
+    "title": "Low-Dose Niacin Supplementation Improves Motor Function in US Veterans with Parkinson's Disease: A Single-Center, Randomized, Placebo-Controlled Trial.",
+    "journal": "Biomedicines",
+    "pub_year": "2021",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC8698595",
+    "primary_nct": "NCT03462680",
+    "all_ncts": [
+      "NCT03462680"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC9290129",
+    "pmid": "33617699",
+    "doi": "10.1002/mds.28533",
+    "title": "Cognitive Behavioral Therapy for Anxiety in Parkinson's Disease: A Randomized Controlled Trial.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "pub_year": "2021",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9290129",
+    "primary_nct": "NCT01792843",
+    "all_ncts": [
+      "NCT01792843"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC8399749",
+    "pmid": "34442331",
+    "doi": "10.3390/jpm11080687",
+    "title": "Physiotherapy versus Consecutive Physiotherapy and Cognitive Treatment in People with Parkinson's Disease: A Pilot Randomized Cross-Over Study.",
+    "journal": "Journal of personalized medicine",
+    "pub_year": "2021",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC8399749",
+    "primary_nct": "NCT03741959",
+    "all_ncts": [
+      "NCT03741959"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC8301858",
+    "pmid": "34199093",
+    "doi": "10.3390/brainsci11070857",
+    "title": "Single Word Intelligibility of Individuals with Parkinson's Disease in Noise: Pre-Specified Secondary Outcome Variables from a Randomized Control Trial (RCT) Comparing Two Intensive Speech Treatments (LSVT LOUD vs. LSVT ARTIC).",
+    "journal": "Brain sciences",
+    "pub_year": "2021",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC8301858",
+    "primary_nct": "NCT00123084",
+    "all_ncts": [
+      "NCT00123084"
+    ],
+    "xml_table_count": 11
+  },
+  {
+    "pmcid": "PMC8192917",
+    "pmid": "34112807",
+    "doi": "10.1038/s41531-021-00193-8",
+    "title": "A randomised controlled trial on effectiveness and feasibility of sport climbing in Parkinson's disease.",
+    "journal": "NPJ Parkinson's disease",
+    "pub_year": "2021",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC8192917",
+    "primary_nct": "NCT04569981",
+    "all_ncts": [
+      "NCT04569981"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC7367523",
+    "pmid": "32442154",
+    "doi": "10.2196/16414",
+    "title": "Feasibility and Utility of mHealth for the Remote Monitoring of Parkinson Disease: Ancillary Study of the PD_manager Randomized Controlled Trial.",
+    "journal": "JMIR mHealth and uHealth",
+    "pub_year": "2020",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC7367523",
+    "primary_nct": "NCT02657655",
+    "all_ncts": [
+      "NCT02657655",
+      "NCT03741920"
+    ],
+    "xml_table_count": 6
+  },
+  {
+    "pmcid": "PMC7930321",
+    "pmid": "33679570",
+    "doi": "10.3389/fneur.2020.584713",
+    "title": "Bilateral Repetitive Transcranial Magnetic Stimulation With the H-Coil in Parkinson's Disease: A Randomized, Sham-Controlled Study.",
+    "journal": "Frontiers in neurology",
+    "pub_year": "2020",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC7930321",
+    "primary_nct": "NCT04638777",
+    "all_ncts": [
+      "NCT04638777"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC7774928",
+    "pmid": "33382780",
+    "doi": "10.1371/journal.pone.0244680",
+    "title": "Multi-strain probiotics (Hexbio) containing MCP BCMC strains improved constipation and gut motility in Parkinson's disease: A randomised controlled trial.",
+    "journal": "PloS one",
+    "pub_year": "2020",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC7774928",
+    "primary_nct": "NCT04451096",
+    "all_ncts": [
+      "NCT04451096"
+    ],
+    "xml_table_count": 5
+  },
+  {
+    "pmcid": "PMC7162490",
+    "pmid": "32298270",
+    "doi": "10.1371/journal.pone.0230803",
+    "title": "Sensory focused exercise improves anxiety in Parkinson's disease: A randomized controlled trial.",
+    "journal": "PloS one",
+    "pub_year": "2020",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC7162490",
+    "primary_nct": "NCT02476240",
+    "all_ncts": [
+      "NCT02476240"
+    ],
+    "xml_table_count": 1
+  },
+  {
+    "pmcid": "PMC7018238",
+    "pmid": "31292107",
+    "doi": "10.3906/sag-1812-57",
+    "title": "Effects of different percentages of body weight-supported treadmill training in Parkinson\u2019s disease: a double-blind randomized controlled trial",
+    "journal": "Turkish journal of medical sciences",
+    "pub_year": "2019",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC7018238",
+    "primary_nct": "NCT03799887",
+    "all_ncts": [
+      "NCT03799887"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC5878188",
+    "pmid": "29442177",
+    "doi": "10.1007/s00415-018-8792-0",
+    "title": "Effectiveness of Rotigotine plus intensive and goal-based rehabilitation versus Rotigotine alone in \"de-novo\" Parkinsonian subjects: a randomized controlled trial with 18-month follow-up.",
+    "journal": "Journal of neurology",
+    "pub_year": "2018",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC5878188",
+    "primary_nct": "NCT02100176",
+    "all_ncts": [
+      "NCT02100176"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC5808069",
+    "pmid": "29164312",
+    "doi": "10.1007/s00415-017-8671-0",
+    "title": "Efficacy and safety of rotigotine in elderly patients with Parkinson's disease in comparison with the non-elderly: a post hoc analysis of randomized, double-blind, placebo-controlled trials.",
+    "journal": "Journal of neurology",
+    "pub_year": "2018",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC5808069",
+    "primary_nct": "NCT01628848",
+    "all_ncts": [
+      "NCT01628848",
+      "NCT01628926",
+      "NCT01628965"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC5707237",
+    "pmid": "27757820",
+    "doi": "10.1007/s11682-016-9639-x",
+    "title": "Increased brain connectivity and activation after cognitive rehabilitation in Parkinson's disease: a randomized controlled trial.",
+    "journal": "Brain imaging and behavior",
+    "pub_year": "2017",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC5707237",
+    "primary_nct": "NCT02118480",
+    "all_ncts": [
+      "NCT02118480"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC5733228",
+    "pmid": "29333316",
+    "doi": "10.1155/2017/2762987",
+    "title": "Impact of M\u00e9zi\u00e8res Rehabilitative Method in Patients with Parkinson's Disease: A Randomized Controlled Trial.",
+    "journal": "Parkinson's disease",
+    "pub_year": "2017",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC5733228",
+    "primary_nct": "NCT02891473",
+    "all_ncts": [
+      "NCT02891473"
+    ],
+    "xml_table_count": 5
+  },
+  {
+    "pmcid": "PMC13342404",
+    "pmid": "41772210",
+    "doi": "10.1007/s11845-026-04278-2",
+    "title": "Effects of sensorimotor-cognitive training on balance and gait in patients with idiopathic Parkinson's disease: a randomized controlled trial.",
+    "journal": "Irish journal of medical science",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13342404",
+    "primary_nct": "NCT06390163",
+    "all_ncts": [
+      "NCT06390163"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13673806",
+    "pmid": null,
+    "doi": null,
+    "title": "Visual feedback increases expiratory muscle training effort in Parkinson\u2019s disease: a randomised crossover trial",
+    "journal": "Journal of neuroengineering and rehabilitation",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13673806",
+    "primary_nct": "NCT06942533",
+    "all_ncts": [
+      "NCT06942533"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12627231",
+    "pmid": "41254931",
+    "doi": "10.1111/cns.70652",
+    "title": "\"YiJinJing, Wohu Pushi\" Posture-Voice Therapy for Dysarthria in Parkinson's Disease Patients Following Subthalamic Nucleus Deep Brain Stimulation: A Randomized Controlled Trial.",
+    "journal": "CNS neuroscience & therapeutics",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12627231",
+    "primary_nct": "NCT04528147",
+    "all_ncts": [
+      "NCT04528147"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12464430",
+    "pmid": "41018508",
+    "doi": "10.1177/20552076251376534",
+    "title": "Efficacy and feasibility of virtual reality-based cognitive tele-rehabilitation in Parkinson's disease: A pilot randomized controlled trial on patients and caregivers.",
+    "journal": "Digital health",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12464430",
+    "primary_nct": "NCT05842577",
+    "all_ncts": [
+      "NCT05842577"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC11608732",
+    "pmid": "39612411",
+    "doi": "10.1097/md.0000000000040689",
+    "title": "Efficacy of repetitive transcranial magnetic stimulation combined with peripheral magnetic stimulation on movement symptom and exploration of the optimal population in Parkinson's disease: A randomized controlled trial.",
+    "journal": "Medicine",
+    "pub_year": "2024",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC11608732",
+    "primary_nct": "NCT06009471",
+    "all_ncts": [
+      "NCT06009471"
+    ],
+    "xml_table_count": 8
+  },
+  {
+    "pmcid": "PMC10670131",
+    "pmid": null,
+    "doi": null,
+    "title": "Movement Sonification Techniques to Improve Balance in Parkinson\u2019s Disease: A Pilot Randomized Controlled Trial",
+    "journal": "Brain sciences",
+    "pub_year": "2023",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC10670131",
+    "primary_nct": "NCT04876339",
+    "all_ncts": [
+      "NCT04876339"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC9750800",
+    "pmid": "36532904",
+    "doi": "10.7759/cureus.31504",
+    "title": "Preliminary Effects of Osteopathic Manipulative Medicine on Reactive Oxygen Species in Parkinson's Disease: A Randomized Controlled Pilot Study.",
+    "journal": "Cureus",
+    "pub_year": "2022",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC9750800",
+    "primary_nct": "NCT02107638",
+    "all_ncts": [
+      "NCT02107638"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC10196787",
+    "pmid": "37215748",
+    "doi": "10.1016/j.ibneur.2023.05.001",
+    "title": "Lithium's effects on therapeutic targets and MRI biomarkers in Parkinson's disease: A pilot clinical trial.",
+    "journal": "IBRO neuroscience reports",
+    "pub_year": "2023",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC10196787",
+    "primary_nct": "NCT04273932",
+    "all_ncts": [
+      "NCT04273932"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC10724826",
+    "pmid": "38107671",
+    "doi": "10.1016/j.prdoa.2023.100204",
+    "title": "Long-term effects of cognitive training in Parkinson's disease: A randomized, controlled trial.",
+    "journal": "Clinical parkinsonism & related disorders",
+    "pub_year": "2023",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC10724826",
+    "primary_nct": "NCT02920632",
+    "all_ncts": [
+      "NCT02920632"
+    ],
+    "xml_table_count": 1
+  }
+]

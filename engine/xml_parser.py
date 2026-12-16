@@ -43,9 +43,14 @@ EXCLUDE_CATEGORY_TERMS = (
 
 def _clean_text(el: Any, strip_table_fn_xref: bool = False) -> str:
     if strip_table_fn_xref:
-        # Clone and remove <xref ref-type="table-fn"> footnote markers so "N = 61<sup>1</sup>" stays "N = 61"
+        # Clone and remove <xref ref-type="table-fn"> and <italic><sup>fn</sup></italic> markers so "n = 39^1" stays "n = 39"
         el_copy = etree.fromstring(etree.tostring(el))
-        for xr in el_copy.xpath('.//xref[@ref-type="table-fn"]'):
+        fn_nodes = list(el_copy.xpath('.//xref[@ref-type="table-fn"]'))
+        for sup in el_copy.xpath(".//italic/sup"):
+            sup_txt = "".join(sup.itertext()).strip()
+            if re.fullmatch(r"[0-9a-zA-Z*†‡§]{1,2}", sup_txt):
+                fn_nodes.append(sup)
+        for xr in fn_nodes:
             parent = xr.getparent()
             if parent is not None:
                 if xr.tail:

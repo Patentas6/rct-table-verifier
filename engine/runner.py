@@ -7,6 +7,7 @@ from engine.checks import (
     check_clinical_table,
     check_counts_table,
     check_inline_stats,
+    check_integrity_table,
     check_ocr_table,
     check_registry,
     check_stats_table,
@@ -27,6 +28,7 @@ def audit_paper(
         findings.extend(check_counts_table(tbl))
         findings.extend(check_stats_table(tbl))
         findings.extend(check_clinical_table(tbl))
+        findings.extend(check_integrity_table(tbl))
 
     if full_text:
         findings.extend(check_inline_stats(full_text))

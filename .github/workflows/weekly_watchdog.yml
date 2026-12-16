@@ -1,0 +1,48 @@
+name: Weekly New-Publications Watchdog
+
+on:
+  schedule:
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Lookback window in days'
+        required: false
+        default: '14'
+      diseases:
+        description: 'Comma-separated title keywords (or "all" for any disease)'
+        required: false
+        default: 'alzheimer,dementia,parkinson'
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install engine package
+        run: pip install -e .
+
+      - name: Run deterministic unit tests
+        run: python -m unittest discover -s engine/tests -v
+
+      - name: Scan newly published CC-BY RCTs
+        run: >
+          python engine/watchdog.py
+          --days "${{ inputs.days || '14' }}"
+          --diseases "${{ inputs.diseases || 'alzheimer,dementia,parkinson' }}"
+          --max-papers 30
+          --output-dir watchdog_out
+
+      - name: Upload watchdog report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-watchdog-report
+          path: watchdog_out/
+          retention-days: 30

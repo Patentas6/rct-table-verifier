@@ -1,0 +1,41 @@
+[
+  {
+    "pmcid": "PMC13612825",
+    "table_idx": 0,
+    "doi": "10.1038/s41531-026-01448-y",
+    "page": 30,
+    "status": "rendered",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus_parkinsons\\pdf_verification\\PMC13612825_table1.png"
+  },
+  {
+    "pmcid": "PMC10511565",
+    "table_idx": 0,
+    "doi": "10.1007/s00415-023-11814-y",
+    "page": 6,
+    "status": "rendered",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus_parkinsons\\pdf_verification\\PMC10511565_table1.png"
+  },
+  {
+    "pmcid": "PMC11415969",
+    "table_idx": 2,
+    "doi": "10.1016/j.eclinm.2024.102823",
+    "status": "gated",
+    "png": null
+  },
+  {
+    "pmcid": "PMC7774928",
+    "table_idx": 1,
+    "doi": "10.1371/journal.pone.0244680",
+    "page": 7,
+    "status": "rendered",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus_parkinsons\\pdf_verification\\PMC7774928_table2.png"
+  },
+  {
+    "pmcid": "PMC7774928",
+    "table_idx": 3,
+    "doi": "10.1371/journal.pone.0244680",
+    "page": 10,
+    "status": "rendered",
+    "png": "C:\\Users\\Nikolas\\Documents\\Medicine Stuff\\corpus_parkinsons\\pdf_verification\\PMC7774928_table4.png"
+  }
+]

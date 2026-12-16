@@ -1,6 +1,7 @@
 """Run the hardened deterministic audit engine across the CC-BY Alzheimer's RCT corpus (CPU-instant)."""
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import sys
@@ -26,7 +27,22 @@ REPORT_OUT = CORPUS_DIR / "alzheimers_rct_audit_report.md"
 
 
 def main() -> None:
-    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--corpus-dir", type=str, default="corpus")
+    parser.add_argument("--prefix", type=str, default="alzheimers")
+    parser.add_argument("--title", type=str, default="Alzheimer's & Dementia CC-BY RCT Audit Report")
+    args = parser.parse_args()
+
+    corpus_arg = Path(args.corpus_dir)
+    corpus_dir = corpus_arg if corpus_arg.is_absolute() else (ROOT / corpus_arg).resolve()
+    manifest_path = corpus_dir / "corpus_manifest.json"
+    xml_dir = corpus_dir / "xml"
+    trials_dir = corpus_dir / "trials"
+    dataset_out = corpus_dir / f"{args.prefix}_rct_dataset.json"
+    csv_out = corpus_dir / f"{args.prefix}_rct_summary.csv"
+    report_out = corpus_dir / f"{args.prefix}_rct_audit_report.md"
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     audits = []
     sev_totals: Counter[str] = Counter()
     check_totals: Counter[str] = Counter()
@@ -38,8 +54,8 @@ def main() -> None:
 
     for meta in manifest:
         pmcid = meta["pmcid"]
-        xml_path = XML_DIR / f"{pmcid}.xml"
-        trial_path = TRIALS_DIR / f"{meta['primary_nct']}.json"
+        xml_path = xml_dir / f"{pmcid}.xml"
+        trial_path = trials_dir / f"{meta['primary_nct']}.json"
         _, full_text, tables, _, _ = parse_xml_file(xml_path)
         trial_json = json.loads(trial_path.read_text(encoding="utf-8")) if trial_path.exists() else None
 
@@ -80,9 +96,9 @@ def main() -> None:
             ]
         )
 
-    DATASET_OUT.write_text(json.dumps(audits, indent=2), encoding="utf-8")
+    dataset_out.write_text(json.dumps(audits, indent=2), encoding="utf-8")
 
-    with CSV_OUT.open("w", newline="", encoding="utf-8-sig") as f:
+    with csv_out.open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
         w.writerow(
             [
@@ -109,7 +125,7 @@ def main() -> None:
     papers_with_reg = sum(1 for r in csv_rows if r[13] > 0)
 
     lines = [
-        "# Alzheimer's & Dementia CC-BY RCT Audit Report",
+        f"# {args.title}",
         "",
         f"- **Corpus Size:** {len(audits)} completed `CC-BY`/`CC0` RCT results papers ({sum(a['table_count'] for a in audits)} extracted JATS XML tables)",
         f"- **Papers with `>= 1` HARD_ERROR:** {papers_with_hard}/{len(audits)}",
@@ -158,8 +174,8 @@ def main() -> None:
             lines.append(f"- *...and {len(items) - 25} more.*")
         lines.append("")
 
-    REPORT_OUT.write_text("\n".join(lines), encoding="utf-8")
-    print(f"Batch audit complete: {len(audits)} papers -> {REPORT_OUT}")
+    report_out.write_text("\n".join(lines), encoding="utf-8")
+    print(f"Batch audit complete: {len(audits)} papers -> {report_out}")
     print(f"Totals: {dict(sev_totals)}")
 
 

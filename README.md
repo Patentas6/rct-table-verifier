@@ -1,26 +1,28 @@
-# RCT Table Verifier (`v0.2.0`)
+# RCT Table Verifier (`v0.3.0`)
 
 **A 100% deterministic, zero-LLM pre-submission & literature verification engine for clinical trial tables (`.docx`, `.xlsx`, and JATS `.xml`) and ClinicalTrials.gov alignment.**
 
 Every single `HARD_ERROR` flag is grounded purely in exact arithmetic, interval rounding bounds (`±0.5 ULP`), classical test-family envelopes (`Student/Welch`, `Pearson/Yates/Fisher`, `Normal/t`), Law of Total Variance, Altman–Bland CI checks, physiological bounds, and `statcheck` — with **no generative AI or LLM inference inside the verification pipeline**.
 
 > [!NOTE]
-> Software development of this Python codebase was AI-assisted; the runtime verification engine itself is **100% deterministic Python/SciPy**, and **every `HARD_ERROR` finding in the benchmark corpus (`15/15` flagged papers)** was independently confirmed verbatim by human visual inspection of published PDFs or open-access PubMed Central pages.
+> Software development of this Python codebase was AI-assisted; the runtime verification engine itself is **100% deterministic Python/SciPy**, and every showcased `HARD_ERROR` finding in the verified sets (`15/15` Alzheimer's papers + `9/9` targeted top Parkinson's & Phase 3 papers) was independently confirmed verbatim by human visual inspection of published PDFs or open-access PubMed Central pages.
 
 ---
 
-## Verified Benchmark Results (`2015–2026` Alzheimer's & Dementia `CC-BY`/`CC0` RCTs)
+## Multi-Cohort Benchmark Results (`279` Validated `CC-BY`/`CC0` RCTs)
 
-Across the complete `2015–2026` Europe PMC `CC-BY`/`CC0` candidate pool (`229` screened articles → **`122` validated completed RCT results papers**, **`415` JATS XML tables**, **`114` unique ClinicalTrials.gov trials**, `0` remaining candidates):
+Across three complete, non-overlapping Europe PMC `CC-BY`/`CC0` RCT cohorts (**`279` validated completed RCT results papers**, **`910` JATS XML tables**, **`266` unique ClinicalTrials.gov records**):
 
-| Metric | Verified Result | Notes |
-| :--- | :---: | :--- |
-| **Papers with `>= 1` `HARD_ERROR`** | **`15 / 122` (`12.3%`)** | **`38` verified hard errors (`15/15` visually confirmed verbatim by eye)** |
-| **Papers with `>= 1` `REGISTRY_FLAG`** | **`92 / 122` (`75.4%`)** | `63` completed >12mo with no results posted, `15` `UNKNOWN` status, `38` enrollment mismatches (`>25%`) |
-| **`SOFT_CHECK`s / `OCR_WARNING`s** | `270` / `2` | Separated cleanly from hard bounds (minor rounding `0.1–1.0 pp`, possible missing-data `%` shifts) |
-| **Unit Tests** | **`13 / 13` passing** | Tested regression guards + `.docx`, `.xlsx`, and offline HTML pre-submission QC reports |
+| Cohort | Validated RCTs (`XML` Tables) | `HARD_ERROR` Papers (`Visual Verified`) | `REGISTRY_FLAG` Papers | Details & Evidence |
+| :--- | :---: | :---: | :---: | :--- |
+| **Alzheimer's & Dementia (`2015–2026`)** | `122` (`415` tables) | **`15 / 122` (`12.3%`)** (`15/15` verified) | `92 / 122` (`75.4%`) | [verified_findings.md](corpus/verified_findings.md) · [Audit Report](corpus/alzheimers_rct_audit_report.md) |
+| **Parkinson's Disease (`2015–2026`)** | `84` (`266` tables) | **`13 / 84` (`15.5%`)** (`4/4` top verified) | `73 / 84` (`86.9%`) | [verified_findings.md](corpus_parkinsons/verified_findings.md) · [Audit Report](corpus_parkinsons/parkinsons_rct_audit_report.md) |
+| **Cross-Medicine `Phase 3` (`2024–2026`)** | `73` (`229` tables) | **`7 / 73` (`9.6%`)** (`5/5` top verified) | `45 / 73` (`61.6%`) | [verified_findings.md](corpus_phase3/verified_findings.md) · [Audit Report](corpus_phase3/phase3_rct_audit_report.md) |
 
-See the full write-up in [corpus/preprint_meta_research_note.md](corpus/preprint_meta_research_note.md) and paper-by-paper visual evidence in [corpus/verified_findings.md](corpus/verified_findings.md) + [corpus/pdf_verification/](corpus/pdf_verification/).
+- **Unit Tests:** **`20 / 20` passing** (including `.docx`/`.xlsx`/HTML pre-submission QC reports, Carlisle–Stouffer, GRIMMER, copy-paste duplication, and cross-specialty regressions).
+- **Weekly Watchdog:** Automated weekly scanner ([engine/watchdog.py](engine/watchdog.py) + [.github/workflows/weekly_watchdog.yml](.github/workflows/weekly_watchdog.yml)) for newly published Europe PMC `CC-BY` RCTs.
+
+See the full write-up in [corpus/preprint_meta_research_note.md](corpus/preprint_meta_research_note.md) and visual PDF/PMC evidence across [corpus/pdf_verification/](corpus/pdf_verification/) and [corpus_parkinsons/pdf_verification/](corpus_parkinsons/pdf_verification/).
 
 ---
 
@@ -55,11 +57,12 @@ python -m engine.cli path/to/paper.xml --trial-json path/to/NCT12345678.json --j
 
 ---
 
-## Implemented Deterministic Checks (`18` Rules)
+## Implemented Deterministic Checks (`21` Rules)
 
 - **Counts & Totals (`engine/checks/counts.py`)**: `n_gt_N`, impossible low `%` (`n_pct_mismatch` with missing-data separation), split-column `| n | % |`, `Total == sum(arms)` (skipping per-row valid-`N` columns), `Male + Female > N` overflow.
 - **Biostatistics & Distributions (`engine/checks/stats.py`)**: inverted CIs (`low > high`), point estimates outside CI, GRIM test on integer cognitive scales, CI-vs-*p* discordance, inline `statcheck` (`t`, `F`, `χ²`), `total_mean_impossible`, Law of Total Variance `total_sd_impossible`, Altman–Bland `ci_implied_pvalue_mismatch`, `pvalue_from_mean_sd_mismatch` (`±0.5 ULP` + Student/Welch), and `pvalue_from_2x2_mismatch` (`±0.5 ULP` + Pearson/Yates/Fisher + `rowspan` RxC/paired-dyad/ANCOVA guards).
 - **Clinical & Formatting (`engine/checks/clinical.py`, `ocr_quality.py`)**: Systolic < Diastolic BP swaps, inverted min–max & IQR bounds, physiological/scale bounds (`MMSE/MoCA`, `BMI`, `Age`, `p in [0, 1]`), comma decimal & garbled OCR artifact detection.
+- **Integrity & Duplication (`engine/checks/integrity.py`)**: `duplicate_data_row_block`, `duplicate_data_arm_block`, `baseline_carlisle_stouffer_extreme` (Carlisle–Stouffer baseline *p*-value synthesis), and `grimmer_impossible_sd` (GRIMMER SD possibility check).
 - **Registry Alignment (`engine/checks/registry.py`)**: ClinicalTrials.gov >12-month results overdue, `UNKNOWN` status despite publication, and `>25%` enrollment deltas.
 
 ---

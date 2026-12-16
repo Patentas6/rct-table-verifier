@@ -1,0 +1,1131 @@
+[
+  {
+    "pmcid": "PMC13796750",
+    "pmid": "43095103",
+    "doi": "10.1093/skinhd/vzag111",
+    "title": "Clinical trial exit interviews in patients with moderate-to-severe chronic hand eczema: perspectives on disease burden and treatment experiences with delgocitinib cream in the phase III DELTA 1 trial.",
+    "journal": "Skin health and disease",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13796750",
+    "primary_nct": "NCT04871711",
+    "all_ncts": [
+      "NCT04871711"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13808618",
+    "pmid": "43083818",
+    "doi": "10.3390/vaccines14110988",
+    "title": "Safety, Immunogenicity, and Lot-to-Lot Consistency of a Halal-Certified ACYW135 Meningococcal Conjugate Vaccine (CRM197) in Healthy Indonesian Adults: A Phase 3, Randomised, Positive-Controlled, Non-Inferiority Trial.",
+    "journal": "Vaccines",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13808618",
+    "primary_nct": "NCT06131554",
+    "all_ncts": [
+      "NCT06131554"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13781277",
+    "pmid": "43050612",
+    "doi": "10.1093/ecco-jcc/jjag174",
+    "title": "Efficacy and safety of microfragmented autologous adipose tissue transplantation for perianal fistulas in Crohn's disease (ATTIC): a phase 3 multicenter randomized controlled trial.",
+    "journal": "Journal of Crohn's & colitis",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13781277",
+    "primary_nct": "NCT05594862",
+    "all_ncts": [
+      "NCT05594862"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13768175",
+    "pmid": "42834229",
+    "doi": "10.1038/s41591-026-04713-y",
+    "title": "Oral small-molecule GLP-1RA safiglipron versus dapagliflozin in type 2 diabetes: a randomized, double-blind, active-comparator-controlled phase 3 trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13768175",
+    "primary_nct": "NCT06589765",
+    "all_ncts": [
+      "NCT06589765",
+      "NCT06904105",
+      "NCT07625774"
+    ],
+    "xml_table_count": 6
+  },
+  {
+    "pmcid": "PMC13768182",
+    "pmid": "42742182",
+    "doi": "10.1038/s41591-026-04670-6",
+    "title": "Eplontersen with and without background transthyretin stabilizers in transthyretin amyloid cardiomyopathy: secondary analysis of a phase 3, randomized controlled trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13768182",
+    "primary_nct": "NCT04136171",
+    "all_ncts": [
+      "NCT04136171",
+      "NCT05667493"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13719225",
+    "pmid": "42898002",
+    "doi": "10.1093/oncolo/oyag421",
+    "title": "Long-term efficacy, clinical outcomes, and safety of vimseltinib in patients with tenosynovial giant cell tumor: results from the MOTION phase 3 trial.",
+    "journal": "The oncologist",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13719225",
+    "primary_nct": "NCT05059262",
+    "all_ncts": [
+      "NCT05059262"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13634175",
+    "pmid": "42830869",
+    "doi": "10.1002/mco2.70998",
+    "title": "Envonalkib Versus Crizotinib in Treatment-Naive &lt;i&gt;ALK&lt;/i&gt;-Positive Non-Small Cell Lung Cancer: Final Efficacy and Biomarker Analyses of the Randomized Phase III Study.",
+    "journal": "MedComm",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13634175",
+    "primary_nct": "NCT04009317",
+    "all_ncts": [
+      "NCT04009317"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13668648",
+    "pmid": "42680950",
+    "doi": "10.1038/s41591-026-04565-6",
+    "title": "Atezolizumab in early triple-negative breast cancer: the randomized phase 3 NSABP B-59/GeparDouze trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13668648",
+    "primary_nct": "NCT03281954",
+    "all_ncts": [
+      "NCT03281954"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13715975",
+    "pmid": "42413960",
+    "doi": "10.1093/cid/ciag408",
+    "title": "Subgroup Analysis of Pooled Phase 3 Efficacy Data From Two Randomized Trials of Gepotidacin Versus Nitrofurantoin in Uncomplicated Urinary Tract Infections (EAGLE-2 and EAGLE-3) Including Participants With Uropathogens Not-Susceptible to Nitrofurantoin.",
+    "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13715975",
+    "primary_nct": "NCT04020341",
+    "all_ncts": [
+      "NCT04020341",
+      "NCT04187144"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13537127",
+    "pmid": "41830344",
+    "doi": "10.1093/cid/ciag171",
+    "title": "Safety and Tolerability of Oral Islatravir Once Monthly as Pre-exposure Prophylaxis in Cisgender Men and Transgender Women Who Have an Elevated Likelihood of HIV-1 Exposure: Results From the IMPOWER-24 Randomized Phase 3 Study.",
+    "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13537127",
+    "primary_nct": "NCT04652700",
+    "all_ncts": [
+      "NCT04652700",
+      "NCT07044297",
+      "NCT07071623"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13257860",
+    "pmid": "42179186",
+    "doi": "10.1093/oncolo/oyag201",
+    "title": "Add-on parsaclisib for patients with myelofibrosis and suboptimal response to ruxolitinib: a randomized phase 3 study.",
+    "journal": "The oncologist",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13257860",
+    "primary_nct": "NCT04551053",
+    "all_ncts": [
+      "NCT04551053",
+      "NCT04551066"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13278967",
+    "pmid": "41917160",
+    "doi": "10.1038/s41591-026-04315-8",
+    "title": "Benralizumab versus placebo for hypereosinophilic syndrome: a randomized, placebo-controlled phase 3 trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13278967",
+    "primary_nct": "NCT04191304",
+    "all_ncts": [
+      "NCT04191304"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13278949",
+    "pmid": "41896648",
+    "doi": "10.1038/s41591-026-04323-8",
+    "title": "Gotistobart or docetaxel in metastatic squamous non-small cell lung cancer: stage 1 of the randomized phase 3 PRESERVE-003 trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13278949",
+    "primary_nct": "NCT05671510",
+    "all_ncts": [
+      "NCT05671510"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13206187",
+    "pmid": "41619193",
+    "doi": "10.1002/bcp.70464",
+    "title": "Main factors associated with variability in the assessment of the objective response rate. A re-analysis of the PHEREXA phase 3 clinical trial.",
+    "journal": "British journal of clinical pharmacology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13206187",
+    "primary_nct": "NCT01026142",
+    "all_ncts": [
+      "NCT01026142",
+      "NCT03807778"
+    ],
+    "xml_table_count": 5
+  },
+  {
+    "pmcid": "PMC13190300",
+    "pmid": "41942646",
+    "doi": "10.1038/s41591-026-04282-0",
+    "title": "Isatuximab, carfilzomib, lenalidomide and dexamethasone in newly diagnosed multiple myeloma: a randomized phase 3 trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13190300",
+    "primary_nct": "NCT04483739",
+    "all_ncts": [
+      "NCT04483739"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13189680",
+    "pmid": "41711453",
+    "doi": "10.1093/cid/ciag108",
+    "title": "Respiratory Syncytial Virus Vaccination in Solid Organ Transplant Recipients: Interim Findings From a Phase 3 Trial of mRNA-1345.",
+    "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13189680",
+    "primary_nct": "NCT06067230",
+    "all_ncts": [
+      "NCT06067230"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13164208",
+    "pmid": "42122978",
+    "doi": "10.3390/jcm15093246",
+    "title": "Efficacy and Safety of Vilaprisan in the Treatment of Uterine Fibroids: Data from ASTEROID 5, a Phase 3 Multicenter Randomized Controlled Trial.",
+    "journal": "Journal of clinical medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13164208",
+    "primary_nct": "NCT03240523",
+    "all_ncts": [
+      "NCT03240523"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12933228",
+    "pmid": "41703984",
+    "doi": "10.1002/oby.70125",
+    "title": "Setmelanotide in Bardet-Biedl Syndrome: A 52-Week Comparison of Phase 3 Trial Participants With a Matched Registry Cohort.",
+    "journal": "Obesity (Silver Spring, Md.)",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12933228",
+    "primary_nct": "NCT03746522",
+    "all_ncts": [
+      "NCT03746522",
+      "NCT04966741"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13004695",
+    "pmid": "41540106",
+    "doi": "10.1038/s41591-025-04138-z",
+    "title": "Genotype-stratified adjunctive dexamethasone for tuberculous meningitis in HIV-negative adults: a randomized controlled phase 3 trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13004695",
+    "primary_nct": "NCT03100786",
+    "all_ncts": [
+      "NCT03100786"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13017578",
+    "pmid": "41001841",
+    "doi": "10.1093/sleep/zsaf291",
+    "title": "Efficacy and safety of vornorexant in Japanese patients with insomnia: a randomized, placebo-controlled phase 3 pivotal study.",
+    "journal": "Sleep",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13017578",
+    "primary_nct": "NCT05453136",
+    "all_ncts": [
+      "NCT05453136"
+    ],
+    "xml_table_count": 5
+  },
+  {
+    "pmcid": "PMC12875868",
+    "pmid": "41526617",
+    "doi": "10.1038/s41375-025-02859-1",
+    "title": "Randomized phase 3 trial of Ropeginterferon alfa-2b versus surveillance after tyrosine kinase inhibitor discontinuation in chronic myeloid leukemia (ENDURE/CML-IX).",
+    "journal": "Leukemia",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12875868",
+    "primary_nct": "NCT03117816",
+    "all_ncts": [
+      "NCT03117816"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC12923111",
+    "pmid": "41520166",
+    "doi": "10.1093/oncolo/oyag007",
+    "title": "Granisetron transdermal delivery system versus palonosetron in the prevention of long-delayed nausea and vomiting: a phase III randomized trial.",
+    "journal": "The oncologist",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12923111",
+    "primary_nct": "NCT04912271",
+    "all_ncts": [
+      "NCT04912271"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13016965",
+    "pmid": "41321121",
+    "doi": "10.1093/cid/ciaf632",
+    "title": "Cytomegalovirus (CMV)-Specific Cell-Mediated Immunity for Prediction of Postprophylaxis CMV Disease in a Phase 3 Trial of Letermovir Versus Valganciclovir Prophylaxis in Donor CMV-Seropositive/Recipient CMV-Seronegative Kidney Transplant Recipients.",
+    "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13016965",
+    "primary_nct": "NCT03443869",
+    "all_ncts": [
+      "NCT03443869"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13016758",
+    "pmid": "41208546",
+    "doi": "10.1093/cid/ciaf604",
+    "title": "A Phase 3, Randomized Trial Investigating the Safety, Tolerability, and Immunogenicity of V116, an Adult-Specific Pneumococcal Conjugate Vaccine, in Pneumococcal Vaccine-Na\u00efve Adults 18-64 Years of Age at Increased Risk of Pneumococcal Disease, STRIDE-8.",
+    "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13016758",
+    "primary_nct": "NCT05696080",
+    "all_ncts": [
+      "NCT05696080"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13713518",
+    "pmid": "42952621",
+    "doi": "10.3389/fimmu.2026.1894231",
+    "title": "Selected adverse events during the 12-week induction period of a phase III trial of vunakizumab: an exploratory &lt;i&gt;post-hoc&lt;/i&gt; analysis.",
+    "journal": "Frontiers in immunology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13713518",
+    "primary_nct": "NCT04839016",
+    "all_ncts": [
+      "NCT04839016"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13582388",
+    "pmid": "42756146",
+    "doi": "10.3389/fimmu.2026.1894773",
+    "title": "Immunogenicity and safety of a single dose of adjuvanted RSVPreF3 vaccine in adults \u226560 years of age in China: results from a phase 3 immunobridging trial.",
+    "journal": "Frontiers in immunology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13582388",
+    "primary_nct": "NCT06551181",
+    "all_ncts": [
+      "NCT06551181"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13533956",
+    "pmid": "42688305",
+    "doi": "10.3389/fimmu.2026.1901212",
+    "title": "A phase III clinical trial on the immunogenicity of a tetanus vaccine, adsorbed in individuals aged 18 years and above in China.",
+    "journal": "Frontiers in immunology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13533956",
+    "primary_nct": "NCT06120751",
+    "all_ncts": [
+      "NCT06120751"
+    ],
+    "xml_table_count": 7
+  },
+  {
+    "pmcid": "PMC13286926",
+    "pmid": "42344898",
+    "doi": "10.3389/fimmu.2026.1810418",
+    "title": "SSGJ-608 in moderate-to-severe plaque psoriasis: a multicenter, randomized, open-label, phase 3 study.",
+    "journal": "Frontiers in immunology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13286926",
+    "primary_nct": "NCT06299982",
+    "all_ncts": [
+      "NCT06299982"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12944986",
+    "pmid": "41746067",
+    "doi": "10.3390/vaccines14020146",
+    "title": "Immunogenicity and Safety of the ExPEC9V &lt;i&gt;Escherichia coli&lt;/i&gt; Vaccine Co-Administered with a High-Dose Influenza Vaccine in Older Adults: A Placebo-Controlled, Randomized, Phase 3 Study.",
+    "journal": "Vaccines",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12944986",
+    "primary_nct": "NCT06134804",
+    "all_ncts": [
+      "NCT04899336",
+      "NCT06134804"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC12858396",
+    "pmid": "41514054",
+    "doi": "10.1038/s43018-025-01085-z",
+    "title": "Suvemcitug plus chemotherapy in women with platinum-resistant recurrent ovarian cancer: the SCORES randomized, double-blinded, phase 3 trial.",
+    "journal": "Nature cancer",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12858396",
+    "primary_nct": "NCT04908787",
+    "all_ncts": [
+      "NCT04908787"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC12881390",
+    "pmid": "41501026",
+    "doi": "10.1038/s41467-025-68165-7",
+    "title": "Efficacy and safety of cAMP signalling-biased GLP-1 analogue ecnoglutide monotherapy versus placebo in patients with type 2 diabetes (EECOH-1): a multi-centre, randomised, double-blind, placebo-controlled, phase 3 trial.",
+    "journal": "Nature communications",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12881390",
+    "primary_nct": "NCT05680155",
+    "all_ncts": [
+      "NCT04994288",
+      "NCT05680129",
+      "NCT05680155"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12862366",
+    "pmid": "41092316",
+    "doi": "10.1093/rheumatology/keaf536",
+    "title": "Secukinumab in active lupus nephritis: results from a phase III randomized, placebo-controlled study (SELUNE) and an open-label extension study.",
+    "journal": "Rheumatology (Oxford, England)",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12862366",
+    "primary_nct": "NCT04181762",
+    "all_ncts": [
+      "NCT04181762",
+      "NCT05232864"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC12846691",
+    "pmid": "41600920",
+    "doi": "10.3390/vaccines14010003",
+    "title": "Randomized Phase 3 Trial Evaluating the Safety, Tolerability, and Immunogenicity of V114, a 15-Valent PCV, Followed by PPSV23 6 Months Later (PNEU-DAY): Subgroup Analysis in Adults 18-49 Years of Age Enrolled at Center for Indigenous Health Sites.",
+    "journal": "Vaccines",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12846691",
+    "primary_nct": "NCT03547167",
+    "all_ncts": [
+      "NCT03547167"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12831337",
+    "pmid": "41420162",
+    "doi": "10.1186/s12936-025-05716-9",
+    "title": "Cost and cost-effectiveness of attractive targeted sugar baits (ATSB) in the context of a phase III cluster randomized control trial in Western Province, Zambia.",
+    "journal": "Malaria journal",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12831337",
+    "primary_nct": "NCT04800055",
+    "all_ncts": [
+      "NCT04800055"
+    ],
+    "xml_table_count": 5
+  },
+  {
+    "pmcid": "PMC12714862",
+    "pmid": "41413016",
+    "doi": "10.1038/s41392-025-02475-6",
+    "title": "Novel CDK2/4/6 inhibitor culmerciclib (TQB3616) plus fulvestrant in previously treated, HR-positive, HER2-negative advanced breast cancer: a randomized, double-blind, phase 3 trial.",
+    "journal": "Signal transduction and targeted therapy",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12714862",
+    "primary_nct": "NCT05375461",
+    "all_ncts": [
+      "NCT03850873",
+      "NCT04796623",
+      "NCT05375461",
+      "NCT06702618"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12698704",
+    "pmid": "41381424",
+    "doi": "10.1038/s41392-025-02492-5",
+    "title": "Efficacy and safety of L-oxiracetam on cognitive function in patients with traumatic brain injury: a multicentre, randomised, double-blind, phase 3 clinical trial.",
+    "journal": "Signal transduction and targeted therapy",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12698704",
+    "primary_nct": "NCT04205565",
+    "all_ncts": [
+      "NCT04205565"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12705465",
+    "pmid": "41109920",
+    "doi": "10.1038/s41591-025-04032-8",
+    "title": "Adjuvant nivolumab and relatlimab in stage III/IV melanoma: the randomized phase 3 RELATIVITY-098 trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12705465",
+    "primary_nct": "NCT05002569",
+    "all_ncts": [
+      "NCT03470922",
+      "NCT05002569"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC12705445",
+    "pmid": "41057655",
+    "doi": "10.1038/s41591-025-03961-8",
+    "title": "Niraparib and abiraterone acetate plus prednisone for HRR-deficient metastatic castration-sensitive prostate cancer: a randomized phase 3 trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12705445",
+    "primary_nct": "NCT04497844",
+    "all_ncts": [
+      "NCT02677896",
+      "NCT03871816",
+      "NCT04493853",
+      "NCT04497844",
+      "NCT04821622"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC12705446",
+    "pmid": "41023483",
+    "doi": "10.1038/s41591-025-03977-0",
+    "title": "Full-spectrum extract from Cannabis sativa DKJ127 for chronic low back pain: a phase 3 randomized placebo-controlled trial.",
+    "journal": "Nature medicine",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12705446",
+    "primary_nct": "NCT04940741",
+    "all_ncts": [
+      "NCT04940741"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12737780",
+    "pmid": "41441657",
+    "doi": "10.3390/vaccines13121190",
+    "title": "The Safety and Immunogenicity of a 13-Valent Pneumococcal Polysaccharide Conjugate Vaccine (CRM197/TT) in 12-23-Month Children: A Double-Blind, Randomized, Phase III Trial in China.",
+    "journal": "Vaccines",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12737780",
+    "primary_nct": "NCT04841369",
+    "all_ncts": [
+      "NCT04841369"
+    ],
+    "xml_table_count": 5
+  },
+  {
+    "pmcid": "PMC12628279",
+    "pmid": "41257453",
+    "doi": "10.1002/clt2.70121",
+    "title": "Efficacy and Safety of Stapokibart in Adults With Moderate-to-Severe Atopic Dermatitis With and Without Type 2 Comorbidities: A Post Hoc Analysis of a Phase 3 Trial.",
+    "journal": "Clinical and translational allergy",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12628279",
+    "primary_nct": "NCT05265923",
+    "all_ncts": [
+      "NCT05265923",
+      "NCT05761028",
+      "NCT06525597",
+      "NCT06547333"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13540314",
+    "pmid": "42472670",
+    "doi": "10.1002/ajh.70445",
+    "title": "Eltrombopag Added to Standard Immunosuppressive Treatment as Front-Line Therapy for Severe Aplastic Anemia: Long-Term Outcomes of the Phase-3 Randomized Superiority EBMT-SAAWP RACE Study.",
+    "journal": "American journal of hematology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13540314",
+    "primary_nct": "NCT02009747",
+    "all_ncts": [
+      "NCT02009747"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13588796",
+    "pmid": "42760319",
+    "doi": "10.1038/s41392-026-02951-7",
+    "title": "A randomized, double-blind, active-controlled phase 3 multicenter trial of rHSA for cirrhotic ascites.",
+    "journal": "Signal transduction and targeted therapy",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13588796",
+    "primary_nct": "NCT06553456",
+    "all_ncts": [
+      "NCT05249374",
+      "NCT05858853",
+      "NCT06553456"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13517642",
+    "pmid": "42646694",
+    "doi": "10.3390/vaccines14080677",
+    "title": "Phase 3 Randomized Study Investigating the Safety, Tolerability, and Immunogenicity of a Combination Modified Messenger RNA Vaccine Against Influenza and COVID-19 in Healthy Adults.",
+    "journal": "Vaccines",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13517642",
+    "primary_nct": "NCT06178991",
+    "all_ncts": [
+      "NCT06178991"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13550677",
+    "pmid": "42406777",
+    "doi": "10.1093/humrep/deag106",
+    "title": "Linzagolix versus leuprorelin in Japanese women with uterine leiomyomas: a phase 3, randomized, active-controlled, non-inferiority trial.",
+    "journal": "Human reproduction (Oxford, England)",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13550677",
+    "primary_nct": "NCT05440383",
+    "all_ncts": [
+      "NCT05440383"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13473019",
+    "pmid": "42493571",
+    "doi": "10.1038/s41591-026-04534-z",
+    "title": "Povorcitinib for hidradenitis suppurativa: the randomized, double-blind, placebo-controlled STOP-HS1 and STOP-HS2 phase 3 trials.",
+    "journal": "Nature medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13473019",
+    "primary_nct": "NCT05620823",
+    "all_ncts": [
+      "NCT05620823",
+      "NCT05620836",
+      "NCT06212999"
+    ],
+    "xml_table_count": 5
+  },
+  {
+    "pmcid": "PMC13700443",
+    "pmid": "42928144",
+    "doi": "10.1186/s12876-026-05017-8",
+    "title": "Dupilumab improves clinical outcome assessments in children with eosinophilic esophagitis in a randomized phase 3 study.",
+    "journal": "BMC gastroenterology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13700443",
+    "primary_nct": "NCT04394351",
+    "all_ncts": [
+      "NCT03633617",
+      "NCT04394351"
+    ],
+    "xml_table_count": 1
+  },
+  {
+    "pmcid": "PMC13318230",
+    "pmid": "42148495",
+    "doi": "10.1093/ajrccm/aamag215",
+    "title": "Aroxybutynin and atomoxetine (AD109) for obstructive sleep apnea: a randomized phase 3 trial (SynAIRgy).",
+    "journal": "American journal of respiratory and critical care medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13318230",
+    "primary_nct": "NCT05813275",
+    "all_ncts": [
+      "NCT04631107",
+      "NCT05071612",
+      "NCT05813275"
+    ],
+    "xml_table_count": 8
+  },
+  {
+    "pmcid": "PMC13640251",
+    "pmid": "42432760",
+    "doi": "10.1186/s13223-026-01054-w",
+    "title": "Efficacy and safety of the tree sublingual immunotherapy tablet in the subpopulation of Canadian children with allergic rhinitis and/or conjunctivitis: phase III trial results.",
+    "journal": "Allergy, asthma, and clinical immunology : official journal of the Canadian Society of Allergy and Clinical Immunology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13640251",
+    "primary_nct": "NCT04878354",
+    "all_ncts": [
+      "NCT04878354"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13403078",
+    "pmid": "42517149",
+    "doi": "10.1093/ofid/ofag438",
+    "title": "Oral Gepotidacin for the Treatment of Uncomplicated Urogenital Gonorrhea: Nucleic Acid Amplification Testing Outcomes in a Randomized, Multicenter Phase 3 Trial (EAGLE-1).",
+    "journal": "Open forum infectious diseases",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13403078",
+    "primary_nct": "NCT04010539",
+    "all_ncts": [
+      "NCT04010539"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13644246",
+    "pmid": "42436536",
+    "doi": "10.1186/s12916-026-05064-8",
+    "title": "Randomized, multicenter phase 3 study evaluating radiotherapy versus concurrent chemoradiotherapy in nasopharyngeal carcinoma patients achieving CR/PR after induction chemotherapy.",
+    "journal": "BMC medicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13644246",
+    "primary_nct": "NCT03015727",
+    "all_ncts": [
+      "NCT03015727"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12592728",
+    "pmid": "41198718",
+    "doi": "10.1038/s41598-025-22659-y",
+    "title": "Anxiety, repetitive and restricted behaviors and interests, and social communication in autistic adults: an exploratory analysis of a phase 3, randomized clinical trial.",
+    "journal": "Scientific reports",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12592728",
+    "primary_nct": "NCT03504917",
+    "all_ncts": [
+      "NCT03504917"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12635004",
+    "pmid": "41264134",
+    "doi": "10.1186/s41687-025-00945-7",
+    "title": "Psychometric evaluation of a pediatric functional constipation symptom diary using randomized phase 3 clinical trial data.",
+    "journal": "Journal of patient-reported outcomes",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12635004",
+    "primary_nct": "NCT04026113",
+    "all_ncts": [
+      "NCT04026113"
+    ],
+    "xml_table_count": 6
+  },
+  {
+    "pmcid": "PMC13538731",
+    "pmid": "42473259",
+    "doi": "10.1111/dom.71076",
+    "title": "Insulin, Semaglutide and Dapagliflozin in Adults With Type 1 Diabetes: Design and Methods of Triple Therapy for Type 1 Diabetes (TTT1)-An International Phase 3 Clinical Trial.",
+    "journal": "Diabetes, obesity & metabolism",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13538731",
+    "primary_nct": "NCT03899402",
+    "all_ncts": [
+      "NCT03899402"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13646863",
+    "pmid": "42543660",
+    "doi": "10.1111/1346-8138.70425",
+    "title": "Exploratory MRI and Clinical Marker Analysis of Pustulotic Arthro-Osteitis Disease Activity From a Phase 3 Brodalumab Trial.",
+    "journal": "The Journal of dermatology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13646863",
+    "primary_nct": "NCT04061252",
+    "all_ncts": [
+      "NCT04061252"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC12497957",
+    "pmid": "39656748",
+    "doi": "10.1093/cid/ciae596",
+    "title": "Lower Respiratory Tract Infections Following Respiratory Syncytial Virus Monoclonal Antibody Nirsevimab Immunization Versus Placebo: Analysis From a Phase 3 Randomized Clinical Trial (MELODY).",
+    "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+    "pub_year": "2025",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12497957",
+    "primary_nct": "NCT03979313",
+    "all_ncts": [
+      "NCT02878330",
+      "NCT03979313",
+      "NCT05437510"
+    ],
+    "xml_table_count": 1
+  },
+  {
+    "pmcid": "PMC13502855",
+    "pmid": "42639594",
+    "doi": "10.1097/txd.0000000000001990",
+    "title": "Favorable Adherence and Tolerability of Letermovir Versus Valganciclovir for Cytomegalovirus Prophylaxis in Kidney Transplant Recipients Aged 65 y or Older: Findings From a Randomized, Phase 3 Trial.",
+    "journal": "Transplantation direct",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13502855",
+    "primary_nct": "NCT03443869",
+    "all_ncts": [
+      "NCT03443869"
+    ],
+    "xml_table_count": 1
+  },
+  {
+    "pmcid": "PMC13478025",
+    "pmid": "42604879",
+    "doi": "10.1007/s00280-026-04939-0",
+    "title": "Pharmacokinetic and pharmacodynamic sub-study of trans-arterial vs. intravenous gemcitabine in the TIGeR-PaC phase 3 clinical trial.",
+    "journal": "Cancer chemotherapy and pharmacology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13478025",
+    "primary_nct": "NCT03257033",
+    "all_ncts": [
+      "NCT03257033"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13529901",
+    "pmid": "41986580",
+    "doi": "10.1007/s12185-026-04211-4",
+    "title": "Belantamab mafodotin, bortezomib, and dexamethasone for RRMM in the Japan expansion cohort of the phase 3 DREAMM-7 trial.",
+    "journal": "International journal of hematology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13529901",
+    "primary_nct": "NCT04246047",
+    "all_ncts": [
+      "NCT04246047"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13582098",
+    "pmid": "42749858",
+    "doi": "10.1007/s00520-026-11155-2",
+    "title": "Effects of self-acupressure on the fatigue-sleep disturbance-depression symptom cluster in breast cancer survivors: a phase III randomised controlled trial.",
+    "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13582098",
+    "primary_nct": "NCT06412107",
+    "all_ncts": [
+      "NCT06412107"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13401542",
+    "pmid": "42298056",
+    "doi": "10.1007/s10147-026-03042-x",
+    "title": "Efficacy and safety of subcutaneous mosunetuzumab plus polatuzumab vedotin in patients with relapsed/refractory large B-cell lymphoma: Japan subgroup analysis of the phase III SUNMO trial.",
+    "journal": "International journal of clinical oncology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13401542",
+    "primary_nct": "NCT05171647",
+    "all_ncts": [
+      "NCT05171647"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13364796",
+    "pmid": "42439956",
+    "doi": "10.1007/s00280-026-04920-x",
+    "title": "Pharmacologic de-escalation of dexamethasone during weekly paclitaxel: a randomized phase III trial evaluating safety, endocrine effects, and quality of life.",
+    "journal": "Cancer chemotherapy and pharmacology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13364796",
+    "primary_nct": "NCT04350229",
+    "all_ncts": [
+      "NCT04350229"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13688683",
+    "pmid": "42924082",
+    "doi": "10.1159/lic/admag001",
+    "title": "Outcomes by Comorbidities with Tremelimumab and Durvalumab in the Randomized, Controlled Phase 3 HIMALAYA Study in Unresectable Hepatocellular Carcinoma.",
+    "journal": "Liver cancer",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13688683",
+    "primary_nct": "NCT03298451",
+    "all_ncts": [
+      "NCT03298451"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13452872",
+    "pmid": "42298272",
+    "doi": "10.1007/s10384-026-01351-2",
+    "title": "Long-term safety and efficacy of sepetaprost, with or without timolol, in patients with open-angle glaucoma or ocular hypertension: results from the randomised, phase 3 ANGEL-J2 study.",
+    "journal": "Japanese journal of ophthalmology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13452872",
+    "primary_nct": "NCT05503901",
+    "all_ncts": [
+      "NCT05503901"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13452788",
+    "pmid": "42298273",
+    "doi": "10.1007/s10384-026-01350-3",
+    "title": "Efficacy and safety of sepetaprost in patients with primary open-angle glaucoma or ocular hypertension: results from the randomised, phase 3 ANGEL-J1 study.",
+    "journal": "Japanese journal of ophthalmology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13452788",
+    "primary_nct": "NCT05495061",
+    "all_ncts": [
+      "NCT05495061"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13251588",
+    "pmid": "41933275",
+    "doi": "10.1111/apt.70630",
+    "title": "Seladelpar Improved Itch, Itch-Related Sleep Disturbance and Measures of Fatigue in Patients With Primary Biliary Cholangitis and Pruritus in the Phase 3 RESPONSE Trial.",
+    "journal": "Alimentary pharmacology & therapeutics",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13251588",
+    "primary_nct": "NCT04620733",
+    "all_ncts": [
+      "NCT04620733"
+    ],
+    "xml_table_count": 2
+  },
+  {
+    "pmcid": "PMC13369339",
+    "pmid": "41949794",
+    "doi": "10.1007/s44402-026-00064-w",
+    "title": "Negligible Rebound in Myopia Progression Following Cessation of Treatment with 0.01% Atropine for 3 years: Year-4 Results from the CHAMP Phase 3 Clinical Trial.",
+    "journal": "Ophthalmic & physiological optics : the journal of the British College of Ophthalmic Opticians (Optometrists)",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13369339",
+    "primary_nct": "NCT03350620",
+    "all_ncts": [
+      "NCT03350620"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC13233976",
+    "pmid": "42234197",
+    "doi": "10.1007/s00415-026-13877-z",
+    "title": "Clinical effectiveness of efgartigimod in a broad population of patients with generalized myasthenia gravis: subgroup analyses from a randomized, double\u2011blind, placebo\u2011controlled, phase 3 trial (ADAPT).",
+    "journal": "Journal of neurology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13233976",
+    "primary_nct": "NCT03669588",
+    "all_ncts": [
+      "NCT03669588",
+      "NCT03770403"
+    ],
+    "xml_table_count": 1
+  },
+  {
+    "pmcid": "PMC13357647",
+    "pmid": "42154070",
+    "doi": "10.1007/s00277-026-07006-z",
+    "title": "Acalabrutinib vs chlorambucil plus rituximab in untreated chronic lymphocytic leukemia: A randomized phase 3 Asian study.",
+    "journal": "Annals of hematology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13357647",
+    "primary_nct": "NCT04075292",
+    "all_ncts": [
+      "NCT04075292"
+    ],
+    "xml_table_count": 3
+  },
+  {
+    "pmcid": "PMC13171770",
+    "pmid": "41493718",
+    "doi": "10.1007/s12185-025-04150-6",
+    "title": "Belantamab mafodotin, pomalidomide, and dexamethasone in Japanese patients with RRMM in the phase 3 DREAMM-8 trial.",
+    "journal": "International journal of hematology",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13171770",
+    "primary_nct": "NCT04484623",
+    "all_ncts": [
+      "NCT04484623"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC12784215",
+    "pmid": "41391465",
+    "doi": "10.1016/s0140-6736(25)01953-1",
+    "title": "Zoliflodacin versus ceftriaxone plus azithromycin for treatment of uncomplicated urogenital gonorrhoea: an international, randomised, controlled, open-label, phase 3, non-inferiority clinical trial.",
+    "journal": "Lancet (London, England)",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12784215",
+    "primary_nct": "NCT03959527",
+    "all_ncts": [
+      "NCT03959527"
+    ],
+    "xml_table_count": 4
+  },
+  {
+    "pmcid": "PMC12947645",
+    "pmid": "41768988",
+    "doi": "10.1016/j.eclinm.2025.103719",
+    "title": "Aetiology of sepsis in adults living with HIV in East Africa: a secondary analysis of an open-label, multicentre, randomised, controlled phase 3 trial.",
+    "journal": "EClinicalMedicine",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC12947645",
+    "primary_nct": "NCT04618198",
+    "all_ncts": [
+      "NCT04618198"
+    ],
+    "xml_table_count": 5
+  },
+  {
+    "pmcid": "PMC13706075",
+    "pmid": "42930704",
+    "doi": "10.3390/jof12100739",
+    "title": "In Vitro Terbinafine Susceptibility of Dermatophytes and Mycological Cure Outcomes from a Multicenter Phase III Onychomycosis Trial.",
+    "journal": "Journal of fungi (Basel, Switzerland)",
+    "pub_year": "2026",
+    "license": "cc by",
+    "url": "https://europepmc.org/article/PMC/PMC13706075",
+    "primary_nct": "NCT05279846",
+    "all_ncts": [
+      "NCT05279846"
+    ],
+    "xml_table_count": 1
+  }
+]

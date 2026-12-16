@@ -1,0 +1,37 @@
+[
+  {
+    "pmcid": "PMC13634175",
+    "table_idx": 1,
+    "doi": "10.1002/mco2.70998",
+    "status": "gated",
+    "png": null
+  },
+  {
+    "pmcid": "PMC12875868",
+    "table_idx": 1,
+    "doi": "10.1038/s41375-025-02859-1",
+    "status": "gated",
+    "png": null
+  },
+  {
+    "pmcid": "PMC13016965",
+    "table_idx": 0,
+    "doi": "10.1093/cid/ciaf632",
+    "status": "gated",
+    "png": null
+  },
+  {
+    "pmcid": "PMC13540314",
+    "table_idx": 0,
+    "doi": "10.1002/ajh.70445",
+    "status": "gated",
+    "png": null
+  },
+  {
+    "pmcid": "PMC13369339",
+    "table_idx": 3,
+    "doi": "10.1007/s44402-026-00064-w",
+    "status": "gated",
+    "png": null
+  }
+]

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rct-table-verifier"
-version = "0.2.0"
+version = "0.3.0"
 description = "Deterministic, zero-LLM verification engine for clinical trial .xml, .docx, and .xlsx tables and ClinicalTrials.gov alignment."
 readme = "README.md"
 requires-python = ">=3.11"

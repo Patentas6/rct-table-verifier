@@ -1,6 +1,7 @@
 """Download OA PDFs (via OpenAlex fallback) and render flagged table pages via pypdfium2 (CPU-only)."""
 from __future__ import annotations
 
+import argparse
 import json
 import subprocess
 from collections import defaultdict
@@ -64,12 +65,17 @@ def render_page_png(pdf_path: Path, page_idx: int, out_png: Path, scale: float =
         pdf.close()
 
 
-def _collect_flagged_targets() -> dict[tuple[str, int], list[str]]:
+def _collect_flagged_targets(
+    dataset_path: Path = DATASET_PATH,
+    only_pmcids: set[str] | None = None,
+) -> dict[tuple[str, int], list[str]]:
     """Collect (pmcid, table_idx) -> search keywords for all HARD_ERRORs in the audited dataset."""
-    dataset = json.loads(DATASET_PATH.read_text(encoding="utf-8"))
+    dataset = json.loads(dataset_path.read_text(encoding="utf-8"))
     targets: dict[tuple[str, int], list[str]] = defaultdict(list)
     for paper in dataset:
         pmcid = paper["pmcid"]
+        if only_pmcids is not None and pmcid not in only_pmcids:
+            continue
         tables = paper.get("tables", [])
         for f in paper.get("findings", []):
             if f.get("severity") != "HARD_ERROR":
@@ -93,10 +99,24 @@ def _collect_flagged_targets() -> dict[tuple[str, int], list[str]]:
 
 
 def main() -> None:
-    PDF_DIR.mkdir(parents=True, exist_ok=True)
-    VERIF_DIR.mkdir(parents=True, exist_ok=True)
-    manifest = {p["pmcid"]: p for p in json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))}
-    targets = _collect_flagged_targets()
+    parser = argparse.ArgumentParser(description="Download OA PDFs and render HARD_ERROR table pages.")
+    parser.add_argument("--corpus-dir", type=str, default="corpus")
+    parser.add_argument("--prefix", type=str, default="alzheimers")
+    parser.add_argument("--pmcids", type=str, default="")
+    args = parser.parse_args()
+
+    c_arg = Path(args.corpus_dir)
+    corpus_dir = c_arg if c_arg.is_absolute() else (ROOT / c_arg).resolve()
+    dataset_path = corpus_dir / f"{args.prefix}_rct_dataset.json"
+    manifest_path = corpus_dir / "corpus_manifest.json"
+    pdf_dir = corpus_dir / "pdfs"
+    verif_dir = corpus_dir / "pdf_verification"
+    only_pmcids = {p.strip() for p in args.pmcids.split(",") if p.strip()} or None
+
+    pdf_dir.mkdir(parents=True, exist_ok=True)
+    verif_dir.mkdir(parents=True, exist_ok=True)
+    manifest = {p["pmcid"]: p for p in json.loads(manifest_path.read_text(encoding="utf-8"))}
+    targets = _collect_flagged_targets(dataset_path=dataset_path, only_pmcids=only_pmcids)
     print(f"Found {len(targets)} flagged (pmcid, table_idx) targets with HARD_ERROR.", flush=True)
 
     results = []
@@ -104,13 +124,13 @@ def main() -> None:
         meta = manifest.get(pmcid, {})
         doi = meta.get("doi") or ""
         t_tag = f"table{t_idx + 1}" if t_idx >= 0 else "inline"
-        out_png = VERIF_DIR / f"{pmcid}_{t_tag}.png"
+        out_png = verif_dir / f"{pmcid}_{t_tag}.png"
         if out_png.exists() and out_png.stat().st_size > 10_000:
             print(f"  [CACHED] {pmcid} ({t_tag}) -> {out_png}", flush=True)
             results.append({"pmcid": pmcid, "table_idx": t_idx, "doi": doi, "status": "cached", "png": str(out_png)})
             continue
 
-        pdf_path = PDF_DIR / f"{pmcid}.pdf"
+        pdf_path = pdf_dir / f"{pmcid}.pdf"
         if not is_valid_pdf(pdf_path) and doi:
             print(f"Downloading PDF for {pmcid} (https://doi.org/{doi})...", flush=True)
             run_with_tree_kill(["uv", "run", OA_CLI, "download-pdf", f"https://doi.org/{doi}", str(pdf_path)], timeout_sec=25)
@@ -126,7 +146,7 @@ def main() -> None:
         print(f"  [RENDERED] {pmcid} ({t_tag}): page {page_idx + 1} -> {out_png}", flush=True)
         results.append({"pmcid": pmcid, "table_idx": t_idx, "doi": doi, "page": page_idx + 1, "status": "rendered", "png": str(out_png)})
 
-    (VERIF_DIR / "verification_manifest.json").write_text(json.dumps(results, indent=2), encoding="utf-8")
+    (verif_dir / "verification_manifest.json").write_text(json.dumps(results, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":

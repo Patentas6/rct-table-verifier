@@ -94,6 +94,31 @@ CONTINUOUS_ROW_HINTS = (
     "depression",
     "anxiety",
     "quality of life",
+    "ledd",
+    "mg",
+    "mg/day",
+    "mg/dl",
+    "mmol",
+    "updrs",
+    "mds-updrs",
+    "pdq",
+    "hoehn",
+    "yahr",
+    "bradykinesia",
+    "rigidity",
+    "tremor",
+    "hba1c",
+    "lvef",
+    "ejection fraction",
+    "creatinine",
+    "egfr",
+    "cholesterol",
+    "glucose",
+    "ldl",
+    "hdl",
+    "triglyceride",
+    "hemoglobin",
+    "platelet",
 )
 
 CATEGORICAL_HINTS = (
@@ -387,7 +412,20 @@ def check_counts_table(table: TableData) -> list[Finding]:
     for row_i, row_vals in enumerate(table.rows):
         row_label = row_vals[0].strip() if row_vals else ""
         rl_low = row_label.lower()
-        is_cont = any(h in rl_low for h in CONTINUOUS_ROW_HINTS)
+        col1_low = row_vals[1].strip().lower() if len(row_vals) > 1 else ""
+        has_sibling_mean_sd = any(
+            ci in col_ns
+            and (
+                "±" in row_vals[ci]
+                or bool(re.match(r"^\s*-?\d+\.\d+\s*\(\s*\d+(?:\.\d+)?\s*\)\s*$", row_vals[ci].strip()))
+            )
+            for ci in range(1, len(row_vals))
+        )
+        is_cont = (
+            any(h in rl_low for h in CONTINUOUS_ROW_HINTS)
+            or any(h in col1_low for h in ("mean", "sd", "median", "iqr"))
+            or has_sibling_mean_sd
+        )
         has_row_n = bool(ROW_N_RE.search(row_label))
 
         for col_i, N in col_ns.items():
@@ -401,6 +439,8 @@ def check_counts_table(table: TableData) -> list[Finding]:
             if not is_cont and not has_row_n and "mean" not in hl and "median" not in hl and "event" not in hl:
                 m = N_PCT_RE.match(cell)
                 if m:
+                    if "%" not in cell and float(m.group(2)) > 100.0:
+                        continue
                     has_cat_ctx = ("%" in cell) or any(c in hl or c in rl_low for c in CATEGORICAL_HINTS)
                     if not has_cat_ctx and "." in m.group(2):
                         continue

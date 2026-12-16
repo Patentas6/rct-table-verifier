@@ -3,7 +3,7 @@
 - **Corpus Size:** 122 completed `CC-BY`/`CC0` RCT results papers (415 extracted JATS XML tables)
 - **Papers with `>= 1` HARD_ERROR:** 15/122
 - **Papers with `>= 1` REGISTRY_FLAG:** 92/122
-- **Severity Totals:** {'REGISTRY_FLAG': 116, 'SOFT_CHECK': 270, 'HARD_ERROR': 38, 'OCR_WARNING': 2}
+- **Severity Totals:** {'REGISTRY_FLAG': 116, 'SOFT_CHECK': 271, 'HARD_ERROR': 38, 'OCR_WARNING': 2}
 
 ## Breakdown by Check Rule
 
@@ -22,12 +22,14 @@
 | REGISTRY_FLAG | `completed_without_posted_results` | 63 |
 | REGISTRY_FLAG | `enrollment_mismatch` | 38 |
 | REGISTRY_FLAG | `registry_status_unknown` | 15 |
-| SOFT_CHECK | `n_pct_mismatch_rounding` | 152 |
-| SOFT_CHECK | `possible_missing_data_or_pct_mismatch` | 95 |
+| SOFT_CHECK | `n_pct_mismatch_rounding` | 151 |
+| SOFT_CHECK | `possible_missing_data_or_pct_mismatch` | 94 |
 | SOFT_CHECK | `pvalue_from_2x2_mismatch_minor` | 10 |
 | SOFT_CHECK | `pvalue_from_mean_sd_mismatch_minor` | 7 |
 | SOFT_CHECK | `total_sd_mismatch_minor` | 3 |
 | SOFT_CHECK | `grim_integer_scale` | 2 |
+| SOFT_CHECK | `grimmer_impossible_sd` | 2 |
+| SOFT_CHECK | `baseline_carlisle_stouffer_extreme` | 1 |
 | SOFT_CHECK | `total_weighted_mean_mismatch` | 1 |
 
 ## All `HARD_ERROR` Findings (For Calibration & Verification)
@@ -88,11 +90,18 @@
 
 ## `SOFT_CHECK` Summary (Sample up to 25)
 
+### `baseline_carlisle_stouffer_extreme` (1 flags)
+- **PMC12687098** (Table 1, `16 baseline continuous variables`): Combined Carlisle-Stouffer baseline check across 16 independent continuous rows shows unusually close baseline similarity (p_comb=1); could reflect stratified/minimized randomization, correlated outcomes, SD-vs-SE confusion, or baseline data-entry errors.
+
 ### `grim_integer_scale` (2 flags)
 - **PMC7017567** (Table 2, `MMSE, mean (SD)`): Mean 1.32 is inconsistent with integer scale & N=46 (could reflect imputed/ITT mean or completer sub-N).
 - **PMC11674981** (Table 1, `MMSE`): Mean 23.41 is inconsistent with integer scale & N=53 (could reflect imputed/ITT mean or completer sub-N).
 
-### `n_pct_mismatch_rounding` (152 flags)
+### `grimmer_impossible_sd` (2 flags)
+- **PMC4506459** (Table 1, `Occupational disruptiveness (NPI-NH)`): GRIMMER check: mean=2.67, SD=1.61 cannot arise from any 6 integer scale values (could reflect missing data, imputed ITT scores, or a reporting typo).
+- **PMC4506459** (Table 1, `Occupational disruptiveness (NPI-NH)`): GRIMMER check: mean=3.00, SD=1.49 cannot arise from any 7 integer scale values (could reflect missing data, imputed ITT scores, or a reporting typo).
+
+### `n_pct_mismatch_rounding` (151 flags)
 - **PMC13006054** (Table 1, `Senior high school`): 23/80 = 28.75%, reported 29.1% (diff 0.35 pp).
 - **PMC13006054** (Table 1, `Senior high school`): 14/80 = 17.50%, reported 17.4% (diff 0.10 pp).
 - **PMC13006054** (Table 1, `University or higher`): 51/80 = 63.75%, reported 64.6% (diff 0.85 pp).
@@ -108,9 +117,9 @@
 - **PMC12556587** (Table 1, `University`): 26/178 = 14.61%, reported 14.1% (diff 0.51 pp).
 - **PMC13123222** (Table 1, `Females, N (%)`): 166/232 = 71.55%, reported 71.0% (diff 0.55 pp).
 - **PMC12231701** (Table 1, `Female`): 11/19 = 57.89%, reported 58.8% (diff 0.91 pp).
-- *...and 137 more.*
+- *...and 136 more.*
 
-### `possible_missing_data_or_pct_mismatch` (95 flags)
+### `possible_missing_data_or_pct_mismatch` (94 flags)
 - **PMC13006054** (Table 1, `Married`): 31/80 = 38.75%, reported 46.3% (diff +7.55 pp; may reflect missing-data denominator N_valid < 80).
 - **PMC13006054** (Table 1, `Single (never married)`): 34/80 = 42.50%, reported 54.0% (diff +11.50 pp; may reflect missing-data denominator N_valid < 80).
 - **PMC11667912** (Table 1, `Current smoking, no`): 29/35 = 82.86%, reported 87.9% (diff +5.04 pp; may reflect missing-data denominator N_valid < 35).
@@ -126,7 +135,7 @@
 - **PMC9979490** (Table 4, `Yes`): 12/18 = 66.67%, reported 70.6% (diff +3.93 pp; may reflect missing-data denominator N_valid < 18).
 - **PMC9979490** (Table 4, `No`): 5/18 = 27.78%, reported 29.4% (diff +1.62 pp; may reflect missing-data denominator N_valid < 18).
 - **PMC8317398** (Table 3, `6`): 24/36 = 66.67%, reported 68.6% (diff +1.93 pp; may reflect missing-data denominator N_valid < 36).
-- *...and 80 more.*
+- *...and 79 more.*
 
 ### `pvalue_from_2x2_mismatch_minor` (10 flags)
 - **PMC9486160** (Table 1, `Renal`): 2x2 p in [0.4642, 0.8548] vs reported p=> 0.99.

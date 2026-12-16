@@ -78,13 +78,19 @@ def is_commercial_safe(lic: str | None) -> bool:
     return ("cc by" in norm) or ("cc-by" in norm) or ("cc0" in norm)
 
 
-def load_all_search_candidates() -> list[dict]:
-    search_files = [
-        SANITY_DATA / "europepmc_search.json",
-        CORPUS_DIR / "europepmc_search_p2.json",
-        CORPUS_DIR / "europepmc_search_2015_2019.json",
-        CORPUS_DIR / "europepmc_search_2015_2019_p2.json",
-    ]
+def load_all_search_candidates(
+    corpus_dir: Path = CORPUS_DIR,
+    title_keywords: tuple[str, ...] = ("alzheimer", "dementia"),
+) -> list[dict]:
+    if corpus_dir.resolve() == CORPUS_DIR.resolve():
+        search_files = [
+            SANITY_DATA / "europepmc_search.json",
+            CORPUS_DIR / "europepmc_search_p2.json",
+            CORPUS_DIR / "europepmc_search_2015_2019.json",
+            CORPUS_DIR / "europepmc_search_2015_2019_p2.json",
+        ]
+    else:
+        search_files = sorted(corpus_dir.glob("europepmc_search*.json"))
     seen: set[str] = set()
     candidates: list[dict] = []
     for sf in search_files:
@@ -102,7 +108,7 @@ def load_all_search_candidates() -> list[dict]:
             tl = (item.get("title") or "").lower()
             if any(t in tl for t in EXCLUDE_META_TERMS):
                 continue
-            if "alzheimer" not in tl and "dementia" not in tl:
+            if title_keywords and not any(k in tl for k in title_keywords):
                 continue
             candidates.append(item)
     return candidates
@@ -124,24 +130,37 @@ def main() -> None:
     parser.add_argument("--target", type=int, default=200)
     parser.add_argument("--max-minutes", type=float, default=8.0)
     parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--corpus-dir", type=str, default="corpus")
+    parser.add_argument("--title-keywords", type=str, default="alzheimer,dementia")
     args = parser.parse_args()
 
-    XML_DIR.mkdir(parents=True, exist_ok=True)
-    TRIALS_DIR.mkdir(parents=True, exist_ok=True)
+    corpus_arg = Path(args.corpus_dir)
+    corpus_dir = corpus_arg if corpus_arg.is_absolute() else (ROOT / corpus_arg).resolve()
+    xml_dir = corpus_dir / "xml"
+    trials_dir = corpus_dir / "trials"
+    manifest_path = corpus_dir / "corpus_manifest.json"
+    failed_path = corpus_dir / "failed_xmls.json"
+    if args.title_keywords.strip().lower() in ("", "*", "all"):
+        title_keywords: tuple[str, ...] = ()
+    else:
+        title_keywords = tuple(k.strip().lower() for k in args.title_keywords.split(",") if k.strip())
 
-    candidates = load_all_search_candidates()
-    failed: dict[str, str] = json.loads(FAILED_PATH.read_text(encoding="utf-8")) if FAILED_PATH.exists() else {}
+    xml_dir.mkdir(parents=True, exist_ok=True)
+    trials_dir.mkdir(parents=True, exist_ok=True)
+
+    candidates = load_all_search_candidates(corpus_dir=corpus_dir, title_keywords=title_keywords)
+    failed: dict[str, str] = json.loads(failed_path.read_text(encoding="utf-8")) if failed_path.exists() else {}
 
     def prio(item: dict) -> tuple[int, int, int]:
         pmcid = item["pmcid"]
         doi = item.get("doi") or ""
-        cached = 0 if ((XML_DIR / f"{pmcid}.xml").exists() or (SANITY_DATA / "xml" / f"{pmcid}.xml").exists()) else 1
+        cached = 0 if ((xml_dir / f"{pmcid}.xml").exists() or (SANITY_DATA / "xml" / f"{pmcid}.xml").exists()) else 1
         has_nct = 0 if NCT_RE.search((item.get("abstractText") or "") + " " + (item.get("title") or "")) else 1
         pub_rank = 0 if any(doi.startswith(p) for p in OPEN_XML_PREFIXES) else (2 if doi.startswith("10.1016/") else 1)
         return (cached, has_nct, pub_rank)
 
     candidates.sort(key=prio)
-    unprocessed_cnt = sum(1 for c in candidates if c["pmcid"] not in failed and not (XML_DIR / f"{c['pmcid']}.xml").exists())
+    unprocessed_cnt = sum(1 for c in candidates if c["pmcid"] not in failed and not (xml_dir / f"{c['pmcid']}.xml").exists())
     print(f"Total 2015-2026 CC-BY candidates: {len(candidates)} | previously failed/skipped: {len(failed)} | remaining to try: {unprocessed_cnt}", flush=True)
 
     selected: list[dict] = []
@@ -191,7 +210,7 @@ def main() -> None:
         pmcid = item["pmcid"]
         if pmcid in failed:
             continue
-        xml_path = XML_DIR / f"{pmcid}.xml"
+        xml_path = xml_dir / f"{pmcid}.xml"
         cached_xml = SANITY_DATA / "xml" / f"{pmcid}.xml"
         if xml_path.exists() and xml_path.stat().st_size >= 2000:
             _validate_and_add(item, xml_path)
@@ -214,13 +233,13 @@ def main() -> None:
                 break
             batch = to_download[i : i + batch_size]
             futs = {
-                pool.submit(_fetch_xml, it["pmcid"], XML_DIR / f"{it['pmcid']}.xml", 25): it
+                pool.submit(_fetch_xml, it["pmcid"], xml_dir / f"{it['pmcid']}.xml", 25): it
                 for it in batch
             }
             for fut in as_completed(futs):
                 it = futs[fut]
                 pmcid = it["pmcid"]
-                xml_path = XML_DIR / f"{pmcid}.xml"
+                xml_path = xml_dir / f"{pmcid}.xml"
                 try:
                     rc = fut.result()
                 except Exception:
@@ -230,14 +249,14 @@ def main() -> None:
                 elif len(selected) < args.target:
                     _validate_and_add(it, xml_path)
 
-    FAILED_PATH.write_text(json.dumps(failed, indent=2), encoding="utf-8")
+    failed_path.write_text(json.dumps(failed, indent=2), encoding="utf-8")
 
     # Fetch ClinicalTrials.gov records for any new NCT IDs
     unique_ncts = sorted({p["primary_nct"] for p in selected if p["primary_nct"]})
-    new_ncts = [n for n in unique_ncts if not (TRIALS_DIR / f"{n}.json").exists()]
+    new_ncts = [n for n in unique_ncts if not (trials_dir / f"{n}.json").exists()]
     print(f"Fetching {len(new_ncts)} new ClinicalTrials.gov records (total unique NCTs={len(unique_ncts)})...", flush=True)
     for ni, nct in enumerate(new_ncts, 1):
-        out_path = TRIALS_DIR / f"{nct}.json"
+        out_path = trials_dir / f"{nct}.json"
         cached_trial = SANITY_DATA / "trials" / f"{nct}.json"
         if cached_trial.exists():
             shutil.copyfile(cached_trial, out_path)
@@ -246,7 +265,7 @@ def main() -> None:
             if out_path.exists():
                 data = json.loads(out_path.read_text(encoding="utf-8"))
                 if "hasResults" not in data:
-                    cnt_path = TRIALS_DIR / f"{nct}_cnt.json"
+                    cnt_path = trials_dir / f"{nct}_cnt.json"
                     run_with_tree_kill(
                         ["uv", "run", CT_CLI, "count", "--advanced", f"AREA[NCTId]{nct}", "--has-results", "--output", str(cnt_path)],
                         timeout_sec=15,
@@ -258,9 +277,9 @@ def main() -> None:
         if ni % 10 == 0 or ni == len(new_ncts):
             print(f"  ClinicalTrials.gov new fetches: {ni}/{len(new_ncts)}", flush=True)
 
-    MANIFEST_PATH.write_text(json.dumps(selected, indent=2), encoding="utf-8")
-    remaining = sum(1 for c in candidates if c["pmcid"] not in failed and not (XML_DIR / f"{c['pmcid']}.xml").exists())
-    print(f"Wave complete: {len(selected)} validated papers saved -> {MANIFEST_PATH} (stopped_by_timer={stopped_by_timer}, remaining_candidates={remaining})", flush=True)
+    manifest_path.write_text(json.dumps(selected, indent=2), encoding="utf-8")
+    remaining = sum(1 for c in candidates if c["pmcid"] not in failed and not (xml_dir / f"{c['pmcid']}.xml").exists())
+    print(f"Wave complete: {len(selected)} validated papers saved -> {manifest_path} (stopped_by_timer={stopped_by_timer}, remaining_candidates={remaining})", flush=True)
 
 
 if __name__ == "__main__":
