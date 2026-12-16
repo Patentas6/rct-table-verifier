@@ -20,6 +20,7 @@ corpus/trials/
 corpus/europepmc_search*.json
 corpus/alzheimers_rct_dataset.json
 
-# Private human-review outreach drafts (never commit personal correspondence templates publicly)
+# Private human-review outreach drafts & generated OSF manuscript exports
 corpus/author_outreach_drafts.md
 corpus/top_outreach_ready.md
+corpus/preprint_meta_research_note.docx

@@ -28,7 +28,7 @@ See the full write-up in [corpus/preprint_meta_research_note.md](corpus/preprint
 
 ### 1. Install
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Patentas6/rct-table-verifier.git
 cd rct-table-verifier
 python -m venv .venv
 # Activate .venv, then:

@@ -97,9 +97,10 @@ By separating **deterministic hard bounds** from **missing-data/adjustment soft 
 
 ## 5. Data & Code Availability and Source Attributions
 
-- Verified findings summary: [verified_findings.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/verified_findings.md)
-- Human-review-only outreach drafts (`15` papers): [author_outreach_drafts.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/author_outreach_drafts.md)
-- Full audit report & dataset: [alzheimers_rct_audit_report.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/alzheimers_rct_audit_report.md), [alzheimers_rct_summary.csv](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/alzheimers_rct_summary.csv)
-- License & data source compliance review: [DATA_LICENSES_AND_TERMS.md](file:///c:/Users/Nikolas/Documents/Medicine%20Stuff/corpus/DATA_LICENSES_AND_TERMS.md)
+- Source code & full dataset repository: https://github.com/Patentas6/rct-table-verifier
+- Verified findings summary & screenshots: [verified_findings.md](https://github.com/Patentas6/rct-table-verifier/blob/main/corpus/verified_findings.md)
+- Full audit report & CSV summary: [alzheimers_rct_audit_report.md](https://github.com/Patentas6/rct-table-verifier/blob/main/corpus/alzheimers_rct_audit_report.md), [alzheimers_rct_summary.csv](https://github.com/Patentas6/rct-table-verifier/blob/main/corpus/alzheimers_rct_summary.csv)
+- License compliance & per-article attributions: [DATA_LICENSES_AND_TERMS.md](https://github.com/Patentas6/rct-table-verifier/blob/main/corpus/DATA_LICENSES_AND_TERMS.md), [ATTRIBUTION.md](https://github.com/Patentas6/rct-table-verifier/blob/main/ATTRIBUTION.md)
+- Polite author verification correspondence across the `15` confirmed papers is maintained privately to respect researchers' inboxes.
 
 **Third-Party Data Source Attributions:** Full-text XML articles (`121` `CC-BY`/`CC-BY 4.0`, `1` `CC0 1.0`) and metadata were retrieved from Europe PMC (`https://europepmc.org/`). Open-access bibliographic metadata (`CC0 1.0`) and fallback PDFs were retrieved via OpenAlex (`https://help.openalex.org/`). Trial registry status and enrollment records were queried from ClinicalTrials.gov API v2 (`https://clinicaltrials.gov/`, used as-is per `https://clinicaltrials.gov/about-site/terms-conditions` without implying NIH/NLM endorsement).
