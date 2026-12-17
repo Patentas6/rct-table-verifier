@@ -1,0 +1,2395 @@
+{
+  "benchmark": {
+    "total_rcts": 279,
+    "total_tables": 910,
+    "unique_ncts": 266,
+    "hard_error_papers": 35,
+    "hard_error_rate_pct": 12.5,
+    "hard_error_flags": 124,
+    "visually_confirmed": "24 / 24 (100%)",
+    "registry_flag_papers": 210,
+    "registry_flag_rate_pct": 75.3,
+    "cohorts": [
+      {
+        "name": "Alzheimer's & Dementia (2015–2026)",
+        "rcts": 122,
+        "tables": 415,
+        "hard_papers": 15,
+        "hard_rate_pct": 12.3,
+        "registry_papers": 92
+      },
+      {
+        "name": "Parkinson's Disease (2015–2026)",
+        "rcts": 84,
+        "tables": 266,
+        "hard_papers": 13,
+        "hard_rate_pct": 15.5,
+        "registry_papers": 73
+      },
+      {
+        "name": "Cross-Medicine Phase 3 (2024–2026)",
+        "rcts": 73,
+        "tables": 229,
+        "hard_papers": 7,
+        "hard_rate_pct": 9.6,
+        "registry_papers": 45
+      }
+    ]
+  },
+  "showcase_trials": [
+    {
+      "pmcid": "PMC7489025",
+      "cohort": "Alzheimer's & Dementia",
+      "highlight": "Swapped Systolic vs. Diastolic Blood Pressure rows (SBP 76–78 < DBP 124–126 mmHg)",
+      "title": "A phase II randomized trial of sodium oligomannate in Alzheimer’s dementia",
+      "journal": "Alzheimer's Research & Therapy",
+      "pub_year": "2020",
+      "doi": "10.1186/s13195-020-00678-3",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7489025/",
+      "primary_nct": "NCT01453569",
+      "license_note": "Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and rep",
+      "total_tables_in_paper": 3,
+      "hard_error_count": 3,
+      "tables": [
+        {
+          "table_idx": 0,
+          "label": "Table 1",
+          "caption": "Baseline patient characteristics and demographics of full analysis set",
+          "headers": [
+            "Col_0",
+            "Placebo (N = 83)",
+            "600 mg (N = 76)",
+            "900 mg (N = 83)",
+            "p value"
+          ],
+          "rows": [
+            [
+              "Gender",
+              "",
+              "",
+              "",
+              "0.519a"
+            ],
+            [
+              "Male",
+              "31 (37.4%)",
+              "35 (46.1%)",
+              "33 (39.8%)",
+              ""
+            ],
+            [
+              "Female",
+              "52 (62.7%)",
+              "41 (54.0%)",
+              "50 (60.2%)",
+              ""
+            ],
+            [
+              "Age (years)",
+              "70.3 (8.1)",
+              "70.3 (8.4)",
+              "70.4 (8.5)",
+              "1.00b"
+            ],
+            [
+              "Ethnicity",
+              "",
+              "",
+              "",
+              "0.76a"
+            ],
+            [
+              "Han Chinese",
+              "83 (100.0%)",
+              "75 (98.7%)",
+              "82 (98.8%)",
+              ""
+            ],
+            [
+              "Others",
+              "0 (0.0%)",
+              "1 (1.3%)",
+              "1 (1.2%)",
+              ""
+            ],
+            [
+              "Height (cm)",
+              "161.7 (8.8)",
+              "163.1 (7.2)",
+              "162.5 (7.6)",
+              "0.52b"
+            ],
+            [
+              "Weight (kg)",
+              "58 (10.4)",
+              "60 (9.9)",
+              "59 (10.0)",
+              "0.20b"
+            ],
+            [
+              "Education",
+              "",
+              "",
+              "",
+              "0.80a"
+            ],
+            [
+              "6 years",
+              "31 (37.4%)",
+              "22 (29.0%)",
+              "27 (32.5%)",
+              ""
+            ],
+            [
+              "More than 6 years",
+              "52 (62.7%)",
+              "54 (71.1%)",
+              "56 (67.5%)",
+              ""
+            ],
+            [
+              "Breathing (times/minute)",
+              "18 (2.0)",
+              "18 (2.1)",
+              "18 (2.1)",
+              "0.54b"
+            ],
+            [
+              "Diastolic blood pressure (mmHg)",
+              "126 (12.0)",
+              "124 (11.8)",
+              "126 (11.2)",
+              "0.65b"
+            ],
+            [
+              "Systolic blood pressure (mmHg)",
+              "76 (7.0)",
+              "78 (7.4)",
+              "76 (8.1)",
+              "0.24b"
+            ],
+            [
+              "Pulse (times/minute)",
+              "74 (10.0)",
+              "75 (8.9)",
+              "74 (8.7)",
+              "0.85b"
+            ],
+            [
+              "HIS",
+              "1.3 (0.9)",
+              "1.5 (0.9)",
+              "1.3 (0.9)",
+              "0.88b"
+            ],
+            [
+              "HAMD",
+              "3.3 (2.7)",
+              "3.4 (2.8)",
+              "3.1 (2.7)",
+              "0.28b"
+            ],
+            [
+              "MMSE",
+              "17.5 (4.2)",
+              "18.3 (4.8)",
+              "18.1 (4.4)",
+              "0.20b"
+            ]
+          ],
+          "footnotes": "HIS Hachinski Ischemic Scale, HAMD Hamilton Depression Scale, MMSE Mini-Mental State ExaminationaExact Pearson’s chi-squared testbp values were determined using two-tailed t tests",
+          "findings": [
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "sbp_dbp_inverted",
+              "table_idx": 0,
+              "row_idx": 14,
+              "col_idx": 1,
+              "row_label": "Systolic blood pressure (mmHg) vs Diastolic blood pressure (mmHg)",
+              "col_label": "Placebo (N = 83)",
+              "cell_value": "SBP=76.0, DBP=126.0",
+              "detail": "Physiological inversion: reported Systolic BP (76.0) < Diastolic BP (126.0) — rows likely swapped.",
+              "confidence": "high",
+              "also_row_idx": 13,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "sbp_dbp_inverted",
+              "table_idx": 0,
+              "row_idx": 14,
+              "col_idx": 2,
+              "row_label": "Systolic blood pressure (mmHg) vs Diastolic blood pressure (mmHg)",
+              "col_label": "600 mg (N = 76)",
+              "cell_value": "SBP=78.0, DBP=124.0",
+              "detail": "Physiological inversion: reported Systolic BP (78.0) < Diastolic BP (124.0) — rows likely swapped.",
+              "confidence": "high",
+              "also_row_idx": 13,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "sbp_dbp_inverted",
+              "table_idx": 0,
+              "row_idx": 14,
+              "col_idx": 3,
+              "row_label": "Systolic blood pressure (mmHg) vs Diastolic blood pressure (mmHg)",
+              "col_label": "900 mg (N = 83)",
+              "cell_value": "SBP=76.0, DBP=126.0",
+              "detail": "Physiological inversion: reported Systolic BP (76.0) < Diastolic BP (126.0) — rows likely swapped.",
+              "confidence": "high",
+              "also_row_idx": 13,
+              "also_col_idx": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC8527762",
+      "cohort": "Alzheimer's & Dementia",
+      "highlight": "Transposed Patient vs. Caregiver Education Total blocks in Table 1",
+      "title": "Effects of the tailored activity program (TAP) on dementia-related symptoms, health events and caregiver wellbeing: a randomized controlled trial",
+      "journal": "BMC Geriatrics",
+      "pub_year": "2021",
+      "doi": "10.1186/s12877-021-02511-4",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8527762/",
+      "primary_nct": "NCT01892579",
+      "license_note": "Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and rep",
+      "total_tables_in_paper": 3,
+      "hard_error_count": 6,
+      "tables": [
+        {
+          "table_idx": 0,
+          "label": "Table 1",
+          "caption": "Characteristics of People Living with Dementia and Their Caregivers by Treatment Arm and Total",
+          "headers": [
+            "Characteristic",
+            "Control Group (n = 126)",
+            "Intervention group (n = 124)",
+            "Total(n = 250)",
+            "Χ2",
+            "t",
+            "p-value"
+          ],
+          "rows": [
+            [
+              "People Living with dementia",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Age, mean (SD), y",
+              "80.81 (8.25)",
+              "82.02 (7.55)",
+              "81.41 (7.92)",
+              "",
+              "1.21",
+              "0.23"
+            ],
+            [
+              "Sex, n (%)",
+              "",
+              "",
+              "",
+              "0.18",
+              "",
+              "0.67"
+            ],
+            [
+              "Male",
+              "48 (38.10)",
+              "44 (35.48)",
+              "92 (36.80)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Female",
+              "78 (61.90)",
+              "80 (64.52)",
+              "158 (63.20)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Race, n (%)",
+              "",
+              "",
+              "",
+              "1.22",
+              "",
+              "0.54"
+            ],
+            [
+              "White",
+              "79 (63.71)",
+              "70 (56.91)",
+              "149 (60.32)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "African American",
+              "42 (33.87)",
+              "49 (39.84)",
+              "91 (36.84)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Other",
+              "3 (2.42)",
+              "4 (3.25)",
+              "7 (2.83)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Education, n (%)",
+              "",
+              "",
+              "",
+              "0.95",
+              "",
+              "0.62"
+            ],
+            [
+              "≤High school",
+              "25 (20.00)",
+              "21 (16.94)",
+              "115 (46.18)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Some college",
+              "45 (36.00)",
+              "41 (33.06)",
+              "44 (17.67)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "≥College",
+              "55 (44.00)",
+              "62 (50.00)",
+              "90 (36.14)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Marital status, n (%)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Married or living as married",
+              "68 (53.97)",
+              "64 (51.61)",
+              "132 (52.80)",
+              "0.14",
+              "",
+              "0.71"
+            ],
+            [
+              "Other",
+              "58 (46.03)",
+              "60 (48.39)",
+              "118 (47.20)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Living arrangement, n (%)",
+              "",
+              "",
+              "",
+              "0.05",
+              "",
+              "0.82"
+            ],
+            [
+              "Alone",
+              "18 (14.29)",
+              "19 (15.32)",
+              "37 (14.80)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "With caregiver",
+              "108 (85.71)",
+              "105 (84.68)",
+              "213 (85.20)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "# of behavioral symptoms, mean (SD)",
+              "7.87 (2.52)",
+              "7.76 (2.29)",
+              "7.82 (2.40)",
+              "",
+              "-0.36",
+              "0.72"
+            ],
+            [
+              "MMSE score, mean (SD)",
+              "14.75 (7.49)",
+              "13.93 (8.16)",
+              "14.34 (7.82)",
+              "",
+              "-0.83",
+              "0.41"
+            ],
+            [
+              "Caregivers",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Age, mean (SD), y",
+              "65.44 (12.79)",
+              "65.29 (12.54)",
+              "65.37 (12.64)",
+              "",
+              "-0.10",
+              "0.92"
+            ],
+            [
+              "Sex, n (%)",
+              "",
+              "",
+              "",
+              "1.43",
+              "",
+              "0.23"
+            ],
+            [
+              "Male",
+              "20 (15.87)",
+              "27 (21.77)",
+              "47 (18.80)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Female",
+              "106 (84.13)",
+              "97 (78.23)",
+              "203 (81.20)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Race, n (%)",
+              "",
+              "",
+              "",
+              "0.73",
+              "",
+              "0.69"
+            ],
+            [
+              "White",
+              "76 (61.79)",
+              "69 (56.56)",
+              "145 (59.18)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "African American",
+              "42 (34.15)",
+              "48 (39.34)",
+              "90 (36.73)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Other",
+              "5 (4.07)",
+              "5 (4.10)",
+              "10 (4.08)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Education, n (%)",
+              "",
+              "",
+              "",
+              "0.38",
+              "",
+              "0.83"
+            ],
+            [
+              "≤High school",
+              "58 (46.03)",
+              "57 (46.34)",
+              "46 (18.47)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Some college",
+              "24 (19.05)",
+              "20 (16.26)",
+              "86 (34.54)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "≥College",
+              "44 (34.92)",
+              "46 (37.40)",
+              "117 (46.99)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Marital status, n (%)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Married or living as married",
+              "89 (71.20)",
+              "83 (66.94)",
+              "172 (69.08)",
+              "0.53",
+              "",
+              "0.47"
+            ],
+            [
+              "Other",
+              "36 (28.80)",
+              "41 (33.06)",
+              "77 (30.92)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Relationship to patient, n (%)",
+              "",
+              "",
+              "",
+              "0.42",
+              "",
+              "0.52"
+            ],
+            [
+              "Spouse",
+              "60 (47.62)",
+              "54 (43.55)",
+              "114 (45.60)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Non-spouse",
+              "66 (52.38)",
+              "70 (56.45)",
+              "136 (54.40)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Time of caregiving, mean (SD), y",
+              "3.87 (2.81)",
+              "3.94 (3.38)",
+              "3.90 (3.10)",
+              "",
+              "0.17",
+              "0.86"
+            ]
+          ],
+          "footnotes": "Abbreviation: MMSE Mini-Mental State Examination",
+          "findings": [
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 0,
+              "row_idx": 6,
+              "col_idx": 1,
+              "row_label": "White",
+              "col_label": "Control Group (n = 126)",
+              "cell_value": "79 (63.71)",
+              "detail": "79/126 = 62.70%, reported 63.71% (diff +1.01 pp; may reflect missing-data denominator N_valid < 126).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 6,
+              "col_idx": 2,
+              "row_label": "White",
+              "col_label": "Intervention group (n = 124)",
+              "cell_value": "70 (56.91)",
+              "detail": "70/124 = 56.45%, reported 56.91% (diff 0.46 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 6,
+              "col_idx": 3,
+              "row_label": "White",
+              "col_label": "Total(n = 250)",
+              "cell_value": "149 (60.32)",
+              "detail": "149/250 = 59.60%, reported 60.32% (diff 0.72 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 10,
+              "col_idx": 1,
+              "row_label": "≤High school",
+              "col_label": "Control Group (n = 126)",
+              "cell_value": "25 (20.00)",
+              "detail": "25/126 = 19.84%, reported 20.0% (diff 0.16 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 10,
+              "col_idx": 3,
+              "row_label": "≤High school",
+              "col_label": "Total(n = 250)",
+              "cell_value": "115 (46.18)",
+              "detail": "115/250 = 46.00%, reported 46.18% (diff 0.18 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "total_arm_sum_mismatch",
+              "table_idx": 0,
+              "row_idx": 10,
+              "col_idx": 3,
+              "row_label": "≤High school",
+              "col_label": "Total(n = 250)",
+              "cell_value": "Total=115 vs Arms=25 + 21 (46)",
+              "detail": "Arm counts sum to 46, which disagrees with reported Total 115.",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 11,
+              "col_idx": 1,
+              "row_label": "Some college",
+              "col_label": "Control Group (n = 126)",
+              "cell_value": "45 (36.00)",
+              "detail": "45/126 = 35.71%, reported 36.0% (diff 0.29 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 11,
+              "col_idx": 3,
+              "row_label": "Some college",
+              "col_label": "Total(n = 250)",
+              "cell_value": "44 (17.67)",
+              "detail": "44/250 = 17.60%, reported 17.67% (diff 0.07 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "total_arm_sum_mismatch",
+              "table_idx": 0,
+              "row_idx": 11,
+              "col_idx": 3,
+              "row_label": "Some college",
+              "col_label": "Total(n = 250)",
+              "cell_value": "Total=44 vs Arms=45 + 41 (86)",
+              "detail": "Arm counts sum to 86, which disagrees with reported Total 44.",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 12,
+              "col_idx": 1,
+              "row_label": "≥College",
+              "col_label": "Control Group (n = 126)",
+              "cell_value": "55 (44.00)",
+              "detail": "55/126 = 43.65%, reported 44.0% (diff 0.35 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 12,
+              "col_idx": 3,
+              "row_label": "≥College",
+              "col_label": "Total(n = 250)",
+              "cell_value": "90 (36.14)",
+              "detail": "90/250 = 36.00%, reported 36.14% (diff 0.14 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "total_arm_sum_mismatch",
+              "table_idx": 0,
+              "row_idx": 12,
+              "col_idx": 3,
+              "row_label": "≥College",
+              "col_label": "Total(n = 250)",
+              "cell_value": "Total=90 vs Arms=55 + 62 (117)",
+              "detail": "Arm counts sum to 117, which disagrees with reported Total 90.",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 0,
+              "row_idx": 27,
+              "col_idx": 1,
+              "row_label": "White",
+              "col_label": "Control Group (n = 126)",
+              "cell_value": "76 (61.79)",
+              "detail": "76/126 = 60.32%, reported 61.79% (diff +1.47 pp; may reflect missing-data denominator N_valid < 126).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 27,
+              "col_idx": 2,
+              "row_label": "White",
+              "col_label": "Intervention group (n = 124)",
+              "cell_value": "69 (56.56)",
+              "detail": "69/124 = 55.65%, reported 56.56% (diff 0.91 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 0,
+              "row_idx": 27,
+              "col_idx": 3,
+              "row_label": "White",
+              "col_label": "Total(n = 250)",
+              "cell_value": "145 (59.18)",
+              "detail": "145/250 = 58.00%, reported 59.18% (diff +1.18 pp; may reflect missing-data denominator N_valid < 250).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 31,
+              "col_idx": 2,
+              "row_label": "≤High school",
+              "col_label": "Intervention group (n = 124)",
+              "cell_value": "57 (46.34)",
+              "detail": "57/124 = 45.97%, reported 46.34% (diff 0.37 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 31,
+              "col_idx": 3,
+              "row_label": "≤High school",
+              "col_label": "Total(n = 250)",
+              "cell_value": "46 (18.47)",
+              "detail": "46/250 = 18.40%, reported 18.47% (diff 0.07 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "total_arm_sum_mismatch",
+              "table_idx": 0,
+              "row_idx": 31,
+              "col_idx": 3,
+              "row_label": "≤High school",
+              "col_label": "Total(n = 250)",
+              "cell_value": "Total=46 vs Arms=58 + 57 (115)",
+              "detail": "Arm counts sum to 115, which disagrees with reported Total 46.",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 32,
+              "col_idx": 2,
+              "row_label": "Some college",
+              "col_label": "Intervention group (n = 124)",
+              "cell_value": "20 (16.26)",
+              "detail": "20/124 = 16.13%, reported 16.26% (diff 0.13 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 32,
+              "col_idx": 3,
+              "row_label": "Some college",
+              "col_label": "Total(n = 250)",
+              "cell_value": "86 (34.54)",
+              "detail": "86/250 = 34.40%, reported 34.54% (diff 0.14 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "total_arm_sum_mismatch",
+              "table_idx": 0,
+              "row_idx": 32,
+              "col_idx": 3,
+              "row_label": "Some college",
+              "col_label": "Total(n = 250)",
+              "cell_value": "Total=86 vs Arms=24 + 20 (44)",
+              "detail": "Arm counts sum to 44, which disagrees with reported Total 86.",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 33,
+              "col_idx": 2,
+              "row_label": "≥College",
+              "col_label": "Intervention group (n = 124)",
+              "cell_value": "46 (37.40)",
+              "detail": "46/124 = 37.10%, reported 37.4% (diff 0.30 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 33,
+              "col_idx": 3,
+              "row_label": "≥College",
+              "col_label": "Total(n = 250)",
+              "cell_value": "117 (46.99)",
+              "detail": "117/250 = 46.80%, reported 46.99% (diff 0.19 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "total_arm_sum_mismatch",
+              "table_idx": 0,
+              "row_idx": 33,
+              "col_idx": 3,
+              "row_label": "≥College",
+              "col_label": "Total(n = 250)",
+              "cell_value": "Total=117 vs Arms=44 + 46 (90)",
+              "detail": "Arm counts sum to 90, which disagrees with reported Total 117.",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 35,
+              "col_idx": 1,
+              "row_label": "Married or living as married",
+              "col_label": "Control Group (n = 126)",
+              "cell_value": "89 (71.20)",
+              "detail": "89/126 = 70.63%, reported 71.2% (diff 0.57 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "n_pct_mismatch_rounding",
+              "table_idx": 0,
+              "row_idx": 35,
+              "col_idx": 3,
+              "row_label": "Married or living as married",
+              "col_label": "Total(n = 250)",
+              "cell_value": "172 (69.08)",
+              "detail": "172/250 = 68.80%, reported 69.08% (diff 0.28 pp).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC11415969",
+      "cohort": "Parkinson's Disease (eClinicalMedicine)",
+      "highlight": "Point estimate 0.05 outside printed 95% CI (0.08–0.18) in Table 3",
+      "title": "Effectiveness of remotely delivered speech therapy in persons with Parkinson's disease – a randomised controlled trial",
+      "journal": "eClinicalMedicine",
+      "pub_year": "2024",
+      "doi": "10.1016/j.eclinm.2024.102823",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/",
+      "primary_nct": "NCT03963388",
+      "license_note": "This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+      "total_tables_in_paper": 3,
+      "hard_error_count": 2,
+      "tables": [
+        {
+          "table_idx": 2,
+          "label": "Table 3",
+          "caption": "Secondary outcomes–objective measures.",
+          "headers": [
+            "Outcomes",
+            "T0",
+            "T0",
+            "T1",
+            "T1",
+            "T2",
+            "T2",
+            "Estimated difference between intervention and control group at T1 | Mean (95% CI)",
+            "Estimated difference between intervention and control group at T1 | p value",
+            "Difference intervention group between T2 and T1 | Mean (95% CI)",
+            "Difference intervention group between T2 and T1 | p value"
+          ],
+          "rows": [
+            [
+              "MRR/pa/(syllables per second)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Intervention",
+              "107",
+              "6.43 (1.02)",
+              "103",
+              "6.45 (1.02)",
+              "97",
+              "6.59 (1.01)",
+              "0.04 (−0.13 to 0.21)",
+              "0.650",
+              "0.09 (−0.11 to 0.30)",
+              "0.357"
+            ],
+            [
+              "Control group",
+              "105",
+              "6.44 (1.11)",
+              "98",
+              "6.53 (0.94)",
+              "NA",
+              "NA",
+              "0.04 (−0.13 to 0.21)",
+              "0.650",
+              "0.09 (−0.11 to 0.30)",
+              "0.357"
+            ],
+            [
+              "MRR/ta/(syllables per second)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Intervention",
+              "108",
+              "6.00 (1.22)",
+              "103",
+              "6.04 (1.11)",
+              "97",
+              "6.25 (1.01)",
+              "−0.04 (−0.24 to 0.16)",
+              "0.712",
+              "0.17 (0.00–0.35)",
+              "0.047"
+            ],
+            [
+              "Control group",
+              "105",
+              "6.06 (1.01)",
+              "98",
+              "6.18 (1.00)",
+              "NA",
+              "NA",
+              "−0.04 (−0.24 to 0.16)",
+              "0.712",
+              "0.17 (0.00–0.35)",
+              "0.047"
+            ],
+            [
+              "MRR/ka/(syllables per second)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Intervention",
+              "107",
+              "5.38 (1.10)",
+              "102",
+              "5.54 (1.02)",
+              "96",
+              "5.56 (1.09)",
+              "0.11 (−0.07 to 0.28)",
+              "0.222",
+              "0.05 (0.08–0.18)",
+              "0.481"
+            ],
+            [
+              "Control group",
+              "104",
+              "5.49 (1.08)",
+              "98",
+              "5.61 (1.06)",
+              "NA",
+              "NA",
+              "0.11 (−0.07 to 0.28)",
+              "0.222",
+              "0.05 (0.08–0.18)",
+              "0.481"
+            ],
+            [
+              "MRR/pataka/(syllables per second)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Intervention",
+              "108",
+              "6.15 (1.06)",
+              "103",
+              "6.22 (1.19)",
+              "97",
+              "6.27 (1.30)",
+              "0.07 (−0.14 to 0.27)",
+              "0.512",
+              "0.06 (−0.16 to 0.28)",
+              "0.596"
+            ],
+            [
+              "Control group",
+              "105",
+              "5.99 (1.24)",
+              "97",
+              "6.04 (1.19)",
+              "NA",
+              "NA",
+              "0.07 (−0.14 to 0.27)",
+              "0.512",
+              "0.06 (−0.16 to 0.28)",
+              "0.596"
+            ],
+            [
+              "MPT (seconds)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Intervention",
+              "108",
+              "18.53 (13.96–24.87)",
+              "103",
+              "18.00 (14.10–23.93)",
+              "98",
+              "17.91 (13.85–23.50)",
+              "−0.25 (−1.68 to 1.18)",
+              "0.731",
+              "0.24 (−1.05 to 1.52)",
+              "0.714"
+            ],
+            [
+              "Control group",
+              "105",
+              "15.65 (11.98–22.17)",
+              "98",
+              "16.30 (12.74–23.55)",
+              "NA",
+              "NA",
+              "−0.25 (−1.68 to 1.18)",
+              "0.731",
+              "0.24 (−1.05 to 1.52)",
+              "0.714"
+            ],
+            [
+              "MPR (semitones)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Intervention",
+              "109",
+              "24.2 (6.2)",
+              "103",
+              "24.4 (6.9)",
+              "98",
+              "25.7 (6.3)",
+              "−4.0 (−1.8 to 1.0)",
+              "0.580",
+              "1.2 (0.1–2.3)",
+              "0.031"
+            ],
+            [
+              "Control group",
+              "105",
+              "24.5 (6.6)",
+              "98",
+              "24.5 (6.9)",
+              "NA",
+              "NA",
+              "−4.0 (−1.8 to 1.0)",
+              "0.580",
+              "1.2 (0.1–2.3)",
+              "0.031"
+            ],
+            [
+              "MLL (dB)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Intervention",
+              "108",
+              "103.0 (9.2)",
+              "91",
+              "104.3 (8.2)",
+              "82",
+              "104.3 (8.9)",
+              "−1.1 (−2.4 to 0.2)",
+              "0.089",
+              "1.3 (0.1–2.4)",
+              "0.029"
+            ],
+            [
+              "Control group",
+              "105",
+              "102.3 (9.0)",
+              "85",
+              "103.8 (7.8)",
+              "NA",
+              "NA",
+              "−1.1 (−2.4 to 0.2)",
+              "0.089",
+              "1.3 (0.1–2.4)",
+              "0.029"
+            ],
+            [
+              "AVQI (score 0–10),",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Intervention",
+              "108",
+              "4.69 (1.28)",
+              "90",
+              "4.29 (1.15)",
+              "81",
+              "4.32 (1.28)",
+              "−1.00 (−0.40 to 0.21)",
+              "0.536",
+              "0.13 (−0.18 to 0.43)",
+              "0.406"
+            ],
+            [
+              "Control group",
+              "105",
+              "4.84 (1.50)",
+              "85",
+              "4.53 (1.25)",
+              "NA",
+              "NA",
+              "−1.00 (−0.40 to 0.21)",
+              "0.536",
+              "0.13 (−0.18 to 0.43)",
+              "0.406"
+            ],
+            [
+              "MSS (timed test) (ml/s)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Intervention",
+              "105",
+              "13.9 (7.0)",
+              "91",
+              "14.9 (8.3)",
+              "81",
+              "15.1 (8.1)",
+              "0.6 (−0.6 to 1.8)",
+              "0.318",
+              "−0.6 (−1.7 to 0.5)",
+              "0.281"
+            ],
+            [
+              "Control group",
+              "102",
+              "13.0 (7.1)",
+              "85",
+              "12.47 (6.27)",
+              "NA",
+              "NA",
+              "0.6 (−0.6 to 1.8)",
+              "0.318",
+              "−0.6 (−1.7 to 0.5)",
+              "0.281"
+            ],
+            [
+              "DIT (percentage)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Intervention",
+              "108",
+              "98.3 (96.6–99.2)",
+              "99",
+              "98.4 (97.4–100)",
+              "96",
+              "98.3 (96.8–100)",
+              "2.1 (0.3–3.9)",
+              "0.024",
+              "−0.4 (−1.1 to 0.4)",
+              "0.320"
+            ],
+            [
+              "Control group",
+              "104",
+              "98.3 (95.0–99.8)",
+              "96",
+              "98.3 (94.4–99.2)",
+              "NA",
+              "NA",
+              "2.1 (0.3–3.9)",
+              "0.024",
+              "−0.4 (−1.1 to 0.4)",
+              "0.320"
+            ]
+          ],
+          "footnotes": "Data are median (IQR), or mean (SD). Bold indicates the p values that are statistically significant.Abbreviations: PDQ-39, Parkinson's Disease Questionnaire −39; MRR, maximum repetition rate; MPT, maximum phonation time; MPR, maximum pitch range; MLL, maximum loudness level; AVQI, acoustic voice quality index; MSS, maximum swallowing speed; DIT, Dutch intelligibility test (sentence level); NA, not applicable.aDecrease in score over time suggests improvement.bDuring the COVID-19 pandemic, a part of the T1 and T2 assessments had to be conducted online. Not all assessment could be conducted remotely, resulting in a lower n for marked outcomes.cThe percentage scores at baseline almost reached the maximum of 100% for all patients, making further improvement impossible.",
+          "findings": [
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "estimate_outside_ci",
+              "table_idx": 2,
+              "row_idx": 7,
+              "col_idx": 9,
+              "row_label": "Intervention",
+              "col_label": "Difference intervention group between T2 and T1 | Mean (95% CI)",
+              "cell_value": "0.05 (0.08–0.18)",
+              "detail": "Point estimate 0.05 lies outside its reported CI [0.08, 0.18].",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "estimate_outside_ci",
+              "table_idx": 2,
+              "row_idx": 8,
+              "col_idx": 9,
+              "row_label": "Control group",
+              "col_label": "Difference intervention group between T2 and T1 | Mean (95% CI)",
+              "cell_value": "0.05 (0.08–0.18)",
+              "detail": "Point estimate 0.05 lies outside its reported CI [0.08, 0.18].",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC10511565",
+      "cohort": "Parkinson's Disease (J Neurol)",
+      "highlight": "Inverted MDS-UPDRS 2 min–max ranges 9 (4–2) & 11 (3–3) in Table 1",
+      "title": "Efficacy and safety of clonidine for the treatment of impulse control disorder in Parkinson’s disease: a multicenter, parallel, randomised, double-blind, Phase 2b Clinical trial",
+      "journal": "Journal of Neurology",
+      "pub_year": "2023",
+      "doi": "10.1007/s00415-023-11814-y",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10511565/",
+      "primary_nct": "NCT03552068",
+      "license_note": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and re",
+      "total_tables_in_paper": 3,
+      "hard_error_count": 2,
+      "tables": [
+        {
+          "table_idx": 0,
+          "label": "Table 1",
+          "caption": "Baseline characteristics",
+          "headers": [
+            "Variable",
+            "Placebo",
+            "Clonidine"
+          ],
+          "rows": [
+            [
+              "N",
+              "20",
+              "19"
+            ],
+            [
+              "Age (years)",
+              "",
+              ""
+            ],
+            [
+              "Median (range)",
+              "56 (38–75)",
+              "61 (45–72)"
+            ],
+            [
+              "Mean (SD)",
+              "56.3 (9.3)",
+              "59.0 (8.2)"
+            ],
+            [
+              "Male sex",
+              "",
+              ""
+            ],
+            [
+              "N (%)",
+              "13 (65)",
+              "15 (79)"
+            ],
+            [
+              "Time since diagnosis (years)",
+              "",
+              ""
+            ],
+            [
+              "Median (min—max)",
+              "6 (2–19)",
+              "9 (2–17)"
+            ],
+            [
+              "Mean (SD)",
+              "7.3 (4.7)",
+              "8.7 (4.9)"
+            ],
+            [
+              "QUIP-RS total score",
+              "",
+              ""
+            ],
+            [
+              "Median (min–max)",
+              "23 (10–39)",
+              "27 (10–62)"
+            ],
+            [
+              "Mean (SD)",
+              "23.1 (7.8)",
+              "28.8 (13.2)"
+            ],
+            [
+              "Highest QUIP-RS sub-score at baseline N (%)",
+              "",
+              ""
+            ],
+            [
+              "Pathological gambling",
+              "2 (10⋅0)",
+              "1 (5⋅3)"
+            ],
+            [
+              "Hypersexuality",
+              "8 (40.0)",
+              "5 (26.3)"
+            ],
+            [
+              "Compulsive buying",
+              "0",
+              "1 (5.3)"
+            ],
+            [
+              "Eating disorder",
+              "6 (30)",
+              "6 (31.6)"
+            ],
+            [
+              "Hobbyism",
+              "4 (20)",
+              "3 (15.8)"
+            ],
+            [
+              "Punding",
+              "0 (0)",
+              "3 (15.8)"
+            ],
+            [
+              "Dopamine dysregulation syndrome",
+              "0 (0)",
+              "0 (0)"
+            ],
+            [
+              "Total levodopa equivalent daily dosage (mg/day)",
+              "",
+              ""
+            ],
+            [
+              "Median (min—max)",
+              "830 (250–1808)",
+              "889 (100–2500)"
+            ],
+            [
+              "Mean (SD)",
+              "946.6 (458.9)",
+              "1076.1 (655.2)"
+            ],
+            [
+              "Agonist dopaminergic, (% yes)",
+              "",
+              ""
+            ],
+            [
+              "N (%)",
+              "20 (100)",
+              "15 (78.9)"
+            ],
+            [
+              "MDS-UPDRS 1: (/52)",
+              "",
+              ""
+            ],
+            [
+              "Median (min–max)",
+              "14.5 (9–22)",
+              "14.0 (5–27)"
+            ],
+            [
+              "Mean (SD)",
+              "14.2 (3.9)",
+              "14.6 (6.5)"
+            ],
+            [
+              "MDS-UPDRS 2: (/52)",
+              "",
+              ""
+            ],
+            [
+              "Median (min–max)",
+              "9 (4–2)",
+              "11 (3–3)"
+            ],
+            [
+              "Mean (SD)",
+              "11.3 (6.2)",
+              "13.0 (7.6)"
+            ],
+            [
+              "MDS-UPDRS 3: (/132)",
+              "",
+              ""
+            ],
+            [
+              "Median (min–max)",
+              "15.5 (4–50)",
+              "17.0 (8–48)"
+            ],
+            [
+              "Mean (SD)",
+              "18.9 (12⋅0)",
+              "20.5 (10⋅3)"
+            ],
+            [
+              "MDS-UPDRS 4: (/24)",
+              "",
+              ""
+            ],
+            [
+              "Median (min–max)",
+              "4 (0–9)",
+              "4 (0–13)"
+            ],
+            [
+              "Mean (SD)",
+              "3.6 (3.0)",
+              "5.21 (4.2)"
+            ],
+            [
+              "MDS-UPDRS total score: ( /260)",
+              "",
+              ""
+            ],
+            [
+              "Median (min–max)",
+              "50 (25–80)",
+              "44 (27–102)"
+            ],
+            [
+              "Mean (SD)",
+              "48.8 (16.8)",
+              "53.3 (22.1)"
+            ]
+          ],
+          "footnotes": "",
+          "findings": [
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "iqr_order_inverted",
+              "table_idx": 0,
+              "row_idx": 29,
+              "col_idx": 1,
+              "row_label": "Median (min–max)",
+              "col_label": "Placebo",
+              "cell_value": "9 (4–2)",
+              "detail": "Reported median/IQR 9.0 (4.0–2.0) violates Q1 <= median <= Q3.",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "iqr_order_inverted",
+              "table_idx": 0,
+              "row_idx": 29,
+              "col_idx": 2,
+              "row_label": "Median (min–max)",
+              "col_label": "Clonidine",
+              "cell_value": "11 (3–3)",
+              "detail": "Reported median/IQR 11.0 (3.0–3.0) violates Q1 <= median <= Q3.",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC12875868",
+      "cohort": "Phase 3 Hematology (Leukemia)",
+      "highlight": "Arm sum 1 + 1 = 2 printed as Total 1 (1) on ponatinib + swapped Table 1/2 captions",
+      "title": "Randomized phase 3 trial of Ropeginterferon alfa-2b versus surveillance after tyrosine kinase inhibitor discontinuation in chronic myeloid leukemia (ENDURE/CML-IX)",
+      "journal": "Leukemia",
+      "pub_year": "2026",
+      "doi": "10.1038/s41375-025-02859-1",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12875868/",
+      "primary_nct": "NCT03117816",
+      "license_note": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and re",
+      "total_tables_in_paper": 2,
+      "hard_error_count": 1,
+      "tables": [
+        {
+          "table_idx": 1,
+          "label": "Table 2",
+          "caption": "Incidence of high-grade adverse events (safety population).",
+          "headers": [
+            "Characteristics",
+            "All patients (n = 203)",
+            "Surveillance (n = 108)",
+            "Ropeg-IFN (n = 95)"
+          ],
+          "rows": [
+            [
+              "Age at diagnosis (years)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "median",
+              "46",
+              "47",
+              "45"
+            ],
+            [
+              "range",
+              "14–83",
+              "14–83",
+              "19–74"
+            ],
+            [
+              "Age at randomization (years; median, range)",
+              "55, 20–88",
+              "56, 20–88",
+              "53, 24–78"
+            ],
+            [
+              "Sex – no. (%)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Female",
+              "68 (33)",
+              "42 (39)",
+              "26 (27)"
+            ],
+            [
+              "Male",
+              "135 (67)",
+              "66 (61)",
+              "69 (73)"
+            ],
+            [
+              "Median time on TKI at baseline (years; median, range)",
+              "7,8 (2,5–19,7)",
+              "7,9 (2,5–19,7)",
+              "7,7 (3–19,1)"
+            ],
+            [
+              "TKI at baseline – no (%)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "imatinib",
+              "86 (42)",
+              "44 (41)",
+              "42 (44)"
+            ],
+            [
+              "nilotinib",
+              "64 (32)",
+              "35 (32)",
+              "29 (31)"
+            ],
+            [
+              "dasatinib",
+              "47 (23)",
+              "26 (24)",
+              "21 (22)"
+            ],
+            [
+              "bosutinib",
+              "4 (2)",
+              "2 (2)",
+              "2 (2)"
+            ],
+            [
+              "ponatinib",
+              "1 (1)",
+              "1 (1)",
+              "1 (1)"
+            ],
+            [
+              "prior TKI stops – no (%)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "none",
+              "163 (80)",
+              "86 (80)",
+              "77 (81)"
+            ],
+            [
+              "1 or more",
+              "40 (20)",
+              "22 (20)",
+              "18 (19)"
+            ],
+            [
+              "Prognostic high risk at diagnosis",
+              "",
+              "",
+              ""
+            ],
+            [
+              "ELTS - no",
+              "128",
+              "",
+              ""
+            ],
+            [
+              "high risk – no (%)",
+              "19/15",
+              "13/19",
+              "6/10"
+            ],
+            [
+              "EUTOS - no",
+              "132",
+              "",
+              ""
+            ],
+            [
+              "high risk – no (%)",
+              "18/14",
+              "11/15",
+              "7/12"
+            ],
+            [
+              "SOKAL",
+              "128",
+              "",
+              ""
+            ],
+            [
+              "high risk – no (%)",
+              "30/23",
+              "17/25",
+              "13/22"
+            ],
+            [
+              "EURO - no",
+              "125",
+              "",
+              ""
+            ],
+            [
+              "high risk – no (%)",
+              "16/13",
+              "7/10",
+              "9/16"
+            ]
+          ],
+          "footnotes": "All data are presented as No. (%) unless otherwise indicated.COVID coronavirus disease, PNP peripheral neuropathic pain, ropeg-IFN ropeginterferon alfa-2b.Safety population (patients, who received at least one time study medication).",
+          "findings": [
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "total_arm_sum_mismatch",
+              "table_idx": 1,
+              "row_idx": 13,
+              "col_idx": 1,
+              "row_label": "ponatinib",
+              "col_label": "All patients (n = 203)",
+              "cell_value": "Total=1 vs Arms=1 + 1 (2)",
+              "detail": "Arm counts sum to 2, which disagrees with reported Total 1.",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC13634175",
+      "cohort": "Phase 3 Oncology (MedComm)",
+      "highlight": "Subgroup 3 (N = 71) overflowed by Women 35 + Men 39 = 74 in Table 2",
+      "title": "Envonalkib Versus Crizotinib in Treatment‐Naive ALK‐Positive Non‐Small Cell Lung Cancer: Final Efficacy and Biomarker Analyses of the Randomized Phase III Study",
+      "journal": "MedComm",
+      "pub_year": "2026",
+      "doi": "10.1002/mco2.70998",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13634175/",
+      "primary_nct": "NCT04009317",
+      "license_note": "This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction in a",
+      "total_tables_in_paper": 3,
+      "hard_error_count": 7,
+      "tables": [
+        {
+          "table_idx": 1,
+          "label": "TABLE 2",
+          "caption": "Baseline characteristics of participants across molecular subgroups in the biomarker‐evaluable population in the crizotinib cohort.",
+          "headers": [
+            "Characteristic",
+            "Subgroup 1 (N = 7)",
+            "Subgroup 2 (N = 40)",
+            "Subgroup 3 (N = 71)",
+            "p value"
+          ],
+          "rows": [
+            [
+              "Age (years)",
+              "",
+              "",
+              "",
+              "0.676"
+            ],
+            [
+              "Mean ± SD",
+              "55.7 ± 7.53",
+              "51.3 ± 11.73",
+              "52.3 ± 11.12",
+              ""
+            ],
+            [
+              "Median (range)",
+              "56.5 (43, 63)",
+              "53.0 (24, 70)",
+              "52.5 (24, 75)",
+              ""
+            ],
+            [
+              "Sex",
+              "",
+              "",
+              "",
+              "0.648"
+            ],
+            [
+              "Women",
+              "3 (50.00)",
+              "13 (38.24)",
+              "35 (47.30)",
+              ""
+            ],
+            [
+              "Men",
+              "3 (50.00)",
+              "21 (61.76)",
+              "39 (52.7)",
+              ""
+            ],
+            [
+              "ECOG status",
+              "",
+              "",
+              "",
+              "0.162"
+            ],
+            [
+              "0",
+              "0 (0)",
+              "10 (29.41)",
+              "28 (37.84)",
+              ""
+            ],
+            [
+              "1",
+              "6 (100.00)",
+              "24 (70.59)",
+              "46 (62.16)",
+              ""
+            ],
+            [
+              "Clinical stage",
+              "",
+              "",
+              "",
+              "0.780"
+            ],
+            [
+              "III",
+              "0 (0)",
+              "3 (8.82)",
+              "4 (5.41)",
+              ""
+            ],
+            [
+              "IV",
+              "6 (100.00)",
+              "31 (91.18)",
+              "70 (94.59)",
+              ""
+            ],
+            [
+              "Tumor burden (mm)",
+              "",
+              "",
+              "",
+              "0.321"
+            ],
+            [
+              "Mean ± SD",
+              "63.6 ± 27.39",
+              "84.4 ± 55.20",
+              "63.6 ± 30.37",
+              ""
+            ],
+            [
+              "Brain metastases",
+              "",
+              "",
+              "",
+              "0.577"
+            ],
+            [
+              "No",
+              "4 (66.67)",
+              "27 (79.41)",
+              "52 (70.27)",
+              ""
+            ],
+            [
+              "Yes",
+              "2 (33.33)",
+              "7 (20.59)",
+              "22 (29.73)",
+              ""
+            ],
+            [
+              "Previous chemotherapy",
+              "",
+              "",
+              "",
+              "0.506"
+            ],
+            [
+              "No",
+              "5 (83.33)",
+              "22 (64.71)",
+              "56 (75.68)",
+              ""
+            ],
+            [
+              "Yes",
+              "1 (16.67)",
+              "12 (35.29)",
+              "18 (24.32)",
+              ""
+            ],
+            [
+              "Smoking status",
+              "",
+              "",
+              "",
+              "0.805"
+            ],
+            [
+              "Never",
+              "3 (50.00)",
+              "21 (61.76)",
+              "43 (58.11)",
+              ""
+            ],
+            [
+              "Current/Former",
+              "3 (50.00)",
+              "13 (38.24)",
+              "31 (41.89)",
+              ""
+            ]
+          ],
+          "footnotes": "Note: Subgroup 1, patients with concurrent oncogenic driver alterations other than ALK fusions detected in ctDNA; Subgroup 2, patients with no concurrent oncogenic drivers detected in ctDNA, but with alterations resulting in p53 dysfunction; Subgroup 3, patients lacking both concurrent oncogenic driver and p53 pathway‐related alterations detected in ctDNA.Abbreviations: ECOG, Eastern Cooperative Oncology Group; SD, standard deviation.",
+          "findings": [
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 4,
+              "col_idx": 1,
+              "row_label": "Women",
+              "col_label": "Subgroup 1 (N = 7)",
+              "cell_value": "3 (50.00)",
+              "detail": "3/7 = 42.86%, reported 50.0% (diff +7.14 pp; may reflect missing-data denominator N_valid < 7).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 4,
+              "col_idx": 2,
+              "row_label": "Women",
+              "col_label": "Subgroup 2 (N = 40)",
+              "cell_value": "13 (38.24)",
+              "detail": "13/40 = 32.50%, reported 38.24% (diff +5.74 pp; may reflect missing-data denominator N_valid < 40).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "n_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 4,
+              "col_idx": 3,
+              "row_label": "Women",
+              "col_label": "Subgroup 3 (N = 71)",
+              "cell_value": "35 (47.30)",
+              "detail": "35/71 = 49.30%, reported 47.3% (diff -2.00 pp; reported % is lower than minimum possible).",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 5,
+              "col_idx": 1,
+              "row_label": "Men",
+              "col_label": "Subgroup 1 (N = 7)",
+              "cell_value": "3 (50.00)",
+              "detail": "3/7 = 42.86%, reported 50.0% (diff +7.14 pp; may reflect missing-data denominator N_valid < 7).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 5,
+              "col_idx": 2,
+              "row_label": "Men",
+              "col_label": "Subgroup 2 (N = 40)",
+              "cell_value": "21 (61.76)",
+              "detail": "21/40 = 52.50%, reported 61.76% (diff +9.26 pp; may reflect missing-data denominator N_valid < 40).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "n_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 5,
+              "col_idx": 3,
+              "row_label": "Men",
+              "col_label": "Subgroup 3 (N = 71)",
+              "cell_value": "39 (52.7)",
+              "detail": "39/71 = 54.93%, reported 52.7% (diff -2.23 pp; reported % is lower than minimum possible).",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 15,
+              "col_idx": 1,
+              "row_label": "No",
+              "col_label": "Subgroup 1 (N = 7)",
+              "cell_value": "4 (66.67)",
+              "detail": "4/7 = 57.14%, reported 66.67% (diff +9.53 pp; may reflect missing-data denominator N_valid < 7).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 15,
+              "col_idx": 2,
+              "row_label": "No",
+              "col_label": "Subgroup 2 (N = 40)",
+              "cell_value": "27 (79.41)",
+              "detail": "27/40 = 67.50%, reported 79.41% (diff +11.91 pp; may reflect missing-data denominator N_valid < 40).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "n_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 15,
+              "col_idx": 3,
+              "row_label": "No",
+              "col_label": "Subgroup 3 (N = 71)",
+              "cell_value": "52 (70.27)",
+              "detail": "52/71 = 73.24%, reported 70.27% (diff -2.97 pp; reported % is lower than minimum possible).",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 16,
+              "col_idx": 1,
+              "row_label": "Yes",
+              "col_label": "Subgroup 1 (N = 7)",
+              "cell_value": "2 (33.33)",
+              "detail": "2/7 = 28.57%, reported 33.33% (diff +4.76 pp; may reflect missing-data denominator N_valid < 7).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 16,
+              "col_idx": 2,
+              "row_label": "Yes",
+              "col_label": "Subgroup 2 (N = 40)",
+              "cell_value": "7 (20.59)",
+              "detail": "7/40 = 17.50%, reported 20.59% (diff +3.09 pp; may reflect missing-data denominator N_valid < 40).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "n_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 16,
+              "col_idx": 3,
+              "row_label": "Yes",
+              "col_label": "Subgroup 3 (N = 71)",
+              "cell_value": "22 (29.73)",
+              "detail": "22/71 = 30.99%, reported 29.73% (diff -1.26 pp; reported % is lower than minimum possible).",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 18,
+              "col_idx": 1,
+              "row_label": "No",
+              "col_label": "Subgroup 1 (N = 7)",
+              "cell_value": "5 (83.33)",
+              "detail": "5/7 = 71.43%, reported 83.33% (diff +11.90 pp; may reflect missing-data denominator N_valid < 7).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 18,
+              "col_idx": 2,
+              "row_label": "No",
+              "col_label": "Subgroup 2 (N = 40)",
+              "cell_value": "22 (64.71)",
+              "detail": "22/40 = 55.00%, reported 64.71% (diff +9.71 pp; may reflect missing-data denominator N_valid < 40).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "n_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 18,
+              "col_idx": 3,
+              "row_label": "No",
+              "col_label": "Subgroup 3 (N = 71)",
+              "cell_value": "56 (75.68)",
+              "detail": "56/71 = 78.87%, reported 75.68% (diff -3.19 pp; reported % is lower than minimum possible).",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 19,
+              "col_idx": 1,
+              "row_label": "Yes",
+              "col_label": "Subgroup 1 (N = 7)",
+              "cell_value": "1 (16.67)",
+              "detail": "1/7 = 14.29%, reported 16.67% (diff +2.38 pp; may reflect missing-data denominator N_valid < 7).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "SOFT_CHECK",
+              "check_id": "possible_missing_data_or_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 19,
+              "col_idx": 2,
+              "row_label": "Yes",
+              "col_label": "Subgroup 2 (N = 40)",
+              "cell_value": "12 (35.29)",
+              "detail": "12/40 = 30.00%, reported 35.29% (diff +5.29 pp; may reflect missing-data denominator N_valid < 40).",
+              "confidence": "medium",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "n_pct_mismatch",
+              "table_idx": 1,
+              "row_idx": 19,
+              "col_idx": 3,
+              "row_label": "Yes",
+              "col_label": "Subgroup 3 (N = 71)",
+              "cell_value": "18 (24.32)",
+              "detail": "18/71 = 25.35%, reported 24.32% (diff -1.03 pp; reported % is lower than minimum possible).",
+              "confidence": "high",
+              "also_row_idx": -1,
+              "also_col_idx": -1
+            },
+            {
+              "severity": "HARD_ERROR",
+              "check_id": "subgroup_overflow",
+              "table_idx": 1,
+              "row_idx": 4,
+              "col_idx": 3,
+              "row_label": "Male + Female",
+              "col_label": "Subgroup 3 (N = 71)",
+              "cell_value": "39 + 35",
+              "detail": "Subgroup sum 74 exceeds group denominator N=71.",
+              "confidence": "high",
+              "also_row_idx": 5,
+              "also_col_idx": -1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

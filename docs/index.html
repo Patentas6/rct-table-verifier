@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RCT Table Verifier — Zero-AI Deterministic Clinical Trial Auditor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="privacy-pill"><span class="dot-green"></span> Uses No AI at All · Zero Cloud Uploads · 100% Browser-Local Math</span>
+        <span class="edition-pill">Instant Browser Edition (v0.3.0 Benchmark)</span>
+      </div>
+      <h1>RCT Table Verifier</h1>
+      <p class="hero-sub">
+        Deterministic arithmetic, confidence-interval, denominator, and physiological verification for clinical trial tables.
+        Uses <strong>no AI at all when checking a study</strong> — your Word, Excel, CSV, or XML files never leave your device.
+      </p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="https://github.com/Patentas6/rct-table-verifier" target="_blank" rel="noopener">GitHub Repository</a>
+        <a class="btn" href="https://github.com/Patentas6/rct-table-verifier/releases/tag/v0.3.0" target="_blank" rel="noopener">Download Desktop App / CLI (v0.3.0)</a>
+        <a class="btn" href="https://osf.io/preprints/metaarxiv/3yavx_v1" target="_blank" rel="noopener">MetaArXiv Preprint (279 RCTs)</a>
+      </div>
+    </header>
+
+    <section class="kpi-grid" id="benchmarkKpis" aria-label="279-RCT Multi-Cohort Benchmark">
+      <div class="kpi-card"><div class="kpi-val">279</div><div class="kpi-lbl">Validated RCTs (910 tables)</div></div>
+      <div class="kpi-card"><div class="kpi-val crimson">35 (12.5%)</div><div class="kpi-lbl">Papers w/ Hard Errors</div></div>
+      <div class="kpi-card"><div class="kpi-val emerald">24 / 24 (100%)</div><div class="kpi-lbl">Targeted Visually Verified</div></div>
+      <div class="kpi-card"><div class="kpi-val amber">210 (75.3%)</div><div class="kpi-lbl">ClinicalTrials.gov Flags</div></div>
+    </section>
+
+    <nav class="tabs" aria-label="Demo Views">
+      <button type="button" class="tab-btn active" data-target="panelShowcase">Verified Real-Trial Showcase (6 RCTs)</button>
+      <button type="button" class="tab-btn" data-target="panelChecker">Live In-Browser Checker (Zero Upload)</button>
+    </nav>
+
+    <!-- View 1: Verified Real-Trial Showcase -->
+    <section id="panelShowcase" class="panel active">
+      <div class="trial-grid" id="showcaseGrid">
+        <div class="card">Loading verified showcase trials...</div>
+      </div>
+      <div class="card">
+        <div id="showcaseDetailHeader"></div>
+        <div id="showcaseDetailBody"></div>
+      </div>
+    </section>
+
+    <!-- View 2: Live In-Browser Checker -->
+    <section id="panelChecker" class="panel">
+      <div class="checker-grid">
+        <div class="card" style="margin-bottom:0;">
+          <h2 style="margin:0 0 8px;font-size:1.1rem;">1. Drop a Local File (Never Leaves Your PC)</h2>
+          <p style="margin:0 0 12px;color:#475569;font-size:0.88rem;">Supports Word <code>.docx</code>, Excel <code>.xlsx</code>, <code>.csv</code>, <code>.tsv</code>, and PubMed Central JATS <code>.xml</code>.</p>
+          <div class="dropzone" id="dropzone">
+            <strong>Click to choose</strong> or drag &amp; drop a file here<br>
+            <span style="font-size:0.82rem;color:#64748b;">Parsed 100% locally inside your browser</span>
+            <input type="file" id="fileInput" accept=".docx,.xlsx,.csv,.tsv,.xml,.nxml,.txt" hidden>
+          </div>
+          <h2 style="margin:16px 0 6px;font-size:1.02rem;">Or Load Any Open-Access PubMed Central Article</h2>
+          <div class="pmc-row">
+            <input type="text" id="pmcInput" value="PMC12875868" placeholder="e.g., PMC12875868">
+            <button type="button" class="btn btn-primary" id="pmcLookupBtn">Fetch &amp; Check XML</button>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:0;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <h2 style="margin:0;font-size:1.1rem;">2. Live Interactive Sandbox</h2>
+            <button type="button" class="btn btn-emerald" id="downloadReportBtn">Download HTML QC Report</button>
+          </div>
+          <div class="preset-row">
+            <button type="button" class="preset-btn" data-preset="clean">Clean Trial Table</button>
+            <button type="button" class="preset-btn" data-preset="bp_swap">Inject BP Swap</button>
+            <button type="button" class="preset-btn" data-preset="arm_sum">Break Arm Sum</button>
+            <button type="button" class="preset-btn" data-preset="outside_ci">Estimate Outside 95% CI</button>
+            <button type="button" class="preset-btn" data-preset="overflow">Overflow Male+Female &gt; N</button>
+          </div>
+          <textarea id="sandboxInput" spellcheck="false" aria-label="Tab-separated or CSV trial table editor"></textarea>
+        </div>
+      </div>
+
+      <p class="status-line" id="checkerStatus"></p>
+      <div id="liveResults"></div>
+    </section>
+
+    <footer class="footer-note">
+      <strong>Instant Browser Edition:</strong> Runs deterministic count, total/arm sum, subgroup overflow, 95% CI / IQR, blood-pressure swap, physiological scale, p-value bounds, pooled mean/SD, Altman–Bland CI-vs-p, and duplicate decimal block rules directly in JavaScript.
+      For all 21 rules including exact two-sided Fisher/Pearson/Welch recalculation, inline <code>statcheck</code>, Carlisle–Stouffer baseline synthesis, GRIMMER, and live ClinicalTrials.gov API v2 cross-checks, use the <a href="https://github.com/Patentas6/rct-table-verifier" target="_blank" rel="noopener">offline Python Desktop App / CLI</a>.
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
+  <script src="./verifier.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

@@ -2,6 +2,8 @@
 
 **A 100% deterministic, zero-LLM pre-submission & literature verification engine for clinical trial tables (`.docx`, `.xlsx`, and JATS `.xml`) and ClinicalTrials.gov alignment.**
 
+> **Try it in your browser (Zero Upload / Zero AI):** **[Live Interactive Web Demo & Showcase (`patentas6.github.io/rct-table-verifier`)](https://patentas6.github.io/rct-table-verifier/)** — inspect `6` real verified RCT errors or drop your own `.docx`/`.xlsx`/`.xml` file checked 100% locally in browser memory.
+
 Every single `HARD_ERROR` flag is grounded purely in exact arithmetic, interval rounding bounds (`±0.5 ULP`), classical test-family envelopes (`Student/Welch`, `Pearson/Yates/Fisher`, `Normal/t`), Law of Total Variance, Altman–Bland CI checks, physiological bounds, and `statcheck` — with **no generative AI or LLM inference inside the verification pipeline**.
 
 > [!NOTE]
