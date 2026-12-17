@@ -21,6 +21,7 @@ def audit_paper(
     full_text: str,
     trial_json: dict[str, Any] | None,
     paper_meta: dict[str, Any],
+    abstract_text: str = "",
 ) -> PaperAudit:
     findings: list[Finding] = []
     for tbl in tables:
@@ -34,7 +35,15 @@ def audit_paper(
         findings.extend(check_inline_stats(full_text))
 
     paper_n = infer_paper_total_n(tables)
-    reg_summary, reg_flags = check_registry(trial_json, paper_meta.get("primary_nct", ""), paper_n)
+    abs_txt = abstract_text if abstract_text else (full_text[:2500] if full_text else "")
+    reg_summary, reg_flags = check_registry(
+        trial_json,
+        paper_meta.get("primary_nct", ""),
+        paper_n,
+        paper_title=paper_meta.get("title", ""),
+        abstract_text=abs_txt,
+        full_text=full_text,
+    )
     findings.extend(reg_flags)
 
     return PaperAudit(

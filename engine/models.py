@@ -47,6 +47,11 @@ class RegistrySummary:
     has_results: bool | None
     primary_outcomes: list[dict[str, Any]]
     flags: list[Finding] = field(default_factory=list)
+    study_first_submit: str = ""
+    start_date: str = ""
+    results_first_submit: str = ""
+    registration_delay_days: int | None = None
+    results_delay_days: int | None = None
 
 
 @dataclass

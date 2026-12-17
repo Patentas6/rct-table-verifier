@@ -2391,5 +2391,280 @@
         }
       ]
     }
-  ]
+  ],
+  "registry_integrity": {
+    "combined": {
+      "rcts": 279,
+      "unique_ncts_sum": 266,
+      "unique_ncts_dedup": 265,
+      "with_trial_json": 278,
+      "prospective": 204,
+      "retrospective": 42,
+      "after_completion": 32,
+      "non_prospective": 74,
+      "timing_missing_dates": 0,
+      "has_results_total": 85,
+      "results_on_time": 51,
+      "results_late": 34,
+      "completed_missing_results": 131,
+      "status_unknown": 33,
+      "enrollment_mismatch": 92,
+      "protocol_vs_results_mismatch": 0,
+      "primary_outcome_missing_from_paper": 1,
+      "non_prospective_pct": 26.5,
+      "retrospective_pct": 15.1,
+      "after_completion_pct": 11.5,
+      "completed_missing_results_pct": 47.0,
+      "results_late_pct": 12.2
+    },
+    "cohorts": [
+      {
+        "key": "alzheimers",
+        "name": "Alzheimer's & Dementia (2015–2026)",
+        "rcts": 122,
+        "unique_ncts": 114,
+        "with_trial_json": 122,
+        "prospective": 84,
+        "retrospective": 25,
+        "after_completion": 13,
+        "timing_missing_dates": 0,
+        "has_results_total": 33,
+        "results_on_time": 20,
+        "results_late": 13,
+        "completed_missing_results": 63,
+        "status_unknown": 15,
+        "enrollment_mismatch": 38,
+        "protocol_vs_results_mismatch": 0,
+        "primary_outcome_missing_from_paper": 0,
+        "non_prospective": 38
+      },
+      {
+        "key": "parkinsons",
+        "name": "Parkinson's Disease (2015–2026)",
+        "rcts": 84,
+        "unique_ncts": 80,
+        "with_trial_json": 84,
+        "prospective": 51,
+        "retrospective": 14,
+        "after_completion": 19,
+        "timing_missing_dates": 0,
+        "has_results_total": 16,
+        "results_on_time": 5,
+        "results_late": 11,
+        "completed_missing_results": 50,
+        "status_unknown": 10,
+        "enrollment_mismatch": 24,
+        "protocol_vs_results_mismatch": 0,
+        "primary_outcome_missing_from_paper": 1,
+        "non_prospective": 33
+      },
+      {
+        "key": "phase3",
+        "name": "Cross-Medicine Phase 3 (2024–2026)",
+        "rcts": 73,
+        "unique_ncts": 72,
+        "with_trial_json": 72,
+        "prospective": 69,
+        "retrospective": 3,
+        "after_completion": 0,
+        "timing_missing_dates": 0,
+        "has_results_total": 36,
+        "results_on_time": 26,
+        "results_late": 10,
+        "completed_missing_results": 18,
+        "status_unknown": 8,
+        "enrollment_mismatch": 30,
+        "protocol_vs_results_mismatch": 0,
+        "primary_outcome_missing_from_paper": 0,
+        "non_prospective": 3
+      }
+    ],
+    "examples": {
+      "registered_after_completion": [
+        {
+          "pmcid": "PMC11888014",
+          "nct": "NCT06717971",
+          "journal": "Journal of medical Internet research",
+          "pub_year": "2025",
+          "cell_value": "FirstSubmit=2024-11-30 vs PrimaryCompletion=2024-06-18",
+          "detail": "Trial record was first submitted 165 days after primary completion date (exceeds 30-day grace margin).",
+          "reg_delay_days": 537,
+          "res_delay_days": null,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC10898038",
+          "nct": "NCT06163716",
+          "journal": "Alzheimer's research & therapy",
+          "pub_year": "2024",
+          "cell_value": "FirstSubmit=2023-11-23 vs PrimaryCompletion=2020-03-01",
+          "detail": "Trial record was first submitted 1362 days after primary completion date (exceeds 30-day grace margin).",
+          "reg_delay_days": 2062,
+          "res_delay_days": null,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC11046341",
+          "nct": "NCT05172687",
+          "journal": "JAMA network open",
+          "pub_year": "2024",
+          "cell_value": "FirstSubmit=2021-12-13 vs PrimaryCompletion=2018-12-31",
+          "detail": "Trial record was first submitted 1078 days after primary completion date (exceeds 30-day grace margin).",
+          "reg_delay_days": 2448,
+          "res_delay_days": null,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC9531625",
+          "nct": "NCT05168098",
+          "journal": "Frontiers in psychology",
+          "pub_year": "2022",
+          "cell_value": "FirstSubmit=2021-12-08 vs PrimaryCompletion=2020-08-31",
+          "detail": "Trial record was first submitted 464 days after primary completion date (exceeds 30-day grace margin).",
+          "reg_delay_days": 799,
+          "res_delay_days": null,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC10666448",
+          "nct": "NCT05787028",
+          "journal": "BMC medicine",
+          "pub_year": "2023",
+          "cell_value": "FirstSubmit=2023-03-01 vs PrimaryCompletion=2020-05-31",
+          "detail": "Trial record was first submitted 1004 days after primary completion date (exceeds 30-day grace margin).",
+          "reg_delay_days": 1491,
+          "res_delay_days": null,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        }
+      ],
+      "retrospective_registration": [
+        {
+          "pmcid": "PMC13546512",
+          "nct": "NCT06179667",
+          "journal": "BMC geriatrics",
+          "pub_year": "2026",
+          "cell_value": "FirstSubmit=2023-11-27 vs Start=2023-07-01",
+          "detail": "Trial was registered retrospectively 149 days after study start date (exceeds 30-day grace margin).",
+          "reg_delay_days": 149,
+          "res_delay_days": null,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC13501581",
+          "nct": "NCT02236416",
+          "journal": "Frontiers in aging",
+          "pub_year": "2026",
+          "cell_value": "FirstSubmit=2014-09-03 vs Start=2011-05",
+          "detail": "Trial was registered retrospectively 1221 days after study start date (exceeds 60-day grace margin).",
+          "reg_delay_days": 1221,
+          "res_delay_days": null,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC13451873",
+          "nct": "NCT03325699",
+          "journal": "Journal of medical Internet research",
+          "pub_year": "2026",
+          "cell_value": "FirstSubmit=2017-10-26 vs Start=2016-12-03",
+          "detail": "Trial was registered retrospectively 327 days after study start date (exceeds 30-day grace margin).",
+          "reg_delay_days": 327,
+          "res_delay_days": null,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC13071408",
+          "nct": "NCT05186090",
+          "journal": "Age and ageing",
+          "pub_year": "2026",
+          "cell_value": "FirstSubmit=2021-10-17 vs Start=2021-01-02",
+          "detail": "Trial was registered retrospectively 288 days after study start date (exceeds 30-day grace margin).",
+          "reg_delay_days": 288,
+          "res_delay_days": null,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC12349711",
+          "nct": "NCT04628702",
+          "journal": "PloS one",
+          "pub_year": "2025",
+          "cell_value": "FirstSubmit=2020-10-28 vs Start=2020-02-18",
+          "detail": "Trial was registered retrospectively 253 days after study start date (exceeds 30-day grace margin).",
+          "reg_delay_days": 253,
+          "res_delay_days": null,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        }
+      ],
+      "late_results_reporting": [
+        {
+          "pmcid": "PMC13123222",
+          "nct": "NCT04229446",
+          "journal": "BMC geriatrics",
+          "pub_year": "2026",
+          "cell_value": "ResultsSubmit=2022-02-04 (548d after 2020-08-05)",
+          "detail": "Results were first submitted 548 days after primary completion date (>395 days / >12 months + 30-day grace).",
+          "reg_delay_days": 65,
+          "res_delay_days": 548,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC7489025",
+          "nct": "NCT01453569",
+          "journal": "Alzheimer's research & therapy",
+          "pub_year": "2020",
+          "cell_value": "ResultsSubmit=2014-11-13 (469d after 2013-08)",
+          "detail": "Results were first submitted 469 days after primary completion date (>395 days / >12 months + 30-day grace).",
+          "reg_delay_days": -1,
+          "res_delay_days": 469,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC10287562",
+          "nct": "NCT03186989",
+          "journal": "Nature medicine",
+          "pub_year": "2023",
+          "cell_value": "ResultsSubmit=2023-10-31 (537d after 2022-05-12)",
+          "detail": "Results were first submitted 537 days after primary completion date (>395 days / >12 months + 30-day grace).",
+          "reg_delay_days": -128,
+          "res_delay_days": 537,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC12994566",
+          "nct": "NCT01998841",
+          "journal": "The Lancet. Neurology",
+          "pub_year": "2026",
+          "cell_value": "ResultsSubmit=2023-07-11 (476d after 2022-03-22)",
+          "detail": "Results were first submitted 476 days after primary completion date (>395 days / >12 months + 30-day grace).",
+          "reg_delay_days": -28,
+          "res_delay_days": 476,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        },
+        {
+          "pmcid": "PMC13012235",
+          "nct": "NCT06785857",
+          "journal": "JMIR mHealth and uHealth",
+          "pub_year": "2026",
+          "cell_value": "ResultsSubmit=2025-01-21 (873d after 2022-09-01)",
+          "detail": "Results were first submitted 873 days after primary completion date (>395 days / >12 months + 30-day grace).",
+          "reg_delay_days": 990,
+          "res_delay_days": 873,
+          "cohort": "Alzheimer's & Dementia (2015–2026)"
+        }
+      ],
+      "protocol_vs_results_outcome_mismatch": [],
+      "primary_outcome_missing_from_paper": [
+        {
+          "pmcid": "PMC8399749",
+          "nct": "NCT03741959",
+          "journal": "Journal of personalized medicine",
+          "pub_year": "2021",
+          "cell_value": "Abstract=0, FullText=1/6 tokens",
+          "detail": "Distinctive terms for registered primary outcome 'Changes in the degrees of trunk deviation in the sagittal and coronal plane.' were not matched in the abstract and covered <25% in full text (1/6 tokens); screens for unreported/switched primary outcomes or unlabeled secondary publications and does not imply misconduct.",
+          "reg_delay_days": 243,
+          "res_delay_days": null,
+          "cohort": "Parkinson's Disease (2015–2026)"
+        }
+      ]
+    }
+  }
 }

@@ -226,6 +226,11 @@ def extract_jats_tables(root: etree._Element) -> list[TableData]:
     return tables
 
 
+def extract_abstract_text(root: etree._Element) -> str:
+    """Return flattened clean text from all <abstract> elements in a JATS XML tree."""
+    return " ".join(_clean_text(el) for el in root.xpath(".//abstract")).strip()
+
+
 def parse_xml_file(xml_path: Path) -> tuple[etree._Element, str, list[TableData], list[str], list[str]]:
     parser = etree.XMLParser(recover=True)
     root = etree.parse(str(xml_path), parser).getroot()

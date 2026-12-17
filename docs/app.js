@@ -158,10 +158,209 @@
         btn.addEventListener("click", () => selectShowcaseTrial(Number(btn.dataset.idx)));
       });
       selectShowcaseTrial(0);
+      if (data.registry_integrity) renderRegistryTab(data.registry_integrity);
     })
     .catch((err) => {
       document.getElementById("showcaseDetailBody").innerHTML = `<div class="finding-card hard_error">Failed to load <code>demo_data.json</code>: ${escapeHtml(err.message)}</div>`;
     });
+
+  // ---------- View 3: Registration & Outcome Integrity (279 RCTs) + Live NCT Checker ----------
+  function renderRegistryTab(ri) {
+    const cb = ri.combined;
+    document.getElementById("registryKpis").innerHTML = `
+      <div class="kpi-card"><div class="kpi-val crimson">${cb.non_prospective} (${cb.non_prospective_pct}%)</div><div class="kpi-lbl">Non-Prospective Reg (${cb.after_completion} After Completion)</div></div>
+      <div class="kpi-card"><div class="kpi-val amber">${cb.completed_missing_results} (${cb.completed_missing_results_pct}%)</div><div class="kpi-lbl">Completed &gt;12m Without Results</div></div>
+      <div class="kpi-card"><div class="kpi-val amber">${cb.results_late} Late / ${cb.results_on_time} On-Time</div><div class="kpi-lbl">Posted Results (FDAAA 12-Mo Benchmark)</div></div>
+      <div class="kpi-card"><div class="kpi-val">${cb.protocol_vs_results_mismatch} / ${cb.primary_outcome_missing_from_paper}</div><div class="kpi-lbl">Proto-vs-Results / Paper Outcome Gaps</div></div>
+    `;
+
+    let tblHtml = `<table class="audit-table"><thead><tr>
+      <th>Cohort</th><th>RCTs (NCTs)</th><th>Prospective</th><th>Retrospective</th><th>After Completion</th>
+      <th>Results &le;395d</th><th>Results Late (&gt;395d)</th><th>Completed &gt;12m No Results</th><th>Outcome Missing in Paper</th>
+    </tr></thead><tbody>`;
+    for (const co of ri.cohorts) {
+      tblHtml += `<tr>
+        <td><strong>${escapeHtml(co.name)}</strong></td>
+        <td class="mono">${co.rcts} (${co.unique_ncts})</td>
+        <td class="mono">${co.prospective}</td>
+        <td class="mono">${co.retrospective}</td>
+        <td class="mono"><strong>${co.after_completion}</strong></td>
+        <td class="mono">${co.results_on_time}</td>
+        <td class="mono">${co.results_late}</td>
+        <td class="mono">${co.completed_missing_results}</td>
+        <td class="mono">${co.primary_outcome_missing_from_paper}</td>
+      </tr>`;
+    }
+    tblHtml += `<tr style="background:#f8fafc;font-weight:700;">
+      <td>Combined Total</td>
+      <td class="mono">${cb.rcts} (${cb.unique_ncts_sum})</td>
+      <td class="mono">${cb.prospective}</td>
+      <td class="mono">${cb.retrospective}</td>
+      <td class="mono" style="color:#dc2626;">${cb.after_completion}</td>
+      <td class="mono">${cb.results_on_time}</td>
+      <td class="mono">${cb.results_late}</td>
+      <td class="mono">${cb.completed_missing_results}</td>
+      <td class="mono">${cb.primary_outcome_missing_from_paper}</td>
+    </tr></tbody></table>`;
+    document.getElementById("registryCohortTableWrap").innerHTML = tblHtml;
+
+    const exGroups = [
+      { key: "registered_after_completion", label: "Registered After Primary Completion", cls: "hard_error" },
+      { key: "late_results_reporting", label: "Late Results Submission (>395 Days)", cls: "soft_check" },
+      { key: "primary_outcome_missing_from_paper", label: "Registered Primary Outcome Absent in Abstract & <25% Full Text", cls: "soft_check" }
+    ];
+    let exHtml = `<div class="finding-list">`;
+    for (const g of exGroups) {
+      for (const it of (ri.examples[g.key] || []).slice(0, 2)) {
+        exHtml += `<div class="finding-card ${g.cls}">
+          <div class="finding-head">
+            <span class="sev-badge ${g.cls}">${escapeHtml(g.label)}</span>
+            <code>${escapeHtml(it.pmcid)} / ${escapeHtml(it.nct)}</code>
+            <span class="muted">${escapeHtml(it.journal)} (${escapeHtml(it.pub_year)})</span>
+          </div>
+          <div><code>${escapeHtml(it.cell_value)}</code> — ${escapeHtml(it.detail)}</div>
+        </div>`;
+      }
+    }
+    exHtml += `</div>`;
+    document.getElementById("registryExamplesWrap").innerHTML = exHtml;
+  }
+
+  function parseIsoUtc(raw) {
+    const s = String(raw || "").trim().slice(0, 10);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return { dt: new Date(s + "T00:00:00Z"), monthOnly: false };
+    if (/^\d{4}-\d{2}$/.test(s.slice(0, 7))) return { dt: new Date(s.slice(0, 7) + "-01T00:00:00Z"), monthOnly: true };
+    return { dt: null, monthOnly: false };
+  }
+
+  function daysBetween(a, b) {
+    return Math.round((a.getTime() - b.getTime()) / 86400000);
+  }
+
+  function normOutcomeTokens(txt) {
+    const stop = new Set(["the","of","from","to","at","in","on","with","by","for","and","or","as","per","an","change","score","baseline","week","weeks","month","months","day","days","year","years","participants","subjects","patients","number","percentage","percent","mean","total","average"]);
+    const words = String(txt || "").toLowerCase().match(/[a-z0-9]{2,}/g) || [];
+    const core = new Set(words.filter((w) => !stop.has(w)));
+    return core.size ? core : new Set(words);
+  }
+
+  function jaccardSets(a, b) {
+    if (!a.size || !b.size) return 0;
+    let inter = 0;
+    for (const x of a) if (b.has(x)) inter++;
+    return inter / (a.size + b.size - inter);
+  }
+
+  async function runLiveNctCheck(rawNct) {
+    const nct = String(rawNct || "").trim().toUpperCase();
+    const statusEl = document.getElementById("nctStatus");
+    const outEl = document.getElementById("nctResults");
+    if (!/^NCT\d{8}$/.test(nct)) {
+      statusEl.textContent = "Enter a valid NCT identifier (for example, NCT03350620).";
+      return;
+    }
+    statusEl.textContent = `Fetching official ClinicalTrials.gov API v2 record for ${nct}...`;
+    try {
+      const resp = await fetch(`https://clinicaltrials.gov/api/v2/studies/${encodeURIComponent(nct)}`);
+      if (!resp.ok) throw new Error(`ClinicalTrials.gov returned HTTP ${resp.status}.`);
+      const data = await resp.json();
+      const proto = data.protocolSection || {};
+      const sm = proto.statusModule || {};
+      const sponsor = proto.sponsorCollaboratorsModule?.leadSponsor?.name || "Unknown sponsor";
+      const briefTitle = proto.identificationModule?.briefTitle || nct;
+      const overallStatus = sm.overallStatus || "Unknown";
+      const startStr = sm.startDateStruct?.date || "";
+      const pcompStr = sm.primaryCompletionDateStruct?.date || "";
+      const firstSubStr = sm.studyFirstSubmitDate || sm.studyFirstPostDateStruct?.date || "";
+      const resSubStr = sm.resultsFirstSubmitDate || sm.resultsFirstPostDateStruct?.date || "";
+      const hasResults = Boolean(data.hasResults);
+
+      const subP = parseIsoUtc(firstSubStr), startP = parseIsoUtc(startStr), pcompP = parseIsoUtc(pcompStr), resP = parseIsoUtc(resSubStr);
+      const flags = [];
+
+      const graceComp = (subP.monthOnly || pcompP.monthOnly) ? 60 : 30;
+      const graceStart = (subP.monthOnly || startP.monthOnly) ? 60 : 30;
+      let regStatusText = "Insufficient dates";
+      if (subP.dt && pcompP.dt && daysBetween(subP.dt, pcompP.dt) > graceComp) {
+        const d = daysBetween(subP.dt, pcompP.dt);
+        regStatusText = `Registered ${d}d AFTER primary completion`;
+        flags.push({ cls: "hard_error", tag: "registered_after_completion", msg: `First submitted ${firstSubStr}, which is ${d} days after primary completion (${pcompStr}).` });
+      } else if (subP.dt && startP.dt) {
+        const d = daysBetween(subP.dt, startP.dt);
+        if (d > graceStart) {
+          regStatusText = `Retrospective (+${d}d past start)`;
+          flags.push({ cls: "soft_check", tag: "retrospective_registration", msg: `First submitted ${firstSubStr}, ${d} days after study start (${startStr}).` });
+        } else {
+          regStatusText = `Prospective (${d <= 0 ? Math.abs(d) + "d before start" : "+" + d + "d within grace"})`;
+        }
+      }
+
+      let resStatusText = "Not posted yet";
+      if (hasResults && resP.dt && pcompP.dt) {
+        const d = daysBetween(resP.dt, pcompP.dt);
+        if (d > 395) {
+          resStatusText = `Posted late (${d}d after completion)`;
+          flags.push({ cls: "soft_check", tag: "late_results_reporting", msg: `Results first submitted ${resSubStr} (${d} days after ${pcompStr}; FDAAA benchmark <=395d).` });
+        } else {
+          resStatusText = `Posted on time (${d}d after completion)`;
+        }
+      } else if (overallStatus === "COMPLETED" && !hasResults && pcompP.dt && daysBetween(new Date(), pcompP.dt) > 365) {
+        const d = daysBetween(new Date(), pcompP.dt);
+        resStatusText = `OVERDUE (${d}d past completion, hasResults=false)`;
+        flags.push({ cls: "soft_check", tag: "completed_without_posted_results", msg: `Marked COMPLETED (${pcompStr}) with no posted results after >12 months.` });
+      }
+
+      const protoPrim = (proto.outcomesModule?.primaryOutcomes || []).filter((o) => (o.measure || "").trim());
+      const resPrim = (data.resultsSection?.outcomeMeasuresModule?.outcomeMeasures || []).filter((o) => o.type === "PRIMARY" && (o.title || "").trim());
+      if (hasResults && protoPrim.length && resPrim.length) {
+        if (protoPrim.length !== resPrim.length) {
+          flags.push({ cls: "hard_error", tag: "protocol_vs_results_outcome_mismatch", msg: `Protocol lists ${protoPrim.length} primary outcome(s) vs ${resPrim.length} posted results PRIMARY measure(s).` });
+        } else {
+          const resSets = resPrim.map((r) => normOutcomeTokens(r.title));
+          for (const po of protoPrim) {
+            const jMax = Math.max(...resSets.map((rs) => jaccardSets(normOutcomeTokens(po.measure), rs)), 0);
+            if (jMax < 0.4) {
+              flags.push({ cls: "soft_check", tag: "protocol_vs_results_outcome_mismatch", msg: `Low token overlap (Jaccard ${jMax.toFixed(2)}) between protocol outcome "${po.measure.slice(0, 80)}" and posted PRIMARY result titles.` });
+              break;
+            }
+          }
+        }
+      }
+
+      statusEl.textContent = `Verified ${nct} from official ClinicalTrials.gov API v2 (${overallStatus}).`;
+      let html = `<div style="margin-bottom:10px;"><strong>${escapeHtml(briefTitle)}</strong><div class="meta-bar">
+        <span><strong>Sponsor:</strong> ${escapeHtml(sponsor)}</span>
+        <span><strong>Status:</strong> ${escapeHtml(overallStatus)}</span>
+        <span><strong>Registration:</strong> ${escapeHtml(regStatusText)}</span>
+        <span><strong>Results:</strong> ${escapeHtml(resStatusText)}</span>
+        <a href="https://clinicaltrials.gov/study/${encodeURIComponent(nct)}" target="_blank" rel="noopener">Open ClinicalTrials.gov</a>
+      </div></div>`;
+
+      if (!flags.length) {
+        html += `<div class="clean-banner" style="margin-bottom:12px;">PASS — Prospective registration, timely reporting, and consistent primary outcomes.</div>`;
+      } else {
+        html += `<div class="finding-list">` + flags.map((fl) => `<div class="finding-card ${fl.cls}">
+          <div class="finding-head"><span class="sev-badge ${fl.cls}">REGISTRY_FLAG</span> <code>${escapeHtml(fl.tag)}</code></div>
+          <div>${escapeHtml(fl.msg)}</div></div>`).join("") + `</div>`;
+      }
+
+      html += `<div style="font-size:0.86rem;"><strong>Registered Primary Outcomes (${protoPrim.length}):</strong><ul>` +
+        (protoPrim.length ? protoPrim.map((o) => `<li>${escapeHtml(o.measure)} ${o.timeFrame ? `<span class="muted">(${escapeHtml(o.timeFrame)})</span>` : ""}</li>`).join("") : "<li>None listed</li>") +
+        `</ul></div>`;
+      outEl.innerHTML = html;
+    } catch (err) {
+      statusEl.textContent = `ClinicalTrials.gov lookup notice: ${err.message}`;
+      outEl.innerHTML = "";
+    }
+  }
+
+  document.getElementById("nctLookupBtn")?.addEventListener("click", () => runLiveNctCheck(document.getElementById("nctInput").value));
+  document.querySelectorAll(".nct-preset-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.getElementById("nctInput").value = btn.dataset.nct;
+      runLiveNctCheck(btn.dataset.nct);
+    });
+  });
 
   // ---------- View 2: Live Sandbox Presets & Parsers ----------
   const PRESETS = {

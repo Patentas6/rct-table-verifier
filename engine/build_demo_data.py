@@ -5,6 +5,7 @@ import json
 import pathlib
 from typing import Any
 
+from engine.audit_registry_cohorts import compute_registry_integrity_summary
 from engine.checks import (
     check_clinical_table,
     check_counts_table,
@@ -141,12 +142,14 @@ def build_showcase_entry(spec: dict[str, str]) -> dict[str, Any]:
 def main() -> None:
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     trials = [build_showcase_entry(spec) for spec in SHOWCASE_SPECS]
+    registry_integrity = compute_registry_integrity_summary()
     payload = {
         "benchmark": BENCHMARK_SUMMARY,
         "showcase_trials": trials,
+        "registry_integrity": registry_integrity,
     }
     OUT_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Wrote {OUT_PATH} ({OUT_PATH.stat().st_size} bytes, {len(trials)} showcase trials)")
+    print(f"Wrote {OUT_PATH} ({OUT_PATH.stat().st_size} bytes, {len(trials)} showcase trials + 279-RCT registry integrity)")
 
 
 if __name__ == "__main__":

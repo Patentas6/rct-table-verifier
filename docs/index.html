@@ -38,6 +38,7 @@
     <nav class="tabs" aria-label="Demo Views">
       <button type="button" class="tab-btn active" data-target="panelShowcase">Verified Real-Trial Showcase (6 RCTs)</button>
       <button type="button" class="tab-btn" data-target="panelChecker">Live In-Browser Checker (Zero Upload)</button>
+      <button type="button" class="tab-btn" data-target="panelRegistry">Registration &amp; Outcome Integrity (279 RCTs)</button>
     </nav>
 
     <!-- View 1: Verified Real-Trial Showcase -->
@@ -87,6 +88,45 @@
 
       <p class="status-line" id="checkerStatus"></p>
       <div id="liveResults"></div>
+    </section>
+
+    <!-- View 3: Registration & Outcome Integrity (279 RCTs) + Live NCT Checker -->
+    <section id="panelRegistry" class="panel">
+      <div class="kpi-grid" id="registryKpis">
+        <div class="kpi-card"><div class="kpi-val">Loading...</div><div class="kpi-lbl">Loading 279-RCT Registry Metrics</div></div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 8px;font-size:1.15rem;">Multi-Cohort ClinicalTrials.gov Integrity Breakdown (279 RCTs · Zero AI)</h2>
+        <p style="margin:0 0 14px;color:#475569;font-size:0.88rem;">
+          Comparing official ClinicalTrials.gov v2 submission timestamps, FDAAA 12-month results timeliness, and registered vs. posted primary outcomes across all 3 cohorts.
+          <em>Note: Timestamp differences can reflect administrative updates or secondary publications rather than misconduct.</em>
+        </p>
+        <div class="table-scroll" id="registryCohortTableWrap"></div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 8px;font-size:1.15rem;">Live ClinicalTrials.gov NCT Integrity Checker</h2>
+        <p style="margin:0 0 10px;color:#475569;font-size:0.88rem;">
+          Queries official ClinicalTrials.gov API v2 directly from your browser and computes registration timing, 12-month results timeliness, and registered vs. posted primary outcome alignment deterministically.
+        </p>
+        <div class="preset-row">
+          <button type="button" class="nct-preset-btn preset-btn" data-nct="NCT03350620">NCT03350620 (CHAMP Phase 3 · Prospective)</button>
+          <button type="button" class="nct-preset-btn preset-btn" data-nct="NCT06163716">NCT06163716 (Registered After Completion)</button>
+          <button type="button" class="nct-preset-btn preset-btn" data-nct="NCT03186989">NCT03186989 (Nature Med · Late Results)</button>
+        </div>
+        <div class="pmc-row" style="max-width:520px;">
+          <input type="text" id="nctInput" value="NCT03350620" placeholder="e.g., NCT03350620">
+          <button type="button" class="btn btn-primary" id="nctLookupBtn">Check NCT Integrity</button>
+        </div>
+        <p class="status-line" id="nctStatus"></p>
+        <div id="nctResults" style="margin-top:12px;"></div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 10px;font-size:1.1rem;">Notable Timestamped Examples From the 279-Trial Audit</h2>
+        <div id="registryExamplesWrap"></div>
+      </div>
     </section>
 
     <footer class="footer-note">
