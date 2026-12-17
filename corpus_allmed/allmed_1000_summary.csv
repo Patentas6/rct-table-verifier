@@ -1,0 +1,1051 @@
+pmcid,nct,pub_year,journal,license,table_count,hard_error_count,hard_checks,reg_timing,reg_delay_days,results_status,results_delay_days,primary_outcome_missing,overall_status
+PMC13860542,NCT05734469,2026,Journal of clinical medicine,cc by,2,0,,prospective,-97,overdue,,no,COMPLETED
+PMC13858876,NCT07785986,2026,Journal of clinical medicine,cc by,3,0,,prospective,-2,within_12m_or_active,,no,COMPLETED
+PMC13861483,NCT07871565,2026,Nutrients,cc by,8,1,clinical_scale_out_of_bounds,after_completion,1688,overdue,,no,COMPLETED
+PMC13861643,NCT06615817,2026,Nutrients,cc by,3,0,,prospective,-105,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13861318,NCT07258732,2026,Nutrients,cc by,3,0,,prospective,0,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13861484,NCT05161975,2026,Nutrients,cc by,1,0,,prospective,-34,unknown_status,,no,UNKNOWN
+PMC13861800,NCT06645431,2026,Nutrients,cc by,4,0,,prospective,8,unknown_status,,no,UNKNOWN
+PMC13859630,NCT06963073,2026,"Healthcare (Basel, Switzerland)",cc by,5,0,,prospective,-147,within_12m_or_active,,no,COMPLETED
+PMC13859658,NCT07388186,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,prospective,-78,within_12m_or_active,,no,COMPLETED
+PMC13842702,NCT06637280,2026,ERJ open research,cc by,4,1,estimate_outside_ci,retrospective,212,unknown_status,,no,UNKNOWN
+PMC13839825,NCT07801170,2026,BMC medical education,cc by,6,0,,retrospective,361,within_12m_or_active,,no,COMPLETED
+PMC13838013,NCT05297136,2026,BJS open,cc by,3,0,,unknown,,within_12m_or_active,,no,
+PMC13831135,NCT05748236,2026,Cureus,cc by,5,0,,retrospective,98,unknown_status,,no,UNKNOWN
+PMC13832884,NCT04254237,2026,BJS open,cc by,2,0,,prospective,-5,overdue,,no,COMPLETED
+PMC13821866,NCT04372953,2026,Respiratory research,cc by,3,0,,prospective,-372,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13812155,NCT07196800,2026,Lasers in medical science,cc by,5,1,clinical_scale_out_of_bounds,retrospective,194,within_12m_or_active,,no,RECRUITING
+PMC13806264,NCT07937527,2026,Nutrients,cc by,3,0,,after_completion,192,within_12m_or_active,,no,COMPLETED
+PMC13806888,NCT06214598,2026,Nutrients,cc by,4,0,,prospective,-78,unknown_status,,no,UNKNOWN
+PMC13806273,NCT01634841,2026,Nutrients,cc by,3,0,,retrospective,80,overdue,,no,COMPLETED
+PMC13807063,NCT06481020,2026,Nutrients,cc by,8,0,,prospective,22,unknown_status,,no,UNKNOWN
+PMC13805261,NCT06960629,2026,"Medicina (Kaunas, Lithuania)",cc by,4,0,,prospective,-14,within_12m_or_active,,no,COMPLETED
+PMC13805509,NCT06872528,2026,"Medicina (Kaunas, Lithuania)",cc by,6,0,,prospective,-50,within_12m_or_active,,no,COMPLETED
+PMC13802704,NCT07288970,2026,Journal of clinical medicine,cc by,2,0,,prospective,-21,within_12m_or_active,,no,COMPLETED
+PMC13805072,NCT07628491,2026,Journal of clinical medicine,cc by,5,0,,prospective,-15,within_12m_or_active,,no,COMPLETED
+PMC13802765,NCT06942702,2026,Journal of clinical medicine,cc by,6,0,,prospective,-28,within_12m_or_active,,no,COMPLETED
+PMC13802806,NCT05894759,2026,Journal of clinical medicine,cc by,10,0,,prospective,-29,overdue,,no,COMPLETED
+PMC13803717,NCT05868655,2026,Journal of clinical medicine,cc by,4,0,,prospective,0,overdue,,no,COMPLETED
+PMC13804224,NCT06241872,2026,Journal of clinical medicine,cc by,3,2,pvalue_from_mean_sd_mismatch,prospective,-52,overdue,,no,COMPLETED
+PMC13802762,NCT05189756,2026,Journal of clinical medicine,cc by,7,0,,prospective,-79,within_12m_or_active,,no,TERMINATED
+PMC13803100,NCT07237776,2026,"Life (Basel, Switzerland)",cc by,3,0,,retrospective,312,within_12m_or_active,,no,COMPLETED
+PMC13805988,NCT07555288,2026,Metabolites,cc by,5,0,,prospective,-11,within_12m_or_active,,no,COMPLETED
+PMC13801487,NCT06417450,2026,"Children (Basel, Switzerland)",cc by,4,0,,prospective,0,overdue,,no,COMPLETED
+PMC13801131,NCT06038435,2026,"Children (Basel, Switzerland)",cc by,4,0,,prospective,3,overdue,,no,COMPLETED
+PMC13800539,NCT05008289,2026,Brain sciences,cc by,2,0,,retrospective,255,overdue,,no,COMPLETED
+PMC13799656,NCT06790459,2026,"Bioengineering (Basel, Switzerland)",cc by,4,0,,after_completion,114,overdue,,no,COMPLETED
+PMC13799552,NCT05622461,2026,"Behavioral sciences (Basel, Switzerland)",cc by,7,0,,prospective,-112,within_12m_or_active,,no,RECRUITING
+PMC13808618,NCT06131554,2026,Vaccines,cc by,2,0,,prospective,-132,overdue,,no,COMPLETED
+PMC13781277,NCT05594862,2026,Journal of Crohn's & colitis,cc by,3,0,,prospective,-88,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13813232,NCT04146545,2026,Journal of the American Geriatrics Society,cc by,2,0,,prospective,-48,on_time,364,no,COMPLETED
+PMC13768175,NCT06589765,2026,Nature medicine,cc by,6,0,,prospective,-21,within_12m_or_active,,no,COMPLETED
+PMC13768182,NCT04136171,2026,Nature medicine,cc by,4,0,,prospective,-144,within_12m_or_active,,no,COMPLETED
+PMC13681429,NCT05575752,2026,"Environment & health (Washington, D.C.)",cc by,2,0,,prospective,-25,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13684161,NCT07396779,2026,BMJ open,cc by,4,0,,prospective,0,within_12m_or_active,,no,COMPLETED
+PMC13679906,NCT03712267,2026,JMIR mental health,cc by,3,0,,prospective,-62,overdue,,no,COMPLETED
+PMC13679862,NCT04136626,2026,JMIR formative research,cc by,2,0,,prospective,-648,on_time,370,no,COMPLETED
+PMC13685587,NCT07679464,2026,Journal of rehabilitation medicine,cc by,3,0,,after_completion,1117,overdue,,no,COMPLETED
+PMC13676689,NCT05092932,2026,HSS journal : the musculoskeletal journal of Hospital for Special Surgery,cc by,2,0,,retrospective,53,overdue,,no,COMPLETED
+PMC13676005,NCT07103564,2026,BMC oral health,cc by,7,0,,retrospective,393,overdue,,no,COMPLETED
+PMC13675516,NCT05707936,2026,Nursing open,cc by,2,0,,prospective,-96,overdue,,no,COMPLETED
+PMC13675997,NCT04333888,2026,BMC psychiatry,cc by,3,0,,prospective,-117,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13675242,NCT03011801,2026,Nature communications,cc by,1,0,,prospective,-240,overdue,,no,COMPLETED
+PMC13670936,NCT05812716,2026,Internet interventions,cc by,5,0,,prospective,-113,overdue,,no,COMPLETED
+PMC13666720,NCT07781410,2026,Nutrients,cc by,9,6,clinical_scale_out_of_bounds,after_completion,1372,overdue,,no,COMPLETED
+PMC13667122,NCT06360432,2026,Nutrients,cc by,4,0,,prospective,-19,within_12m_or_active,,no,COMPLETED
+PMC13665551,NCT05542160,2026,International journal of molecular sciences,cc by,3,1,clinical_scale_out_of_bounds,prospective,-18,overdue,,no,COMPLETED
+PMC13666213,NCT06412796,2026,Journal of clinical medicine,cc by,3,0,,prospective,-48,overdue,,no,COMPLETED
+PMC13666500,NCT07070063,2026,Journal of clinical medicine,cc by,3,0,,prospective,-8,overdue,,no,COMPLETED
+PMC13670882,NCT04445792,2026,Clinical pharmacology and therapeutics,cc by,3,0,,prospective,-247,on_time,367,no,COMPLETED
+PMC13674368,NCT06424743,2026,Physiotherapy research international : the journal for researchers and clinicians in physical therapy,cc by,8,0,,prospective,-411,within_12m_or_active,,no,RECRUITING
+PMC13659918,NCT04473599,2026,JAMIA open,cc by,4,0,,retrospective,87,overdue,,no,COMPLETED
+PMC13714528,NCT05885308,2026,JMIR formative research,cc by,5,0,,after_completion,406,overdue,,no,COMPLETED
+PMC13661821,NCT06800079,2026,Sports health,cc by,3,0,,prospective,-11,within_12m_or_active,,no,RECRUITING
+PMC13660113,NCT07374341,2026,BMC oral health,cc by,12,0,,retrospective,283,within_12m_or_active,,no,RECRUITING
+PMC13656883,NCT01168999,2026,"European journal of pain (London, England)",cc by,7,0,,retrospective,324,on_time,129,no,COMPLETED
+PMC13656611,NCT05585359,2026,BMC oral health,cc by,8,7,split_col_pct_mismatch,prospective,-169,unknown_status,,no,UNKNOWN
+PMC13654207,NCT06637124,2026,"BMC sports science, medicine & rehabilitation",cc by,3,2,clinical_scale_out_of_bounds,prospective,-21,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13641323,NCT04769024,2026,JMIR formative research,cc by,4,0,,prospective,-662,overdue,,no,COMPLETED
+PMC13668648,NCT03281954,2026,Nature medicine,cc by,2,0,,prospective,-102,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13588796,NCT06553456,2026,Signal transduction and targeted therapy,cc by,3,0,,prospective,-8,overdue,,no,COMPLETED
+PMC13582098,NCT06412107,2026,Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer,cc by,4,0,,prospective,-84,overdue,,no,COMPLETED
+PMC13546512,NCT06179667,2026,BMC geriatrics,cc by,5,0,,retrospective,149,overdue,,no,COMPLETED
+PMC13502855,NCT03443869,2026,Transplantation direct,cc by,1,0,,prospective,-73,on_time,352,no,COMPLETED
+PMC13550677,NCT05440383,2026,"Human reproduction (Oxford, England)",cc by,3,0,,prospective,-106,overdue,,no,COMPLETED
+PMC13483985,NCT05432206,2026,Age and ageing,cc by,7,0,,prospective,-478,overdue,,no,COMPLETED
+PMC13473014,NCT04675398,2026,Nature medicine,cc by,3,0,,prospective,-265,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13435197,NCT03213873,2026,Journal of Parkinson's disease,cc by,4,0,,prospective,-41,late,808,no,COMPLETED
+PMC13771020,NCT05954013,2026,NPJ Parkinson's disease,cc by,2,0,,after_completion,1022,overdue,,no,COMPLETED
+PMC13529809,NCT05520268,2026,"Alzheimer's & dementia (New York, N. Y.)",cc by,4,0,,prospective,-9,within_12m_or_active,,no,RECRUITING
+PMC13403078,NCT04010539,2026,Open forum infectious diseases,cc by,4,0,,prospective,-111,on_time,204,no,COMPLETED
+PMC13403223,NCT03672201,2026,Alzheimer's & dementia : the journal of the Alzheimer's Association,cc by,4,0,,prospective,-49,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13451873,NCT03325699,2026,Journal of medical Internet research,cc by,5,0,,retrospective,327,unknown_status,,no,UNKNOWN
+PMC13386664,NCT05732038,2026,JMIR aging,cc by,3,0,,prospective,-31,late,709,no,COMPLETED
+PMC13380101,NCT06078397,2026,EClinicalMedicine,cc by,3,0,,prospective,-40,unknown_status,,no,UNKNOWN
+PMC13364796,NCT04350229,2026,Cancer chemotherapy and pharmacology,cc by,4,0,,prospective,17,overdue,,no,COMPLETED
+PMC13612825,NCT06174948,2026,NPJ Parkinson's disease,cc by,4,1,n_pct_mismatch,prospective,-116,unknown_status,,no,UNKNOWN
+PMC13347776,NCT03613844,2026,EBioMedicine,cc by,2,0,,prospective,-52,overdue,,no,COMPLETED
+PMC13318230,NCT05813275,2026,American journal of respiratory and critical care medicine,cc by,8,0,,prospective,-166,late,526,no,COMPLETED
+PMC13233976,NCT03669588,2026,Journal of neurology,cc by,1,0,,prospective,15,late,648,no,COMPLETED
+PMC13278967,NCT04191304,2026,Nature medicine,cc by,3,0,,prospective,-243,on_time,352,no,ACTIVE_NOT_RECRUITING
+PMC13278949,NCT05671510,2026,Nature medicine,cc by,3,0,,prospective,-184,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13342404,NCT06390163,2026,Irish journal of medical science,cc by,3,0,,prospective,-65,overdue,,no,COMPLETED
+PMC13190300,NCT04483739,2026,Nature medicine,cc by,3,0,,prospective,-94,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13203444,NCT04087031,2026,"Bioengineering (Basel, Switzerland)",cc by,4,1,n_pct_mismatch,prospective,-84,within_12m_or_active,,no,RECRUITING
+PMC13164208,NCT03240523,2026,Journal of clinical medicine,cc by,3,0,,prospective,-10,within_12m_or_active,,no,TERMINATED
+PMC13125604,NCT03968133,2026,NPJ Parkinson's disease,cc by,5,0,,prospective,-562,overdue,,no,COMPLETED
+PMC13071408,NCT05186090,2026,Age and ageing,cc by,1,0,,retrospective,288,overdue,,no,COMPLETED
+PMC13112034,NCT06154772,2026,Brain and behavior,cc by,4,0,,prospective,23,overdue,,no,COMPLETED
+PMC13012235,NCT06785857,2026,JMIR mHealth and uHealth,cc by,5,0,,after_completion,990,late,873,no,COMPLETED
+PMC13004695,NCT03100786,2026,Nature medicine,cc by,2,0,,prospective,-320,overdue,,no,COMPLETED
+PMC12947645,NCT04618198,2026,EClinicalMedicine,cc by,5,0,,prospective,-436,on_time,390,no,COMPLETED
+PMC12994566,NCT01998841,2026,The Lancet. Neurology,cc by,2,0,,prospective,-28,late,476,no,COMPLETED
+PMC12875868,NCT03117816,2026,Leukemia,cc by,2,1,total_arm_sum_mismatch,prospective,-57,overdue,,no,COMPLETED
+PMC12923111,NCT04912271,2026,The oncologist,cc by,3,0,,prospective,-8,unknown_status,,no,UNKNOWN
+PMC13016758,NCT05696080,2026,Clinical infectious diseases : an official publication of the Infectious Diseases Society of America,cc by,2,0,,prospective,-31,on_time,353,no,COMPLETED
+PMC13673806,NCT06942533,2026,Journal of neuroengineering and rehabilitation,cc by,3,0,,prospective,-22,within_12m_or_active,,no,RECRUITING
+PMC13598829,NCT07306169,2026,Frontiers in aging neuroscience,cc by,3,0,,after_completion,345,overdue,,no,COMPLETED
+PMC13581808,NCT06506487,2026,Frontiers in public health,cc by,6,0,,prospective,-20,overdue,,no,COMPLETED
+PMC13501581,NCT02236416,2026,Frontiers in aging,cc by,4,0,,retrospective,1221,overdue,,no,COMPLETED
+PMC13168863,NCT04928287,2026,Parkinson's disease,cc by,3,0,,prospective,-33,late,396,no,COMPLETED
+PMC13006054,NCT06072274,2026,Innovation in aging,cc by,2,3,n_pct_mismatch,prospective,-73,overdue,,no,COMPLETED
+PMC13877056,NCT05786482,2026,PLOS digital health,cc by,1,0,,prospective,25,overdue,,no,COMPLETED
+PMC13876384,NCT06923241,2026,The Lancet regional health. Europe,cc by,3,0,,prospective,-1,overdue,,no,COMPLETED
+PMC13873935,NCT06806072,2026,Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer,cc by,3,0,,prospective,-12,within_12m_or_active,,no,COMPLETED
+PMC13871171,NCT06229236,2026,JAMA network open,cc by,3,1,ci_implied_pvalue_mismatch,prospective,-25,on_time,365,no,COMPLETED
+PMC13863807,NCT04268498,2026,JAMA oncology,cc by,2,0,,prospective,0,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13863292,NCT04533763,2026,Cancer,cc by,4,0,,prospective,-104,within_12m_or_active,,no,COMPLETED
+PMC13863163,NCT07315490,2026,Pakistan journal of medical sciences,cc by,3,0,,retrospective,125,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13863157,NCT06059729,2026,Pakistan journal of medical sciences,cc by,4,0,,prospective,11,overdue,,no,COMPLETED
+PMC13863017,NCT07310927,2026,Pakistan journal of medical sciences,cc by,1,0,,retrospective,259,within_12m_or_active,,no,COMPLETED
+PMC13860940,NCT06973980,2026,Journal of clinical medicine,cc by,7,5,clinical_scale_out_of_bounds,prospective,-32,overdue,,no,COMPLETED
+PMC13860496,NCT07330999,2026,Journal of clinical medicine,cc by,3,0,,prospective,-47,within_12m_or_active,,no,COMPLETED
+PMC13861532,NCT05417698,2026,Nutrients,cc by,3,0,,prospective,-126,unknown_status,,no,UNKNOWN
+PMC13859673,NCT07253714,2026,"Healthcare (Basel, Switzerland)",cc by,7,10,clinical_scale_out_of_bounds,retrospective,267,overdue,,no,COMPLETED
+PMC13859734,NCT07699835,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,after_completion,521,overdue,,no,COMPLETED
+PMC13875273,NCT03859063,2026,BMJ open,cc by,4,0,,prospective,-59,overdue,,no,COMPLETED
+PMC13863033,NCT05031819,2026,JAMA network open,cc by,4,0,,prospective,-425,overdue,,no,COMPLETED
+PMC13862641,NCT05891977,2026,European journal of nutrition,cc by,2,0,,prospective,-161,overdue,,no,COMPLETED
+PMC13852924,NCT06146621,2026,Preventive medicine reports,cc by,3,0,,unknown,,within_12m_or_active,,no,
+PMC13852625,NCT05166980,2026,Current developments in nutrition,cc by,6,0,,prospective,-301,overdue,,no,COMPLETED
+PMC13853774,NCT07365852,2026,BMC oral health,cc by,7,0,,prospective,-6,overdue,,no,COMPLETED
+PMC13854834,NCT05497388,2026,JMIR serious games,cc by,3,1,n_pct_mismatch,prospective,-210,unknown_status,,no,UNKNOWN
+PMC13849370,NCT04959253,2026,EClinicalMedicine,cc by,1,0,,prospective,10,overdue,,no,COMPLETED
+PMC13847143,NCT03490253,2026,JMIR human factors,cc by,3,0,,prospective,-680,overdue,,no,COMPLETED
+PMC13849394,NCT01723852,2026,JAMA network open,cc by,3,0,,prospective,-56,overdue,,no,COMPLETED
+PMC13846326,NCT06641466,2026,The journal of headache and pain,cc by,3,0,,prospective,-151,within_12m_or_active,,no,RECRUITING
+PMC13872136,NCT04424511,2026,BMJ paediatrics open,cc by,2,2,ci_implied_pvalue_mismatch,prospective,-146,overdue,,no,COMPLETED
+PMC13862373,NCT04078997,2026,PLoS medicine,cc by,2,0,,unknown,,within_12m_or_active,,no,
+PMC13844978,NCT03604042,2026,European journal of pediatrics,cc by,3,0,,retrospective,199,overdue,,no,COMPLETED
+PMC13842013,NCT07264946,2026,Journal of foot and ankle research,cc by,5,0,,retrospective,43,overdue,,no,COMPLETED
+PMC13838742,NCT02102503,2026,International journal of clinical pharmacy,cc by,3,0,,retrospective,181,overdue,,no,COMPLETED
+PMC13834082,NCT05687916,2026,Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine,cc by,3,9,n_pct_mismatch,prospective,0,on_time,366,no,COMPLETED
+PMC13832953,NCT05970484,2026,PLOS digital health,cc by,6,1,total_mean_impossible,prospective,-39,unknown_status,,no,UNKNOWN
+PMC13825947,NCT06295328,2026,Journal of medical virology,cc by,5,20,n_gt_N|n_pct_mismatch,retrospective,670,within_12m_or_active,,no,RECRUITING
+PMC13825001,NCT04118595,2026,JAMA network open,cc by,2,0,,unknown,,within_12m_or_active,,no,
+PMC13818726,NCT05254639,2026,EClinicalMedicine,cc by,4,0,,prospective,-118,overdue,,no,COMPLETED
+PMC13820392,NCT02669576,2026,Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer,cc by,5,0,,prospective,20,overdue,,no,COMPLETED
+PMC13813022,NCT02658383,2026,GeoHealth,cc by,3,0,,prospective,23,overdue,,no,COMPLETED
+PMC13833047,NCT05580263,2026,The journal of nursing research : JNR,cc by,3,0,,prospective,-28,overdue,,no,COMPLETED
+PMC13788417,NCT02257697,2026,MedComm,cc by,3,0,,prospective,-30,overdue,,no,COMPLETED
+PMC13836596,NCT06259383,2026,Emerging microbes & infections,cc by,3,0,,after_completion,2216,overdue,,no,COMPLETED
+PMC13783536,NCT06223919,2026,EBioMedicine,cc by,4,0,,prospective,12,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13761288,NCT07393945,2026,Health expectations : an international journal of public participation in health care and health policy,cc by,5,0,,prospective,-6,within_12m_or_active,,no,COMPLETED
+PMC13744305,NCT07002424,2026,Internet interventions,cc by,5,0,,retrospective,117,overdue,,no,COMPLETED
+PMC13742595,NCT05399407,2026,Internet interventions,cc by,5,2,total_arm_sum_mismatch,prospective,-251,unknown_status,,no,UNKNOWN
+PMC13833043,NCT05242068,2026,The journal of nursing research : JNR,cc by,3,1,n_pct_mismatch,after_completion,1152,overdue,,no,COMPLETED
+PMC13737409,NCT05736432,2026,Metabolism open,cc by,4,3,sbp_dbp_inverted,prospective,-20,overdue,,no,COMPLETED
+PMC13734914,NCT06855641,2026,BJA open,cc by,4,2,n_gt_N,prospective,-26,overdue,,no,COMPLETED
+PMC13757918,NCT04981613,2026,Renal failure,cc by,2,0,,prospective,-27,overdue,,no,COMPLETED
+PMC13717113,NCT05293691,2026,Internet interventions,cc by,4,0,,unknown,,within_12m_or_active,,no,
+PMC13697221,NCT05228574,2026,Kidney international reports,cc by,4,10,pvalue_from_mean_sd_mismatch,prospective,-58,overdue,,no,COMPLETED
+PMC13700518,NCT03822663,2026,Journal of the International Society of Sports Nutrition,cc by,4,0,,retrospective,623,overdue,,no,COMPLETED
+PMC13795454,NCT02898610,2026,Stroke,cc by,0,0,,prospective,-95,overdue,,no,COMPLETED
+PMC13683235,NCT05765409,2026,Addictive behaviors reports,cc by,3,0,,prospective,14,unknown_status,,no,UNKNOWN
+PMC13676122,NCT05076747,2026,"Brain, behavior, & immunity - health",cc by,2,4,n_gt_N,retrospective,93,overdue,,no,COMPLETED
+PMC13676420,NCT05385796,2026,Journal of foot and ankle research,cc by,1,0,,prospective,-23,overdue,,no,COMPLETED
+PMC13840488,NCT05253235,2026,Prevention science : the official journal of the Society for Prevention Research,cc by,2,0,,prospective,7,within_12m_or_active,,no,RECRUITING
+PMC13665695,NCT07233707,2026,Journal of the International Society of Sports Nutrition,cc by,5,2,statcheck_p_mismatch,retrospective,47,within_12m_or_active,,no,ENROLLING_BY_INVITATION
+PMC13812208,NCT05792488,2026,Hepatology international,cc by,4,0,,prospective,14,overdue,,no,COMPLETED
+PMC13644447,NCT06889584,2026,Journal of the International Society of Sports Nutrition,cc by,5,0,,prospective,12,overdue,,no,COMPLETED
+PMC13847597,NCT05322460,2026,Journal of the National Cancer Institute,cc by,2,0,,prospective,-627,within_12m_or_active,,no,RECRUITING
+PMC13572757,NCT04302233,2026,Exploratory research in clinical and social pharmacy,cc by,3,0,,prospective,-84,overdue,,no,COMPLETED
+PMC13741120,NCT04505956,2026,BJU international,cc by,3,1,pvalue_from_2x2_mismatch,prospective,-161,on_time,365,no,COMPLETED
+PMC13714163,NCT03875729,2026,Diabetologia,cc by,2,0,,prospective,-23,on_time,283,no,COMPLETED
+PMC13808757,NCT03800914,2026,American journal of respiratory and critical care medicine,cc by,4,20,n_gt_N|n_pct_mismatch,prospective,-189,overdue,,no,COMPLETED
+PMC13568562,NCT03092427,2026,Gut microbes,cc by,3,0,,prospective,-167,overdue,,no,COMPLETED
+PMC13854750,NCT04466865,2026,Journal of the American Geriatrics Society,cc by,2,0,,prospective,-118,on_time,352,no,COMPLETED
+PMC13820272,NCT05485857,2026,Surgery today,cc by,4,0,,prospective,-128,overdue,,no,COMPLETED
+PMC13537050,NCT04456803,2026,Renal failure,cc by,4,0,,retrospective,403,overdue,,no,COMPLETED
+PMC13673146,NCT05595369,2026,The Lancet. Infectious diseases,cc by,3,0,,prospective,-288,on_time,357,no,COMPLETED
+PMC13532359,NCT07468539,2026,Journal of the International Society of Sports Nutrition,cc by,2,0,,after_completion,480,overdue,,no,COMPLETED
+PMC13733648,NCT04034576,2026,Journal of clinical psychology,cc by,4,3,n_gt_N|n_pct_mismatch|subgroup_overflow,retrospective,159,overdue,,no,COMPLETED
+PMC13860730,NCT03527719,2026,Circulation,cc by,0,0,,prospective,-16,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13502004,NCT05646186,2026,Gut microbes,cc by,5,0,,prospective,5,unknown_status,,no,UNKNOWN
+PMC13848289,NCT02488733,2026,Journal of endocrinological investigation,cc by,3,1,n_pct_mismatch,prospective,-154,overdue,,no,COMPLETED
+PMC13537056,NCT06851468,2026,Annals of medicine,cc by,4,1,pvalue_from_mean_sd_mismatch,prospective,-33,overdue,,no,COMPLETED
+PMC13418469,NCT05195151,2026,Gut microbes,cc by,7,5,n_pct_mismatch,prospective,-301,overdue,,no,COMPLETED
+PMC13410536,NCT07171125,2026,Annals of medicine,cc by,4,2,clinical_scale_out_of_bounds,prospective,-24,within_12m_or_active,,no,COMPLETED
+PMC13390165,NCT03315390,2026,The European journal of general practice,cc by,2,0,,prospective,-376,overdue,,no,COMPLETED
+PMC13745793,NCT06142786,2026,"Journal of child psychology and psychiatry, and allied disciplines",cc by,3,0,,unknown,,within_12m_or_active,,no,
+PMC13276806,NCT03314987,2026,Journal of the International Society of Sports Nutrition,cc by,2,0,,prospective,-167,late,503,yes,COMPLETED
+PMC13820247,NCT03300648,2026,Neurocritical care,cc by,5,4,n_gt_N,prospective,-102,late,396,no,COMPLETED
+PMC13203059,NCT05578196,2026,Virulence,cc by,1,0,,prospective,21,unknown_status,,yes,UNKNOWN
+PMC13178030,NCT05822414,2026,Annals of medicine,cc by,3,0,,prospective,-24,overdue,,no,COMPLETED
+PMC13792753,NCT05720104,2026,Gerodontology,cc by,4,0,,prospective,18,within_12m_or_active,,no,WITHDRAWN
+PMC13751849,NCT05001932,2026,Acta ophthalmologica,cc by,5,0,,prospective,-8,unknown_status,,no,UNKNOWN
+PMC12951684,NCT03101228,2026,Annals of medicine,cc by,2,0,,prospective,-32,overdue,,no,COMPLETED
+PMC13847722,NCT02649231,2026,"Addiction (Abingdon, England)",cc by,2,0,,prospective,-270,late,551,no,COMPLETED
+PMC13723492,NCT06098222,2026,Applied psychophysiology and biofeedback,cc by,6,0,,prospective,-18,unknown_status,,no,UNKNOWN
+PMC12859223,NCT06483295,2026,Asia-Pacific journal of oncology nursing,cc by,5,1,clinical_scale_out_of_bounds,prospective,-11,within_12m_or_active,,no,RECRUITING
+PMC12912230,NCT05951725,2026,Emerging microbes & infections,cc by,9,0,,prospective,-40,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC12810409,NCT06784271,2026,Journal of the International Society of Sports Nutrition,cc by,1,0,,retrospective,43,overdue,,no,COMPLETED
+PMC12758221,NCT05354245,2026,Gut microbes,cc by,4,2,n_pct_mismatch,prospective,-198,overdue,,no,COMPLETED
+PMC13759694,NCT05006976,2026,Journal of occupational rehabilitation,cc by,3,0,,prospective,-28,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC12918340,NCT05069285,2026,Scandinavian journal of primary health care,cc by,4,0,,prospective,-594,overdue,,no,COMPLETED
+PMC13864184,NCT07325825,2026,Journal of clinical and experimental dentistry,cc by,4,0,,retrospective,267,within_12m_or_active,,no,COMPLETED
+PMC13815995,NCT07704463,2026,BMC oral health,cc by,5,0,,after_completion,552,within_12m_or_active,,no,COMPLETED
+PMC13798461,NCT06560840,2026,Open forum infectious diseases,cc by,2,2,pvalue_from_2x2_mismatch,prospective,-6,unknown_status,,no,UNKNOWN
+PMC13801283,NCT06547684,2026,Brain sciences,cc by,4,0,,retrospective,1440,unknown_status,,no,UNKNOWN
+PMC13806106,NCT05215379,2026,"Advanced science (Weinheim, Baden-Wurttemberg, Germany)",cc by,4,0,,prospective,-269,overdue,,no,COMPLETED
+PMC13808186,NCT04589364,2026,Toxins,cc by,2,0,,prospective,-1305,within_12m_or_active,,no,COMPLETED
+PMC13808631,NCT07172490,2026,"Sports (Basel, Switzerland)",cc by,5,0,,prospective,-7,overdue,,no,COMPLETED
+PMC13808301,NCT07848048,2026,"Sports (Basel, Switzerland)",cc by,4,0,,after_completion,344,within_12m_or_active,,no,COMPLETED
+PMC13796652,NCT05356260,2026,World journal of urology,cc by,3,0,,prospective,-7,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13794121,NCT06654830,2026,BJS open,cc by,2,0,,prospective,-34,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13845565,NCT07255365,2026,JMIR serious games,cc by,1,0,,prospective,0,within_12m_or_active,,no,COMPLETED
+PMC13786577,NCT07448766,2026,"BMC sports science, medicine & rehabilitation",cc by,6,2,clinical_scale_out_of_bounds,after_completion,536,overdue,,no,COMPLETED
+PMC13783746,NCT05417334,2026,AJOG global reports,cc by,4,0,,retrospective,441,overdue,,no,COMPLETED
+PMC13784176,NCT07687641,2026,Oral health & preventive dentistry,cc by,2,0,,after_completion,300,within_12m_or_active,,no,COMPLETED
+PMC13834841,NCT05351749,2026,Journal of medical Internet research,cc by,3,0,,prospective,-117,on_time,362,no,COMPLETED
+PMC13779806,NCT06496061,2026,"Journal of anesthesia, analgesia and critical care",cc by,2,0,,prospective,-29,overdue,,no,COMPLETED
+PMC13780394,NCT04452864,2026,JMIR serious games,cc by,3,0,,prospective,-7,overdue,,no,COMPLETED
+PMC13824843,NCT06370494,2026,JMIR mHealth and uHealth,cc by,5,0,,after_completion,1862,overdue,,no,COMPLETED
+PMC13782953,NCT07783724,2026,Journal of medical Internet research,cc by,5,0,,after_completion,907,overdue,,no,COMPLETED
+PMC13776857,NCT03182790,2026,Journal of medical Internet research,cc by,4,0,,prospective,-11,overdue,,no,COMPLETED
+PMC13777908,NCT05270161,2026,Clinical oral investigations,cc by,7,0,,retrospective,87,unknown_status,,no,UNKNOWN
+PMC13771554,NCT06127160,2026,Open forum infectious diseases,cc by,2,0,,unknown,,within_12m_or_active,,no,
+PMC13772324,NCT07390734,2026,BMC oral health,cc by,6,0,,retrospective,393,overdue,,no,COMPLETED
+PMC13776589,NCT05639231,2026,JAMA network open,cc by,3,0,,prospective,-17,overdue,,no,COMPLETED
+PMC13822728,NCT06126081,2026,"Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",cc by,3,0,,unknown,,within_12m_or_active,,no,
+PMC13769366,NCT06323070,2026,Food science & nutrition,cc by,3,0,,prospective,13,within_12m_or_active,,no,RECRUITING
+PMC13769710,NCT03333993,2026,Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer,cc by,4,0,,retrospective,230,overdue,,no,COMPLETED
+PMC13764532,NCT06407414,2026,Journal of clinical medicine,cc by,4,0,,prospective,-8,overdue,,no,COMPLETED
+PMC13765785,NCT06840964,2026,Nutrients,cc by,2,1,pvalue_from_mean_sd_mismatch,after_completion,691,overdue,,no,COMPLETED
+PMC13766203,NCT05558592,2026,Nutrients,cc by,3,2,iqr_order_inverted,prospective,-161,overdue,,no,COMPLETED
+PMC13762614,NCT07442383,2026,"Healthcare (Basel, Switzerland)",cc by,5,0,,prospective,-44,within_12m_or_active,,no,COMPLETED
+PMC13762756,NCT07449767,2026,"Healthcare (Basel, Switzerland)",cc by,6,2,clinical_scale_out_of_bounds,prospective,-11,within_12m_or_active,,no,COMPLETED
+PMC13763089,NCT07017751,2026,"Healthcare (Basel, Switzerland)",cc by,2,0,,unknown,,within_12m_or_active,,no,
+PMC13768299,NCT00847444,2026,Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer,cc by,2,0,,prospective,16,unknown_status,,no,UNKNOWN
+PMC13768339,NCT05921903,2026,Nature communications,cc by,4,0,,prospective,-42,on_time,365,no,COMPLETED
+PMC13757272,NCT00698672,2026,Acta orthopaedica,cc by,2,0,,after_completion,1323,unknown_status,,no,UNKNOWN
+PMC13754758,NCT06836791,2026,European journal of pediatrics,cc by,3,0,,after_completion,700,overdue,,no,COMPLETED
+PMC13809925,NCT06876441,2026,JMIR mHealth and uHealth,cc by,2,0,,prospective,-22,within_12m_or_active,,no,RECRUITING
+PMC13754943,NCT07461402,2026,"Plant foods for human nutrition (Dordrecht, Netherlands)",cc by,2,0,,after_completion,118,overdue,,no,COMPLETED
+PMC13770337,NCT04424511,2026,The American journal of tropical medicine and hygiene,cc by,2,0,,prospective,-146,overdue,,no,COMPLETED
+PMC13777004,NCT02338947,2026,Circulation,cc by,0,0,,prospective,-1586,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13744646,NCT01677208,2026,MedComm,cc by,1,0,,prospective,-196,overdue,,no,COMPLETED
+PMC13743383,NCT05161000,2026,Current developments in nutrition,cc by,4,11,clinical_scale_out_of_bounds,prospective,-136,overdue,,no,COMPLETED
+PMC13735171,NCT06389838,2026,EClinicalMedicine,cc by,5,0,,prospective,-5,on_time,132,no,COMPLETED
+PMC13734800,NCT02234570,2026,EClinicalMedicine,cc by,3,4,n_pct_mismatch,prospective,-81,late,1444,no,COMPLETED
+PMC13741166,NCT04424511,2026,Journal of global health,cc by,2,0,,prospective,-146,overdue,,no,COMPLETED
+PMC13741169,NCT03753646,2026,Journal of global health,cc by,3,0,,prospective,-12,unknown_status,,no,UNKNOWN
+PMC13737440,NCT04687514,2026,Journal of neuroendocrinology,cc by,1,0,,prospective,-138,overdue,,no,COMPLETED
+PMC13737684,NCT07573020,2026,BMC oral health,cc by,7,0,,after_completion,395,overdue,,no,COMPLETED
+PMC13736317,NCT04250142,2026,Clinical oral investigations,cc by,3,0,,retrospective,322,overdue,,no,COMPLETED
+PMC13735193,NCT04804072,2026,JAMA psychiatry,cc by,3,24,n_gt_N,prospective,-104,on_time,364,no,COMPLETED
+PMC13730552,NCT06145087,2026,European heart journal open,cc by,3,2,clinical_scale_out_of_bounds,unknown,,within_12m_or_active,,no,
+PMC13731654,NCT05907928,2026,BDJ open,cc by,3,0,,prospective,-664,overdue,,no,COMPLETED
+PMC13730211,NCT03914547,2026,JMIR pediatrics and parenting,cc by,3,3,pvalue_from_2x2_mismatch,prospective,-187,on_time,367,no,COMPLETED
+PMC13725548,NCT06804096,2026,Cureus,cc by,4,0,,prospective,-25,within_12m_or_active,,no,COMPLETED
+PMC13722882,NCT03603795,2026,Cancer,cc by,3,2,iqr_order_inverted|total_arm_sum_mismatch,prospective,-174,unknown_status,,no,UNKNOWN
+PMC13809133,NCT04385082,2026,Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology,cc by,1,1,n_pct_mismatch,prospective,-427,within_12m_or_active,,no,COMPLETED
+PMC13730430,NCT04073264,2026,Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology,cc by,2,0,,unknown,,within_12m_or_active,,no,
+PMC13753802,NCT05453578,2026,Journal of clinical microbiology,cc by,5,0,,prospective,-88,on_time,364,no,COMPLETED
+PMC13695807,NCT07824505,2026,MedComm,cc by,2,0,,after_completion,2948,overdue,,no,COMPLETED
+PMC13695833,NCT05275959,2026,MedComm,cc by,3,0,,unknown,,within_12m_or_active,,no,
+PMC13696898,NCT07147595,2026,Clinical physiology and functional imaging,cc by,4,1,clinical_scale_out_of_bounds,after_completion,714,overdue,,no,COMPLETED
+PMC13677585,NCT06030609,2026,Kidney international reports,cc by,3,0,,prospective,-366,within_12m_or_active,,no,COMPLETED
+PMC13732397,NCT03047837,2026,Cancer research communications,cc by,2,0,,prospective,-42,within_12m_or_active,,no,TERMINATED
+PMC13660528,NCT01330485,2026,Comprehensive psychoneuroendocrinology,cc by,3,3,clinical_scale_out_of_bounds|n_pct_mismatch|pvalue_out_of_bounds,retrospective,154,overdue,,no,COMPLETED
+PMC13869903,NCT06688032,2026,Journal of bone and mineral metabolism,cc by,4,0,,after_completion,575,overdue,,no,COMPLETED
+PMC13676721,NCT03766321,2026,EBioMedicine,cc by,3,0,,prospective,-579,overdue,,no,COMPLETED
+PMC13768188,NCT06672172,2026,Nature medicine,cc by,5,0,,retrospective,37,overdue,,no,COMPLETED
+PMC13675473,NCT02177240,2026,Brazilian journal of anesthesiology (Elsevier),cc by,2,0,,prospective,28,unknown_status,,no,UNKNOWN
+PMC13814700,NCT06172725,2026,The American journal of clinical nutrition,cc by,3,0,,prospective,-95,overdue,,no,COMPLETED
+PMC13768170,NCT04319367,2026,Nature medicine,cc by,1,0,,prospective,-441,within_12m_or_active,,no,RECRUITING
+PMC13730581,NCT03339505,2026,Brain : a journal of neurology,cc by,4,0,,prospective,3,overdue,,no,COMPLETED
+PMC13789260,NCT03467282,2026,JPEN. Journal of parenteral and enteral nutrition,cc by,2,3,clinical_scale_out_of_bounds,retrospective,100,unknown_status,,no,UNKNOWN
+PMC13814778,NCT04591782,2026,The Journal of nutrition,cc by,2,0,,retrospective,609,overdue,,no,COMPLETED
+PMC13544336,NCT07299604,2026,Journal of clinical & translational endocrinology,cc by,1,0,,after_completion,317,overdue,,no,COMPLETED
+PMC13751803,NCT07364149,2026,European journal of applied physiology,cc by,2,0,,prospective,9,within_12m_or_active,,no,COMPLETED
+PMC13527639,NCT03127631,2026,JAMA internal medicine,cc by,2,0,,retrospective,322,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13768177,NCT04981041,2026,Nature medicine,cc by,9,1,pvalue_out_of_bounds,prospective,-148,within_12m_or_active,,no,COMPLETED
+PMC13751706,NCT00113061,2026,European journal of applied physiology,cc by,4,32,n_gt_N|n_pct_mismatch|total_arm_sum_mismatch,retrospective,337,within_12m_or_active,,no,COMPLETED
+PMC7619523,NCT06499909,2026,Diseases of the colon and rectum,cc by,6,0,,after_completion,371,overdue,,no,COMPLETED
+PMC13714150,NCT05695599,2026,Obesity surgery,cc by,4,0,,prospective,-125,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13646360,NCT02617654,2026,"Diabetes, obesity & metabolism",cc by,2,0,,prospective,19,overdue,,no,COMPLETED
+PMC13443988,NCT05509413,2026,Acta obstetricia et gynecologica Scandinavica,cc by,3,0,,prospective,-82,overdue,,no,COMPLETED
+PMC13768886,NCT04999046,2026,Epilepsia,cc by,5,0,,prospective,-66,overdue,,no,COMPLETED
+PMC13753709,NCT05297760,2026,Allergy,cc by,2,1,iqr_order_inverted,unknown,,within_12m_or_active,,no,
+PMC13564117,NCT00000611,2026,British journal of cancer,cc by,2,1,duplicate_data_arm_block,unknown,,overdue,,no,COMPLETED
+PMC13674819,NCT06934460,2026,International endodontic journal,cc by,4,0,,retrospective,3469,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13630349,NCT05115240,2026,Journal of clinical psychology,cc by,2,0,,prospective,28,overdue,,no,COMPLETED
+PMC13770912,NCT03915366,2026,"Lancet (London, England)",cc by,2,0,,prospective,-326,overdue,,no,COMPLETED
+PMC13712662,NCT04062630,2026,The Journal of bone and joint surgery. American volume,cc by,2,1,pvalue_from_2x2_mismatch,prospective,-286,overdue,,no,COMPLETED
+PMC13661219,NCT05310721,2026,JHEP reports : innovation in hepatology,cc by,3,0,,prospective,-84,overdue,,no,COMPLETED
+PMC13680781,NCT06465849,2026,Journal of esthetic and restorative dentistry : official publication of the American Academy of Esthetic Dentistry ... [et al.],cc by,6,4,estimate_outside_ci,after_completion,75,overdue,,no,COMPLETED
+PMC13435326,NCT04242264,2026,The Lancet. Infectious diseases,cc by,3,0,,prospective,-993,on_time,360,no,COMPLETED
+PMC13656759,NCT07007481,2026,European eating disorders review : the journal of the Eating Disorders Association,cc by,5,0,,unknown,,within_12m_or_active,,no,
+PMC13675587,NCT04881565,2026,Neurorehabilitation and neural repair,cc by,2,0,,prospective,-145,overdue,,no,COMPLETED
+PMC13809651,NCT05395494,2026,Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology,cc by,3,0,,prospective,-97,within_12m_or_active,,no,TERMINATED
+PMC13728030,NCT03872154,2026,Journal of general internal medicine,cc by,2,1,total_arm_sum_mismatch,prospective,-149,overdue,,no,COMPLETED
+PMC13722433,NCT04802798,2026,The American journal of gastroenterology,cc by,0,0,,prospective,-73,overdue,,no,COMPLETED
+PMC13840427,NCT02036450,2026,The European journal of health economics : HEPAC : health economics in prevention and care,cc by,15,1,duplicate_data_arm_block,prospective,7,overdue,,no,COMPLETED
+PMC13839827,NCT05078008,2026,BMC complementary medicine and therapies,cc by,5,0,,prospective,-213,overdue,,no,COMPLETED
+PMC13839135,NCT05963984,2026,Nature communications,cc by,5,0,,prospective,-139,overdue,,no,COMPLETED
+PMC13822890,NCT06403150,2026,Cureus,cc by,4,0,,retrospective,282,overdue,,no,COMPLETED
+PMC13811594,NCT04255407,2026,Journal of experimental orthopaedics,cc by,2,1,clinical_scale_out_of_bounds,retrospective,805,overdue,,no,COMPLETED
+PMC13805094,NCT07066046,2026,"Life (Basel, Switzerland)",cc by,3,0,,retrospective,110,within_12m_or_active,,no,COMPLETED
+PMC13800850,NCT06431841,2026,"Children (Basel, Switzerland)",cc by,3,0,,retrospective,749,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13799565,NCT07556094,2026,"Antioxidants (Basel, Switzerland)",cc by,8,0,,after_completion,1045,overdue,,no,COMPLETED
+PMC13801237,NCT07798843,2026,Brain sciences,cc by,6,0,,after_completion,122,within_12m_or_active,,no,COMPLETED
+PMC13800186,NCT07791121,2026,Biomedicines,cc by,3,0,,after_completion,3179,overdue,,no,COMPLETED
+PMC13806761,NCT05889910,2026,"Nursing reports (Pavia, Italy)",cc by,7,0,,retrospective,84,overdue,,no,COMPLETED
+PMC13803620,NCT06738342,2026,Dentistry journal,cc by,9,0,,prospective,11,within_12m_or_active,,yes,NOT_YET_RECRUITING
+PMC13793940,NCT06411847,2026,European journal of orthodontics,cc by,5,0,,retrospective,164,unknown_status,,no,UNKNOWN
+PMC13792833,NCT04631692,2026,European journal of public health,cc by,3,4,n_gt_N|subgroup_overflow|total_mean_impossible,prospective,-325,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13787938,NCT04975542,2026,Cureus,cc by,3,0,,after_completion,604,overdue,,no,COMPLETED
+PMC13775312,NCT02692807,2026,Orthopaedic journal of sports medicine,cc by,4,0,,prospective,14,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13594684,NCT07273799,2026,Journal of cosmetic dermatology,cc by,6,2,sbp_dbp_inverted,prospective,-34,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13772121,NCT06578442,2026,Pakistan journal of medical sciences,cc by,2,0,,retrospective,1866,within_12m_or_active,,no,COMPLETED
+PMC13772149,NCT07068347,2026,Pakistan journal of medical sciences,cc by,3,0,,retrospective,81,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13764180,NCT07457268,2026,Journal of clinical medicine,cc by,2,1,clinical_scale_out_of_bounds,prospective,-15,within_12m_or_active,,no,COMPLETED
+PMC13763728,NCT06615505,2026,Journal of clinical medicine,cc by,2,2,n_pct_mismatch,prospective,-10,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13764045,NCT02010723,2026,Journal of clinical medicine,cc by,2,0,,after_completion,2727,overdue,,no,COMPLETED
+PMC13765043,NCT06133751,2026,Nutrients,cc by,4,0,,unknown,,within_12m_or_active,,no,
+PMC13764744,NCT06104917,2026,Nutrients,cc by,3,3,clinical_scale_out_of_bounds,prospective,-121,overdue,,no,COMPLETED
+PMC13765139,NCT06949631,2026,Nutrients,cc by,3,0,,prospective,-37,overdue,,no,COMPLETED
+PMC13764880,NCT06847243,2026,Nutrients,cc by,8,5,clinical_scale_out_of_bounds|n_gt_N,prospective,-19,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13765122,NCT05728229,2026,Nutrients,cc by,7,0,,retrospective,89,within_12m_or_active,,no,RECRUITING
+PMC13765387,NCT05135923,2026,Nutrients,cc by,6,0,,retrospective,41,overdue,,no,COMPLETED
+PMC13764772,NCT06462651,2026,Nutrients,cc by,1,0,,prospective,-362,within_12m_or_active,,no,COMPLETED
+PMC13762828,NCT07462039,2026,"Healthcare (Basel, Switzerland)",cc by,5,0,,prospective,-7,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13762787,NCT06491992,2026,"Healthcare (Basel, Switzerland)",cc by,3,2,clinical_scale_out_of_bounds,prospective,0,unknown_status,,no,UNKNOWN
+PMC13762707,NCT01291693,2026,"Healthcare (Basel, Switzerland)",cc by,2,0,,prospective,3,overdue,,no,COMPLETED
+PMC13763280,NCT07332988,2026,International journal of molecular sciences,cc by,2,0,,retrospective,151,within_12m_or_active,,no,ENROLLING_BY_INVITATION
+PMC13761920,NCT04989556,2026,Cancers,cc by,3,0,,retrospective,48,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13754054,NCT07694388,2026,Cureus,cc by,3,0,,after_completion,1300,overdue,,no,COMPLETED
+PMC13752142,NCT05939245,2026,Journal of critical care medicine (Universitatea de Medicina si Farmacie din Targu-Mures),cc by,4,3,n_pct_mismatch|pvalue_from_mean_sd_mismatch,prospective,-29,overdue,,no,COMPLETED
+PMC13754891,NCT05004363,2026,Nature communications,cc by,4,0,,prospective,-590,overdue,,no,COMPLETED
+PMC13751114,NCT05251675,2026,Cureus,cc by,5,0,,prospective,-141,overdue,,no,COMPLETED
+PMC13745196,NCT06958952,2026,Cureus,cc by,2,0,,prospective,-39,within_12m_or_active,,no,RECRUITING
+PMC13748664,NCT05027932,2026,Nature communications,cc by,6,0,,prospective,-303,late,626,no,COMPLETED
+PMC13738577,NCT06900036,2026,Revista cientifica odontologica (Universidad Cientifica del Sur),cc by,6,0,,after_completion,745,overdue,,no,COMPLETED
+PMC13731994,NCT06076746,2026,Alpha psychiatry,cc by,3,1,pvalue_from_2x2_mismatch,prospective,-524,overdue,,no,COMPLETED
+PMC13723136,NCT05946382,2026,Pilot and feasibility studies,cc by,3,0,,prospective,-230,overdue,,no,COMPLETED
+PMC13720163,NCT05638633,2026,EClinicalMedicine,cc by,3,0,,prospective,7,overdue,,no,COMPLETED
+PMC13717965,NCT05585853,2026,BMC cardiovascular disorders,cc by,2,0,,prospective,-812,overdue,,no,COMPLETED
+PMC13720694,NCT07588607,2026,JAMA network open,cc by,3,0,,after_completion,401,overdue,,no,COMPLETED
+PMC13715493,NCT07236593,2026,Journal of experimental orthopaedics,cc by,3,0,,after_completion,1598,overdue,,no,COMPLETED
+PMC13716348,NCT07670910,2026,JMIR formative research,cc by,5,1,sbp_dbp_inverted,after_completion,1597,overdue,,no,COMPLETED
+PMC13712646,NCT06025942,2026,JMIR formative research,cc by,1,0,,prospective,-135,overdue,,no,COMPLETED
+PMC13708315,NCT07364253,2026,"Pharmaceuticals (Basel, Switzerland)",cc by,5,0,,after_completion,1837,overdue,,no,COMPLETED
+PMC13708130,NCT07087704,2026,Nutrients,cc by,2,0,,after_completion,1219,overdue,,no,COMPLETED
+PMC13708681,NCT07653737,2026,Nutrients,cc by,4,0,,after_completion,891,overdue,,no,COMPLETED
+PMC13706732,NCT07166068,2026,"Medicina (Kaunas, Lithuania)",cc by,3,1,pvalue_from_mean_sd_mismatch,prospective,-154,overdue,,no,COMPLETED
+PMC13707226,NCT07617103,2026,"Medicina (Kaunas, Lithuania)",cc by,3,0,,prospective,-9,within_12m_or_active,,no,COMPLETED
+PMC13706096,NCT07519421,2026,Journal of clinical medicine,cc by,12,0,,retrospective,121,within_12m_or_active,,no,COMPLETED
+PMC13706036,NCT07442370,2026,Journal of clinical medicine,cc by,5,0,,prospective,-4,within_12m_or_active,,no,COMPLETED
+PMC13705792,NCT05496088,2026,Journal of clinical medicine,cc by,3,0,,retrospective,389,overdue,,no,COMPLETED
+PMC13706332,NCT05185193,2026,Journal of clinical medicine,cc by,5,0,,after_completion,344,overdue,,no,COMPLETED
+PMC13706019,NCT04055077,2026,Journal of clinical medicine,cc by,3,3,clinical_scale_out_of_bounds,prospective,-1034,overdue,,no,COMPLETED
+PMC13706559,NCT06416332,2026,Journal of clinical medicine,cc by,2,0,,retrospective,602,unknown_status,,no,UNKNOWN
+PMC13704628,NCT06722976,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,prospective,15,unknown_status,,no,UNKNOWN
+PMC13704489,NCT06863623,2026,"Healthcare (Basel, Switzerland)",cc by,4,0,,prospective,-49,overdue,,no,COMPLETED
+PMC13704703,NCT07442409,2026,"Healthcare (Basel, Switzerland)",cc by,5,0,,prospective,-4,within_12m_or_active,,no,COMPLETED
+PMC13700810,NCT07536737,2026,"Antioxidants (Basel, Switzerland)",cc by,7,0,,after_completion,1650,overdue,,no,COMPLETED
+PMC13702434,NCT04738994,2026,Biomolecules,cc by,1,0,,after_completion,984,overdue,,no,COMPLETED
+PMC13700045,NCT05111613,2026,Journal of the Society for Cardiovascular Angiography & Interventions,cc by,4,0,,prospective,-122,late,406,no,COMPLETED
+PMC13696889,NCT05510115,2026,Clinical kidney journal,cc by,1,0,,prospective,-99,within_12m_or_active,,no,COMPLETED
+PMC13704812,NCT07187050,2026,PLOS digital health,cc by,5,0,,after_completion,196,overdue,,no,COMPLETED
+PMC13709891,NCT07452172,2026,"Sports (Basel, Switzerland)",cc by,2,0,,prospective,-3,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13709707,NCT04766723,2026,Toxins,cc by,3,0,,prospective,-5,late,1077,no,COMPLETED
+PMC13709505,NCT03999996,2026,Vaccines,cc by,2,0,,prospective,-140,on_time,363,no,COMPLETED
+PMC13706688,NCT03391466,2026,"Medical sciences (Basel, Switzerland)",cc by,1,0,,prospective,-35,late,1007,no,COMPLETED
+PMC13707122,NCT07445113,2026,"Medical sciences (Basel, Switzerland)",cc by,3,0,,retrospective,50,within_12m_or_active,,no,COMPLETED
+PMC13702975,NCT03428373,2026,"Current oncology (Toronto, Ont.)",cc by,11,0,,prospective,-848,unknown_status,,no,UNKNOWN
+PMC13703651,NCT05425550,2026,"Current oncology (Toronto, Ont.)",cc by,4,0,,prospective,-80,within_12m_or_active,,no,TERMINATED
+PMC13702262,NCT07637552,2026,Biosensors,cc by,5,0,,prospective,-14,within_12m_or_active,,no,ENROLLING_BY_INVITATION
+PMC13698800,NCT05183867,2026,JMIR mental health,cc by,2,0,,prospective,-162,on_time,322,no,COMPLETED
+PMC13697236,NCT05992285,2026,CNS neuroscience & therapeutics,cc by,2,1,clinical_scale_out_of_bounds,prospective,-30,overdue,,no,COMPLETED
+PMC13696025,NCT06711744,2026,Clinical and experimental dental research,cc by,2,0,,prospective,-71,within_12m_or_active,,no,RECRUITING
+PMC13810450,NCT05423613,2026,European burn journal,cc by,5,0,,retrospective,496,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13692514,NCT06682221,2026,Journal of functional morphology and kinesiology,cc by,3,0,,retrospective,265,unknown_status,,no,UNKNOWN
+PMC13692469,NCT04958837,2026,Journal of functional morphology and kinesiology,cc by,5,1,clinical_scale_out_of_bounds,prospective,-9,unknown_status,,no,UNKNOWN
+PMC13693481,NCT04019197,2026,Open forum infectious diseases,cc by,3,1,clinical_scale_out_of_bounds,retrospective,46,on_time,175,no,COMPLETED
+PMC13691065,NCT07071311,2026,NPJ digital medicine,cc by,6,0,,after_completion,848,overdue,,no,COMPLETED
+PMC13691084,NCT02577926,2026,Blood cancer journal,cc by,4,0,,prospective,0,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13690905,NCT06847646,2026,Clinical oral investigations,cc by,7,0,,retrospective,183,overdue,,no,COMPLETED
+PMC13681271,NCT05445167,2026,F&S reports,cc by,3,0,,prospective,-106,overdue,,no,COMPLETED
+PMC13678998,NCT07849751,2026,Cureus,cc by,2,0,,after_completion,3326,overdue,,no,COMPLETED
+PMC13666512,NCT06840795,2026,Journal of clinical medicine,cc by,3,0,,prospective,-12,overdue,,no,COMPLETED
+PMC13665410,NCT03781349,2026,"Healthcare (Basel, Switzerland)",cc by,3,1,pvalue_from_mean_sd_mismatch,retrospective,1387,overdue,,no,COMPLETED
+PMC13664754,NCT06120660,2026,"Healthcare (Basel, Switzerland)",cc by,4,0,,prospective,0,on_time,226,no,COMPLETED
+PMC13720403,NCT03694652,2026,JMIR formative research,cc by,2,0,,prospective,-17,late,1169,no,COMPLETED
+PMC13673054,NCT02446405,2026,EClinicalMedicine,cc by,6,0,,retrospective,429,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13670478,NCT06891625,2026,Chiropractic & manual therapies,cc by,6,0,,prospective,-179,within_12m_or_active,,no,RECRUITING
+PMC13660701,NCT05105035,2026,Open forum infectious diseases,cc by,4,0,,prospective,-264,overdue,,no,COMPLETED
+PMC13651684,NCT06666491,2026,The Lancet regional health. Southeast Asia,cc by,3,0,,prospective,-26,within_12m_or_active,,no,RECRUITING
+PMC13651327,NCT03156517,2026,Neurological research and practice,cc by,4,0,,retrospective,1121,overdue,,no,COMPLETED
+PMC13650527,NCT05343390,2026,Journal of the International AIDS Society,cc by,2,0,,retrospective,158,on_time,323,no,COMPLETED
+PMC13656113,NCT04252807,2026,BMJ open,cc by,7,3,ci_order_inverted|total_arm_sum_mismatch,prospective,-146,overdue,,no,COMPLETED
+PMC13660990,NCT02626299,2026,PLoS medicine,cc by,2,0,,prospective,-183,overdue,,no,COMPLETED
+PMC13639479,NCT04824885,2026,Clinical kidney journal,cc by,3,0,,prospective,-329,overdue,,no,COMPLETED
+PMC13641757,NCT06441149,2026,Journal of medical Internet research,cc by,3,0,,prospective,-16,overdue,,no,COMPLETED
+PMC13684117,NCT06792929,2026,Journal of medical Internet research,cc by,5,0,,prospective,-1,overdue,,no,COMPLETED
+PMC13640973,NCT07119840,2026,Clinical and experimental dental research,cc by,3,0,,prospective,5,overdue,,no,COMPLETED
+PMC13637352,NCT07381283,2026,BMC oral health,cc by,5,0,,after_completion,722,overdue,,no,COMPLETED
+PMC13637199,NCT04340869,2026,BMC oral health,cc by,5,0,,retrospective,214,unknown_status,,no,UNKNOWN
+PMC13656753,NCT04588623,2026,"Rheumatology (Oxford, England)",cc by,3,0,,prospective,-121,overdue,,no,COMPLETED
+PMC13634265,NCT06135740,2026,EClinicalMedicine,cc by,1,0,,unknown,,within_12m_or_active,,no,
+PMC13633161,NCT06392204,2026,Clinical oral investigations,cc by,4,0,,retrospective,199,overdue,,no,COMPLETED
+PMC13628557,NCT01085617,2026,HemaSphere,cc by,3,2,total_arm_sum_mismatch,prospective,-265,overdue,,no,COMPLETED
+PMC13628159,NCT06761443,2026,Food science & nutrition,cc by,3,0,,prospective,-2,overdue,,no,COMPLETED
+PMC13629143,NCT02735707,2026,"Critical care (London, England)",cc by,4,0,,prospective,-122,within_12m_or_active,,no,RECRUITING
+PMC13617542,NCT03129438,2026,European journal of neurology,cc by,1,0,,prospective,-8,overdue,,no,COMPLETED
+PMC13641730,NCT03941886,2026,Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology,cc by,4,0,,prospective,-224,overdue,,no,COMPLETED
+PMC13614912,NCT06063135,2026,"Journal of cachexia, sarcopenia and muscle",cc by,1,0,,prospective,-64,overdue,,no,COMPLETED
+PMC13602353,NCT07134764,2026,Health science reports,cc by,4,0,,after_completion,340,overdue,,no,COMPLETED
+PMC13598731,NCT06184451,2026,Physiotherapy research international : the journal for researchers and clinicians in physical therapy,cc by,3,0,,prospective,-78,within_12m_or_active,,no,RECRUITING
+PMC13594643,NCT06159075,2026,EClinicalMedicine,cc by,3,0,,prospective,-34,overdue,,no,COMPLETED
+PMC13668664,NCT05611632,2026,Nature medicine,cc by,3,0,,retrospective,423,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13585324,NCT06423391,2026,Pain reports,cc by,5,3,n_pct_mismatch,prospective,9,unknown_status,,no,UNKNOWN
+PMC13768243,NCT05365789,2026,European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery,cc by,2,0,,prospective,7,overdue,,no,COMPLETED
+PMC13576412,NCT03582722,2026,Environmental advances,cc by,5,0,,prospective,-78,late,638,no,COMPLETED
+PMC13586744,NCT05505682,2026,EBioMedicine,cc by,2,0,,prospective,-9,overdue,,no,COMPLETED
+PMC13683044,NCT03593356,2026,Nature human behaviour,cc by,5,2,clinical_scale_out_of_bounds,prospective,20,on_time,-1492,no,ACTIVE_NOT_RECRUITING
+PMC13544601,NCT06158256,2026,Experimental physiology,cc by,2,0,,prospective,-13,unknown_status,,no,UNKNOWN
+PMC13689352,NCT05944848,2026,Antimicrobial agents and chemotherapy,cc by,2,24,n_pct_mismatch,retrospective,229,overdue,,no,COMPLETED
+PMC13529373,NCT06184659,2026,Acta anaesthesiologica Scandinavica,cc by,4,0,,prospective,-560,within_12m_or_active,,no,RECRUITING
+PMC13745106,NCT03860935,2026,Journal of the American Heart Association,cc by,4,0,,prospective,-20,on_time,365,no,COMPLETED
+PMC13608322,NCT05729672,2026,The journal of nursing research : JNR,cc by,4,0,,after_completion,1885,overdue,,no,COMPLETED
+PMC13814781,NCT04924530,2026,The American journal of clinical nutrition,cc by,3,0,,prospective,0,late,447,no,COMPLETED
+PMC13874037,NCT05270161,2026,Journal of periodontal research,cc by,1,0,,retrospective,87,unknown_status,,no,UNKNOWN
+PMC13476644,NCT03773237,2026,"Intestinal Failure (New York, N.Y.)",cc by,2,0,,prospective,-49,overdue,,no,COMPLETED
+PMC13475666,NCT03686696,2026,American heart journal plus : cardiology research and practice,cc by,3,0,,prospective,-104,within_12m_or_active,,no,TERMINATED
+PMC13495356,NCT06820710,2026,"The journal of nutrition, health & aging",cc by,3,1,n_pct_mismatch,prospective,-6,overdue,,no,COMPLETED
+PMC13691192,NCT05414526,2026,The Lancet. Global health,cc by,4,0,,prospective,-258,overdue,,no,COMPLETED
+PMC13874600,NCT06414174,2026,Infection control and hospital epidemiology,cc by,3,3,n_pct_mismatch,prospective,-119,overdue,,no,COMPLETED
+PMC13562311,NCT05849792,2026,European archives of psychiatry and clinical neuroscience,cc by,2,1,clinical_scale_out_of_bounds,after_completion,1300,overdue,,no,COMPLETED
+PMC13453476,NCT06010277,2026,"Neoplasia (New York, N.Y.)",cc by,2,0,,prospective,-11,unknown_status,,no,UNKNOWN
+PMC13838401,NCT06526702,2026,Kidney360,cc by,4,16,n_gt_N|n_pct_mismatch|total_arm_sum_mismatch,prospective,-50,overdue,,no,COMPLETED
+PMC13644540,NCT05099718,2026,Clinical oral implants research,cc by,2,0,,prospective,-93,overdue,,no,COMPLETED
+PMC13630962,NCT03892980,2026,Annals of surgical oncology,cc by,6,0,,prospective,-736,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13668039,NCT03327597,2026,Journal of clinical oncology : official journal of the American Society of Clinical Oncology,cc by,1,0,,retrospective,413,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13727835,NCT02615860,2026,Infection,cc by,2,0,,prospective,18,overdue,,no,COMPLETED
+PMC13453390,NCT05262361,2026,British journal of sports medicine,cc by,3,0,,retrospective,173,within_12m_or_active,,no,COMPLETED
+PMC13644855,NCT05710224,2026,Clinical infectious diseases : an official publication of the Infectious Diseases Society of America,cc by,3,0,,prospective,-22,late,653,no,COMPLETED
+PMC13655992,NCT04228939,2026,The International journal of eating disorders,cc by,3,4,clinical_scale_out_of_bounds,retrospective,371,unknown_status,,no,UNKNOWN
+PMC13731448,NCT05250908,2026,International urogynecology journal,cc by,5,0,,prospective,-24,within_12m_or_active,,yes,ACTIVE_NOT_RECRUITING
+PMC13644866,NCT04520113,2026,Clinical infectious diseases : an official publication of the Infectious Diseases Society of America,cc by,2,0,,prospective,-25,late,454,no,COMPLETED
+PMC13642458,NCT04803019,2026,Cardiovascular and interventional radiology,cc by,6,0,,retrospective,467,unknown_status,,no,UNKNOWN
+PMC13715961,NCT06374394,2026,Clinical infectious diseases : an official publication of the Infectious Diseases Society of America,cc by,2,0,,prospective,-13,on_time,364,no,COMPLETED
+PMC13601027,NCT05221502,2026,The Lancet. Infectious diseases,cc by,5,0,,prospective,-235,late,830,no,COMPLETED
+PMC13739974,NCT07326020,2026,Irish journal of medical science,cc by,5,0,,prospective,-21,within_12m_or_active,,no,COMPLETED
+PMC13744458,NCT02735668,2026,Journal of cancer survivorship : research and practice,cc by,4,0,,prospective,2,overdue,,no,COMPLETED
+PMC13574893,NCT04231214,2026,European radiology,cc by,4,0,,prospective,-19,overdue,,no,COMPLETED
+PMC13739954,NCT05340101,2026,Irish journal of medical science,cc by,3,2,pvalue_from_mean_sd_mismatch,prospective,-16,unknown_status,,no,UNKNOWN
+PMC13601180,NCT06404359,2026,Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico,cc by,5,1,ci_implied_pvalue_mismatch,prospective,-32,unknown_status,,no,UNKNOWN
+PMC13495824,NCT00847444,2026,International journal of cancer,cc by,3,0,,prospective,16,unknown_status,,no,UNKNOWN
+PMC13598067,NCT05182476,2026,Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology,cc by,2,0,,prospective,10,within_12m_or_active,,no,TERMINATED
+PMC13432453,NCT06231537,2026,International journal of cancer,cc by,3,0,,retrospective,42,overdue,,no,COMPLETED
+PMC13644879,NCT05879107,2026,Clinical infectious diseases : an official publication of the Infectious Diseases Society of America,cc by,1,0,,prospective,-8,late,517,no,COMPLETED
+PMC13680518,NCT03135275,2026,Clinical research in cardiology : official journal of the German Cardiac Society,cc by,3,2,n_pct_mismatch,retrospective,191,overdue,,no,COMPLETED
+PMC13644877,NCT04420221,2026,Clinical infectious diseases : an official publication of the Infectious Diseases Society of America,cc by,2,0,,prospective,-895,on_time,365,no,COMPLETED
+PMC13630983,NCT06667778,2026,Odontology,cc by,5,0,,after_completion,1387,overdue,,no,COMPLETED
+PMC13630946,NCT06906315,2026,Odontology,cc by,1,2,n_pct_mismatch,after_completion,132,overdue,,no,COMPLETED
+PMC13631035,NCT06615362,2026,Odontology,cc by,9,0,,after_completion,881,unknown_status,,no,UNKNOWN
+PMC13723499,NCT06046573,2026,Journal of cancer survivorship : research and practice,cc by,2,0,,prospective,-186,overdue,,no,COMPLETED
+PMC13874653,NCT04553198,2026,Archives of rehabilitation research and clinical translation,cc by,3,0,,prospective,5,overdue,,no,COMPLETED
+PMC13876155,NCT05760820,2026,BMC public health,cc by,4,0,,prospective,-138,unknown_status,,no,UNKNOWN
+PMC13866301,NCT06005948,2026,BMC musculoskeletal disorders,cc by,4,0,,prospective,-17,overdue,,no,COMPLETED
+PMC13853681,NCT05897203,2026,African health sciences,cc by,6,18,estimate_outside_ci,retrospective,83,unknown_status,,no,UNKNOWN
+PMC13853757,NCT04974840,2026,Journal of neuroengineering and rehabilitation,cc by,4,0,,prospective,-47,unknown_status,,no,UNKNOWN
+PMC13857060,NCT07380425,2026,BMC anesthesiology,cc by,5,0,,after_completion,1502,overdue,,no,COMPLETED
+PMC13853902,NCT07421817,2026,BMC women's health,cc by,2,0,,after_completion,3056,overdue,,no,COMPLETED
+PMC13835865,NCT06342154,2026,BMC pregnancy and childbirth,cc by,3,0,,retrospective,165,unknown_status,,no,UNKNOWN
+PMC13824097,NCT05922618,2026,Journal of orthopaedics and traumatology : official journal of the Italian Society of Orthopaedics and Traumatology,cc by,3,0,,prospective,-54,overdue,,no,COMPLETED
+PMC13810837,NCT05871346,2026,BMC nutrition,cc by,4,0,,prospective,-63,overdue,,no,COMPLETED
+PMC13720049,NCT06285591,2026,Nature communications,cc by,2,0,,prospective,-24,overdue,,no,COMPLETED
+PMC13720204,NCT05877508,2026,Nature communications,cc by,2,0,,prospective,-69,on_time,371,no,ACTIVE_NOT_RECRUITING
+PMC13712192,NCT06444711,2026,European heart journal open,cc by,1,0,,prospective,-349,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13706883,NCT06352697,2026,"Medicina (Kaunas, Lithuania)",cc by,3,0,,prospective,-29,overdue,,no,COMPLETED
+PMC13706700,NCT07148024,2026,"Medicina (Kaunas, Lithuania)",cc by,5,0,,prospective,-34,within_12m_or_active,,no,COMPLETED
+PMC13707104,NCT06639126,2026,"Medical sciences (Basel, Switzerland)",cc by,3,0,,retrospective,232,overdue,,no,COMPLETED
+PMC13692687,NCT04909567,2026,BJS open,cc by,3,0,,prospective,-153,unknown_status,,no,UNKNOWN
+PMC13692389,NCT07215052,2026,Journal of functional morphology and kinesiology,cc by,4,0,,prospective,-7,within_12m_or_active,,no,COMPLETED
+PMC13681450,NCT07776197,2026,Cureus,cc by,3,0,,after_completion,458,overdue,,no,COMPLETED
+PMC13679806,NCT03394664,2026,Cell press blue,cc by,1,0,,prospective,-131,within_12m_or_active,,no,TERMINATED
+PMC13676891,NCT02536352,2026,Cureus,cc by,3,0,,prospective,-35,overdue,,no,COMPLETED
+PMC13675247,NCT06807658,2026,European heart journal open,cc by,2,0,,after_completion,973,overdue,,no,COMPLETED
+PMC13672966,NCT04798885,2026,EClinicalMedicine,cc by,3,0,,prospective,-64,unknown_status,,no,UNKNOWN
+PMC13666595,NCT07585422,2026,Nutrients,cc by,7,0,,prospective,-15,within_12m_or_active,,no,COMPLETED
+PMC13665717,NCT05624658,2026,Journal of clinical medicine,cc by,3,0,,retrospective,67,unknown_status,,no,UNKNOWN
+PMC13666049,NCT05515107,2026,Journal of clinical medicine,cc by,3,0,,prospective,-9,overdue,,no,COMPLETED
+PMC13665267,NCT06886594,2026,"Healthcare (Basel, Switzerland)",cc by,5,0,,after_completion,341,overdue,,no,COMPLETED
+PMC13665083,NCT07251452,2026,"Healthcare (Basel, Switzerland)",cc by,2,0,,after_completion,77,overdue,,no,COMPLETED
+PMC13665273,NCT07696455,2026,"Healthcare (Basel, Switzerland)",cc by,4,2,statcheck_p_mismatch,after_completion,151,within_12m_or_active,,no,COMPLETED
+PMC13665406,NCT04313062,2026,"Healthcare (Basel, Switzerland)",cc by,2,0,,prospective,-297,overdue,,no,COMPLETED
+PMC13650361,NCT03102788,2026,EULAR rheumatology open,cc by,4,0,,prospective,-167,overdue,,no,COMPLETED
+PMC13663994,NCT05053230,2026,Cancers,cc by,2,94,n_gt_N|n_pct_mismatch,prospective,0,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13650144,NCT04339166,2026,Nature communications,cc by,3,0,,prospective,-15,overdue,,no,COMPLETED
+PMC13644011,NCT02400931,2026,BMC anesthesiology,cc by,4,0,,prospective,-36,overdue,,no,COMPLETED
+PMC13642311,NCT04606316,2026,Nature communications,cc by,1,0,,prospective,-100,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13643851,NCT05405049,2026,The Eurasian journal of medicine,cc by,3,1,clinical_scale_out_of_bounds,prospective,-23,overdue,,no,COMPLETED
+PMC13629175,NCT07042555,2026,Pakistan journal of medical sciences,cc by,4,0,,retrospective,80,overdue,,no,COMPLETED
+PMC13631232,NCT03008408,2026,Nature communications,cc by,5,0,,prospective,-233,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13624411,NCT06956365,2026,Pakistan journal of medical sciences,cc by,3,2,clinical_scale_out_of_bounds,prospective,-266,within_12m_or_active,,no,RECRUITING
+PMC13625477,NCT06312462,2026,Infectious diseases of poverty,cc by,1,0,,prospective,3,on_time,137,no,COMPLETED
+PMC13649114,NCT03775460,2026,PLoS neglected tropical diseases,cc by,6,0,,prospective,-1508,unknown_status,,no,UNKNOWN
+PMC13641716,NCT05196659,2026,PLoS medicine,cc by,2,0,,prospective,-281,overdue,,no,COMPLETED
+PMC13873582,NCT03673722,2026,The British journal of nutrition,cc by,1,0,,prospective,-227,overdue,,no,COMPLETED
+PMC13618391,NCT03345563,2026,Brain medicine : from neurons to behavior and better health,cc by,2,0,,retrospective,98,late,1148,yes,COMPLETED
+PMC13619266,NCT07299396,2026,Medicine,cc by,2,0,,after_completion,821,overdue,,no,COMPLETED
+PMC13610209,NCT07761091,2026,Nutrients,cc by,5,0,,after_completion,940,overdue,,no,COMPLETED
+PMC13610065,NCT02735473,2026,Nutrients,cc by,3,0,,prospective,-60,on_time,356,no,COMPLETED
+PMC13610828,NCT06899074,2026,Nutrients,cc by,5,0,,prospective,-28,on_time,70,no,COMPLETED
+PMC13610834,NCT04299763,2026,Nutrients,cc by,5,0,,after_completion,455,overdue,,no,COMPLETED
+PMC13610533,NCT06435130,2026,Nutrients,cc by,3,2,clinical_scale_out_of_bounds,after_completion,750,overdue,,no,COMPLETED
+PMC13609332,NCT07629427,2026,"Medicina (Kaunas, Lithuania)",cc by,4,0,,prospective,-71,within_12m_or_active,,no,COMPLETED
+PMC13607590,NCT06831266,2026,Journal of clinical medicine,cc by,4,2,clinical_scale_out_of_bounds,prospective,-21,overdue,,yes,COMPLETED
+PMC13607304,NCT06726031,2026,Journal of clinical medicine,cc by,8,0,,prospective,-11,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13607129,NCT06843785,2026,Journal of clinical medicine,cc by,5,0,,prospective,-10,overdue,,no,COMPLETED
+PMC13608221,NCT06681701,2026,"Life (Basel, Switzerland)",cc by,4,0,,prospective,-128,overdue,,no,COMPLETED
+PMC13605616,NCT03040180,2026,Cancers,cc by,2,0,,prospective,24,unknown_status,,no,UNKNOWN
+PMC13606850,NCT06580769,2026,"Healthcare (Basel, Switzerland)",cc by,2,0,,prospective,-102,unknown_status,,no,UNKNOWN
+PMC13606274,NCT07774156,2026,"Healthcare (Basel, Switzerland)",cc by,8,0,,after_completion,523,within_12m_or_active,,no,COMPLETED
+PMC13604081,NCT07704437,2026,Biomedicines,cc by,4,0,,after_completion,827,overdue,,no,COMPLETED
+PMC13873577,NCT04019860,2026,The British journal of nutrition,cc by,3,2,clinical_scale_out_of_bounds,prospective,-34,overdue,,no,COMPLETED
+PMC13870745,NCT05684757,2026,The British journal of nutrition,cc by,7,0,,prospective,-57,overdue,,no,COMPLETED
+PMC13601936,NCT06787521,2026,"Pregnancy (Hoboken, N.J.)",cc by,4,0,,prospective,-75,within_12m_or_active,,no,COMPLETED
+PMC13603812,NCT06687135,2026,Age and ageing,cc by,4,0,,retrospective,126,overdue,,no,COMPLETED
+PMC13609322,NCT07548541,2026,Metabolites,cc by,7,0,,after_completion,378,overdue,,no,COMPLETED
+PMC13607923,NCT07324187,2026,Journal of functional biomaterials,cc by,4,0,,after_completion,1451,overdue,,no,COMPLETED
+PMC13604694,NCT07561879,2026,Biosensors,cc by,2,0,,prospective,23,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13605165,NCT03153969,2026,Dentistry journal,cc by,1,0,,prospective,-109,overdue,,no,COMPLETED
+PMC13605755,NCT05825742,2026,Dentistry journal,cc by,3,0,,prospective,-147,overdue,,no,COMPLETED
+PMC13630044,NCT02299596,2026,BMJ open,cc by,1,0,,prospective,-45,overdue,,no,COMPLETED
+PMC13600662,NCT04842097,2026,JMIR formative research,cc by,4,0,,prospective,-69,overdue,,no,COMPLETED
+PMC13583657,NCT01966848,2026,Acta orthopaedica,cc by,4,0,,prospective,-16,unknown_status,,no,UNKNOWN
+PMC13591194,NCT05753761,2026,Archives of rehabilitation research and clinical translation,cc by,4,2,n_pct_mismatch,prospective,-150,overdue,,no,COMPLETED
+PMC13591874,NCT07709676,2026,BMC oral health,cc by,5,1,pvalue_from_mean_sd_mismatch,after_completion,588,overdue,,no,COMPLETED
+PMC13591858,NCT04932213,2026,BMC ophthalmology,cc by,5,0,,prospective,-30,overdue,,no,COMPLETED
+PMC13779393,NCT05972421,2026,Journal of general internal medicine,cc by,2,0,,prospective,-18,unknown_status,,no,UNKNOWN
+PMC13599829,NCT06385301,2026,BMJ open respiratory research,cc by,3,1,sbp_dbp_inverted,prospective,-14,overdue,,no,COMPLETED
+PMC13614639,NCT05717062,2026,PLoS neglected tropical diseases,cc by,4,6,n_gt_N,prospective,-130,overdue,,no,COMPLETED
+PMC13619018,NCT03014167,2026,PLoS neglected tropical diseases,cc by,3,0,,prospective,-278,on_time,343,no,COMPLETED
+PMC13591290,NCT05162924,2026,"European journal of pain (London, England)",cc by,3,0,,prospective,-15,overdue,,no,COMPLETED
+PMC13591225,NCT05516602,2026,Journal of the International AIDS Society,cc by,3,0,,prospective,-142,overdue,,no,COMPLETED
+PMC13589260,NCT05371158,2026,Psycho-oncology,cc by,5,0,,retrospective,105,within_12m_or_active,,no,TERMINATED
+PMC13584499,NCT06206993,2026,BMC urology,cc by,5,1,n_pct_mismatch,after_completion,1566,overdue,,yes,COMPLETED
+PMC13586222,NCT05397990,2026,npj aging,cc by,3,4,clinical_scale_out_of_bounds|sbp_dbp_inverted,retrospective,80,overdue,,no,COMPLETED
+PMC13581285,NCT04943874,2026,Journal of medical Internet research,cc by,1,0,,prospective,-297,on_time,295,no,COMPLETED
+PMC13581143,NCT05273086,2026,JMIR human factors,cc by,5,0,,prospective,-228,overdue,,no,COMPLETED
+PMC13580698,NCT04054778,2026,JMIR mental health,cc by,3,0,,retrospective,79,unknown_status,,no,UNKNOWN
+PMC13576338,NCT07633210,2026,"BMC sports science, medicine & rehabilitation",cc by,8,0,,after_completion,93,within_12m_or_active,,no,COMPLETED
+PMC13576101,NCT05542667,2026,BMC oral health,cc by,9,0,,prospective,-899,unknown_status,,no,UNKNOWN
+PMC13578738,NCT05866718,2026,Scientific reports,cc by,5,0,,prospective,-35,overdue,,no,COMPLETED
+PMC13583812,NCT04297878,2026,BMJ open,cc by,6,0,,prospective,-6,unknown_status,,no,UNKNOWN
+PMC13565975,NCT06063122,2026,Journal of clinical medicine,cc by,3,0,,prospective,-191,within_12m_or_active,,no,RECRUITING
+PMC13566796,NCT05814458,2026,Journal of clinical medicine,cc by,5,0,,retrospective,152,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13567134,NCT03679130,2026,Nutrients,cc by,8,0,,prospective,-20,overdue,,no,COMPLETED
+PMC13567619,NCT01293604,2026,Nutrients,cc by,11,0,,prospective,-82,overdue,,no,COMPLETED
+PMC13567351,NCT04677881,2026,Nutrients,cc by,5,0,,retrospective,86,overdue,,no,COMPLETED
+PMC13565806,NCT07507123,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,after_completion,678,overdue,,no,COMPLETED
+PMC13574420,NCT07635927,2026,Medicine,cc by,10,0,,after_completion,270,overdue,,no,COMPLETED
+PMC13576422,NCT07665164,2026,JAMA network open,cc by,2,0,,after_completion,359,overdue,,no,COMPLETED
+PMC13571546,NCT03243422,2026,EClinicalMedicine,cc by,1,0,,prospective,-161,on_time,356,no,COMPLETED
+PMC13571445,NCT04999462,2026,Current developments in nutrition,cc by,7,0,,prospective,-57,overdue,,no,COMPLETED
+PMC13571158,NCT03769441,2026,EClinicalMedicine,cc by,1,0,,prospective,-242,overdue,,no,COMPLETED
+PMC13571452,NCT05253547,2026,Current developments in nutrition,cc by,4,6,clinical_scale_out_of_bounds|split_col_pct_mismatch,prospective,-41,overdue,,no,COMPLETED
+PMC13559825,NCT05955612,2026,EClinicalMedicine,cc by,3,3,total_arm_sum_mismatch,prospective,-34,overdue,,no,COMPLETED
+PMC13559926,NCT07470333,2026,The Lancet regional health. Europe,cc by,2,0,,after_completion,831,overdue,,no,COMPLETED
+PMC13557614,NCT04380623,2026,JMIR cancer,cc by,6,0,,prospective,-286,unknown_status,,no,UNKNOWN
+PMC13559599,NCT05575128,2026,JAMA network open,cc by,3,1,estimate_outside_ci,prospective,-29,on_time,356,no,COMPLETED
+PMC13558342,NCT03133039,2026,Archives of orthopaedic and trauma surgery,cc by,2,0,,retrospective,572,unknown_status,,no,UNKNOWN
+PMC13552644,NCT05325554,2026,Journal of medical Internet research,cc by,2,0,,prospective,29,unknown_status,,no,UNKNOWN
+PMC13568513,NCT06077565,2026,PLoS medicine,cc by,4,0,,prospective,-92,overdue,,no,COMPLETED
+PMC13554834,NCT06362681,2026,Oral health & preventive dentistry,cc by,2,0,,retrospective,38,unknown_status,,no,UNKNOWN
+PMC13547091,NCT02070809,2026,MedComm,cc by,4,0,,retrospective,83,overdue,,no,COMPLETED
+PMC13548820,NCT03869619,2026,Clinical pharmacology and therapeutics,cc by,3,0,,prospective,-90,within_12m_or_active,,no,RECRUITING
+PMC13545210,NCT06863194,2026,Scientific reports,cc by,5,0,,prospective,-31,within_12m_or_active,,no,RECRUITING
+PMC13735848,NCT05322642,2026,Psychological medicine,cc by,5,0,,retrospective,104,unknown_status,,no,UNKNOWN
+PMC13543343,NCT03584295,2026,"Critical care (London, England)",cc by,2,0,,prospective,-1688,within_12m_or_active,,no,TERMINATED
+PMC13541390,NCT02699619,2026,Bone & joint open,cc by,5,0,,prospective,-41,overdue,,no,COMPLETED
+PMC13537019,NCT06384534,2026,European heart journal open,cc by,3,0,,prospective,16,overdue,,no,COMPLETED
+PMC13539178,NCT06620783,2026,JMIR human factors,cc by,3,0,,prospective,15,overdue,,no,COMPLETED
+PMC13539805,NCT06003452,2026,BMC oral health,cc by,5,0,,prospective,-139,overdue,,no,COMPLETED
+PMC13583526,NCT05056376,2026,JMIR mHealth and uHealth,cc by,2,0,,prospective,-17,on_time,325,no,COMPLETED
+PMC13533579,NCT05024227,2026,Journal of medical Internet research,cc by,5,3,pvalue_from_2x2_mismatch,prospective,-9,unknown_status,,no,UNKNOWN
+PMC13814696,NCT03068078,2026,The American journal of clinical nutrition,cc by,4,0,,retrospective,86,overdue,,no,COMPLETED
+PMC13814718,NCT05166564,2026,The American journal of clinical nutrition,cc by,3,0,,prospective,-123,overdue,,no,COMPLETED
+PMC13814705,NCT05809466,2026,The American journal of clinical nutrition,cc by,5,0,,prospective,-21,overdue,,no,COMPLETED
+PMC13662696,NCT04920097,2026,Journal of cancer survivorship : research and practice,cc by,2,0,,prospective,-35,on_time,361,no,COMPLETED
+PMC13582022,NCT04942834,2026,"Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",cc by,3,0,,prospective,-106,overdue,,no,COMPLETED
+PMC13560528,NCT03060629,2026,EBioMedicine,cc by,3,0,,prospective,-259,on_time,365,no,TERMINATED
+PMC13528233,NCT05409131,2026,"Endocrinology, diabetes & metabolism",cc by,5,0,,prospective,-34,late,425,no,COMPLETED
+PMC13524659,NCT05602506,2026,EClinicalMedicine,cc by,2,0,,prospective,-27,overdue,,no,COMPLETED
+PMC13525194,NCT04797871,2026,Physiological reports,cc by,1,4,pvalue_from_2x2_mismatch|total_arm_sum_mismatch,prospective,0,overdue,,no,COMPLETED
+PMC13519088,NCT05679193,2026,BJUI compass,cc by,2,16,n_gt_N,prospective,-21,overdue,,no,COMPLETED
+PMC13499352,NCT05016843,2026,Internet interventions,cc by,2,0,,prospective,-17,within_12m_or_active,,no,COMPLETED
+PMC13496306,NCT03866187,2026,Hepatology communications,cc by,3,0,,prospective,-23,on_time,365,no,TERMINATED
+PMC13482511,NCT01206062,2026,EClinicalMedicine,cc by,2,0,,prospective,-11,on_time,377,no,COMPLETED
+PMC13476740,NCT06465589,2026,Internet interventions,cc by,3,0,,prospective,-82,within_12m_or_active,,no,COMPLETED
+PMC13643680,NCT05878860,2026,Clinical & experimental ophthalmology,cc by,3,0,,prospective,-102,within_12m_or_active,,no,RECRUITING
+PMC13449653,NCT01799616,2026,Osteoarthritis and cartilage open,cc by,4,0,,prospective,51,unknown_status,,no,UNKNOWN
+PMC13577891,NCT04959253,2026,Nature medicine,cc by,4,0,,prospective,10,overdue,,no,COMPLETED
+PMC13474237,NCT05626959,2026,Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics,cc by,3,0,,prospective,-15,overdue,,no,COMPLETED
+PMC13599695,NCT03835689,2026,Autism research : official journal of the International Society for Autism Research,cc by,7,0,,prospective,-63,overdue,,no,COMPLETED
+PMC13814765,NCT06155656,2026,The Journal of nutrition,cc by,3,0,,prospective,-76,overdue,,no,COMPLETED
+PMC13409115,NCT06549699,2026,JAMA internal medicine,cc by,3,0,,prospective,-277,overdue,,no,COMPLETED
+PMC13409122,NCT03649659,2026,JAMA pediatrics,cc by,4,0,,prospective,-45,late,569,no,TERMINATED
+PMC13498524,NCT04271189,2026,Journal of endocrinological investigation,cc by,5,1,clinical_scale_out_of_bounds,prospective,-322,overdue,,no,COMPLETED
+PMC13506327,NCT02467270,2026,Leukemia,cc by,2,0,,prospective,-41,on_time,350,no,COMPLETED
+PMC13814716,NCT06947824,2026,The American journal of clinical nutrition,cc by,1,0,,prospective,13,overdue,,no,COMPLETED
+PMC13814789,NCT06087471,2026,The Journal of nutrition,cc by,4,0,,prospective,-5,overdue,,no,COMPLETED
+PMC13365356,NCT06251167,2026,Journal of foot and ankle research,cc by,3,0,,prospective,-41,within_12m_or_active,,no,RECRUITING
+PMC13334793,NCT02989142,2026,Mayo Clinic proceedings. Digital health,cc by,2,1,statcheck_inequality_violation,prospective,-215,unknown_status,,no,UNKNOWN
+PMC13355732,NCT05891613,2026,JPRAS open,cc by,3,1,ci_order_inverted,prospective,-243,on_time,365,no,COMPLETED
+PMC13814762,NCT00970866,2026,The Journal of nutrition,cc by,4,4,clinical_scale_out_of_bounds,prospective,-61,overdue,,no,COMPLETED
+PMC13352396,NCT04479787,2026,North American Spine Society journal,cc by,3,0,,prospective,-14,late,472,no,COMPLETED
+PMC13814786,NCT04511052,2026,The Journal of nutrition,cc by,3,0,,prospective,-460,overdue,,no,COMPLETED
+PMC13814829,NCT02871713,2026,British journal of anaesthesia,cc by,3,0,,prospective,-288,overdue,,no,COMPLETED
+PMC13346522,NCT04650074,2026,Pain practice : the official journal of World Institute of Pain,cc by,4,0,,prospective,-345,overdue,,no,COMPLETED
+PMC13338844,NCT06660433,2026,JAMA internal medicine,cc by,2,0,,prospective,-18,within_12m_or_active,,no,RECRUITING
+PMC13681456,NCT04333485,2026,The Lancet. Global health,cc by,3,0,,prospective,-303,overdue,,no,COMPLETED
+PMC13814782,NCT05526092,2026,The Journal of nutrition,cc by,2,0,,prospective,-17,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13547103,NCT06236061,2026,Hypertension research : official journal of the Japanese Society of Hypertension,cc by,2,0,,prospective,-76,overdue,,no,COMPLETED
+PMC13636453,NCT05240417,2026,"Medicina oral, patologia oral y cirugia bucal",cc by,3,0,,prospective,-343,unknown_status,,no,UNKNOWN
+PMC13526110,NCT03164928,2026,Therapeutic innovation & regulatory science,cc by,2,0,,prospective,-364,late,903,no,COMPLETED
+PMC13537149,NCT06272994,2026,Clinical infectious diseases : an official publication of the Infectious Diseases Society of America,cc by,3,1,n_pct_mismatch,prospective,-48,on_time,361,no,COMPLETED
+PMC13539639,NCT03074227,2026,Journal of pediatric gastroenterology and nutrition,cc by,1,1,clinical_scale_out_of_bounds,prospective,-268,unknown_status,,no,UNKNOWN
+PMC13480797,NCT07171671,2026,Journal of oral rehabilitation,cc by,6,0,,after_completion,329,overdue,,no,COMPLETED
+PMC13490300,NCT04568967,2026,The Lancet. Infectious diseases,cc by,3,0,,prospective,-712,overdue,,no,COMPLETED
+PMC13486933,NCT04034732,2026,"Addiction (Abingdon, England)",cc by,6,0,,prospective,-28,unknown_status,,no,UNKNOWN
+PMC13490669,NCT04854811,2026,"Journal of psychopharmacology (Oxford, England)",cc by,7,0,,prospective,-98,overdue,,no,COMPLETED
+PMC13752677,NCT05312606,2026,Oral diseases,cc by,9,0,,prospective,-9,overdue,,no,COMPLETED
+PMC13285686,NCT05283577,2026,Journal of the National Cancer Institute,cc by,1,0,,unknown,,within_12m_or_active,,no,
+PMC13537739,NCT04537026,2026,"Pain medicine (Malden, Mass.)",cc by,14,0,,prospective,-292,on_time,288,no,COMPLETED
+PMC13544506,NCT07050992,2026,International forum of allergy & rhinology,cc by,2,0,,prospective,-22,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13568902,NCT05592158,2026,Journal of periodontology,cc by,1,0,,prospective,-40,overdue,,no,COMPLETED
+PMC13537124,NCT04294433,2026,The Journal of infectious diseases,cc by,4,0,,retrospective,597,overdue,,no,COMPLETED
+PMC13768985,NCT06374784,2026,Journal of periodontal research,cc by,5,0,,prospective,-34,overdue,,no,COMPLETED
+PMC13577746,NCT05945680,2026,Aesthetic surgery journal,cc by,4,0,,prospective,-71,overdue,,no,COMPLETED
+PMC13472966,NCT07014969,2026,Prostate cancer and prostatic diseases,cc by,3,0,,unknown,,within_12m_or_active,,no,
+PMC13437997,NCT04405765,2026,The international journal of lower extremity wounds,cc by,2,0,,prospective,-396,on_time,293,no,COMPLETED
+PMC13789809,NCT04787029,2026,NPJ breast cancer,cc by,5,1,pvalue_out_of_bounds,prospective,-11,unknown_status,,no,UNKNOWN
+PMC13791906,NCT05040867,2026,"BMC sports science, medicine & rehabilitation",cc by,2,0,,prospective,-20,unknown_status,,no,UNKNOWN
+PMC13786755,NCT03825965,2026,Journal of cannabis research,cc by,9,0,,prospective,-1554,late,455,no,COMPLETED
+PMC13784051,NCT02890953,2026,Stem cell research & therapy,cc by,3,3,ci_implied_pvalue_mismatch,prospective,-209,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13786588,NCT05895162,2026,BMC women's health,cc by,10,0,,prospective,-26,within_12m_or_active,,no,COMPLETED
+PMC13783726,NCT05085886,2026,Implementation science : IS,cc by,4,0,,retrospective,56,overdue,,no,COMPLETED
+PMC13776381,NCT03902080,2026,Health and quality of life outcomes,cc by,1,0,,prospective,6,on_time,362,no,COMPLETED
+PMC13776288,NCT07008950,2026,Conflict and health,cc by,5,0,,unknown,,within_12m_or_active,,no,
+PMC13757229,NCT07016958,2026,Diabetology & metabolic syndrome,cc by,4,15,clinical_scale_out_of_bounds|sbp_dbp_inverted,unknown,,within_12m_or_active,,no,
+PMC13761108,NCT06469021,2026,"BMC sports science, medicine & rehabilitation",cc by,6,0,,prospective,-120,within_12m_or_active,,no,COMPLETED
+PMC13749675,NCT07033247,2026,BMC oral health,cc by,4,0,,after_completion,184,overdue,,no,COMPLETED
+PMC13748234,NCT03866772,2026,Archives of gynecology and obstetrics,cc by,3,0,,prospective,-90,within_12m_or_active,,no,TERMINATED
+PMC13746397,NCT06478953,2026,BMC pulmonary medicine,cc by,3,0,,prospective,-3,overdue,,no,COMPLETED
+PMC13746700,NCT06019325,2026,BMC anesthesiology,cc by,6,0,,prospective,-21,overdue,,no,COMPLETED
+PMC13737714,NCT04180462,2026,Implementation science communications,cc by,3,0,,prospective,-42,on_time,346,no,COMPLETED
+PMC13741457,NCT04868656,2026,Implementation science communications,cc by,3,0,,prospective,-35,on_time,332,no,COMPLETED
+PMC13726287,NCT06595355,2026,International journal of retina and vitreous,cc by,2,0,,retrospective,1066,unknown_status,,no,UNKNOWN
+PMC13721323,NCT05593159,2026,BMC oral health,cc by,7,0,,retrospective,150,overdue,,no,COMPLETED
+PMC13721680,NCT06644690,2026,BMC geriatrics,cc by,5,0,,prospective,-33,overdue,,no,COMPLETED
+PMC13695261,NCT07576309,2026,BMC neurology,cc by,6,0,,after_completion,561,overdue,,no,COMPLETED
+PMC13609809,NCT02466295,2026,"Medicina (Kaunas, Lithuania)",cc by,2,0,,prospective,2,overdue,,no,COMPLETED
+PMC13611609,NCT03805152,2026,Toxins,cc by,2,0,,prospective,-290,overdue,,no,COMPLETED
+PMC13594934,NCT04088292,2026,Research and practice in thrombosis and haemostasis,cc by,3,2,pvalue_from_2x2_mismatch,unknown,,within_12m_or_active,,no,
+PMC13589624,NCT07493343,2026,Cureus,cc by,3,0,,after_completion,2269,overdue,,no,COMPLETED
+PMC13578212,NCT04183166,2026,Nature communications,cc by,2,0,,prospective,-21,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13566098,NCT07182812,2026,Journal of clinical medicine,cc by,2,1,clinical_scale_out_of_bounds,prospective,-15,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13567381,NCT07690085,2026,Nutrients,cc by,3,0,,retrospective,76,within_12m_or_active,,no,COMPLETED
+PMC13567057,NCT06893549,2026,Nutrients,cc by,7,0,,after_completion,174,overdue,,no,COMPLETED
+PMC13567050,NCT04763291,2026,Nutrients,cc by,2,1,sbp_dbp_inverted,prospective,-211,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13564696,NCT05406323,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,prospective,1,overdue,,no,COMPLETED
+PMC13560387,NCT07023107,2026,BMC anesthesiology,cc by,3,0,,prospective,-8,overdue,,no,COMPLETED
+PMC13536560,NCT07604961,2026,"BMC sports science, medicine & rehabilitation",cc by,9,1,duplicate_data_arm_block,retrospective,41,within_12m_or_active,,no,COMPLETED
+PMC13524216,NCT05943366,2026,JMIR aging,cc by,3,0,,prospective,-299,within_12m_or_active,,no,COMPLETED
+PMC13528884,NCT04558801,2026,JMIR mHealth and uHealth,cc by,2,0,,prospective,-26,overdue,,no,COMPLETED
+PMC13527608,NCT03409666,2026,Acta orthopaedica,cc by,4,0,,retrospective,241,late,439,no,COMPLETED
+PMC13527988,NCT07147270,2026,BMC pulmonary medicine,cc by,4,1,pvalue_from_mean_sd_mismatch,retrospective,95,within_12m_or_active,,no,RECRUITING
+PMC13525528,NCT06373900,2026,Pakistan journal of medical sciences,cc by,4,5,clinical_scale_out_of_bounds|estimate_outside_ci,after_completion,771,overdue,,no,COMPLETED
+PMC13525668,NCT03359408,2026,Trials,cc by,2,0,,prospective,-350,overdue,,no,COMPLETED
+PMC13519170,NCT06631976,2026,Orthopaedic journal of sports medicine,cc by,5,0,,retrospective,121,within_12m_or_active,,no,RECRUITING
+PMC13521649,NCT04914793,2026,PLoS medicine,cc by,3,0,,retrospective,119,overdue,,no,COMPLETED
+PMC13515407,NCT06894121,2026,"Medicina (Kaunas, Lithuania)",cc by,4,0,,retrospective,90,within_12m_or_active,,no,COMPLETED
+PMC13515320,NCT04964973,2026,"Medicina (Kaunas, Lithuania)",cc by,4,0,,retrospective,35,overdue,,no,COMPLETED
+PMC13515369,NCT07696429,2026,"Medicina (Kaunas, Lithuania)",cc by,1,0,,after_completion,2684,overdue,,no,COMPLETED
+PMC13515459,NCT07413016,2026,"Medicina (Kaunas, Lithuania)",cc by,2,1,pvalue_from_mean_sd_mismatch,prospective,-4,within_12m_or_active,,yes,COMPLETED
+PMC13514957,NCT06892665,2026,"Medicina (Kaunas, Lithuania)",cc by,6,0,,retrospective,98,overdue,,no,COMPLETED
+PMC13516023,NCT03818568,2026,Nutrients,cc by,3,0,,retrospective,218,overdue,,no,COMPLETED
+PMC13517055,NCT07492264,2026,Nutrients,cc by,3,0,,after_completion,2209,overdue,,no,COMPLETED
+PMC13516145,NCT07604519,2026,Nutrients,cc by,6,0,,prospective,-32,within_12m_or_active,,no,COMPLETED
+PMC13513407,NCT04710290,2026,International journal of molecular sciences,cc by,1,0,,retrospective,731,unknown_status,,no,UNKNOWN
+PMC13514518,NCT07669285,2026,"Life (Basel, Switzerland)",cc by,1,0,,prospective,0,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13514121,NCT06376266,2026,"Life (Basel, Switzerland)",cc by,3,0,,retrospective,95,overdue,,no,COMPLETED
+PMC13514135,NCT07439874,2026,"Life (Basel, Switzerland)",cc by,2,1,clinical_scale_out_of_bounds,after_completion,557,overdue,,no,COMPLETED
+PMC13513595,NCT05877378,2026,Journal of clinical medicine,cc by,8,2,clinical_scale_out_of_bounds,prospective,-127,within_12m_or_active,,no,COMPLETED
+PMC13513356,NCT07345039,2026,Journal of clinical medicine,cc by,4,2,clinical_scale_out_of_bounds,prospective,-37,within_12m_or_active,,no,COMPLETED
+PMC13512706,NCT05980572,2026,"Healthcare (Basel, Switzerland)",cc by,4,0,,retrospective,71,overdue,,no,COMPLETED
+PMC13511824,NCT05267756,2026,"Healthcare (Basel, Switzerland)",cc by,6,0,,retrospective,137,unknown_status,,no,UNKNOWN
+PMC13512559,NCT07545161,2026,"Healthcare (Basel, Switzerland)",cc by,4,0,,after_completion,401,overdue,,no,COMPLETED
+PMC13512318,NCT07080762,2026,"Healthcare (Basel, Switzerland)",cc by,6,0,,after_completion,548,overdue,,no,COMPLETED
+PMC13511263,NCT04935710,2026,Brain sciences,cc by,3,0,,prospective,-202,late,579,no,COMPLETED
+PMC13510878,NCT07127861,2026,Brain sciences,cc by,7,0,,prospective,-35,within_12m_or_active,,no,RECRUITING
+PMC13510793,NCT02865564,2026,"Children (Basel, Switzerland)",cc by,2,0,,prospective,-89,overdue,,no,COMPLETED
+PMC13510763,NCT03598309,2026,Cancers,cc by,5,0,,prospective,-327,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13508237,NCT07352761,2026,BMC women's health,cc by,8,0,,retrospective,234,within_12m_or_active,,no,COMPLETED
+PMC13511661,NCT06758206,2026,Journal of functional morphology and kinesiology,cc by,3,1,clinical_scale_out_of_bounds,prospective,-78,overdue,,no,COMPLETED
+PMC13511723,NCT07234084,2026,Journal of functional morphology and kinesiology,cc by,2,0,,prospective,-17,within_12m_or_active,,no,COMPLETED
+PMC13509425,NCT03678181,2026,JMIR formative research,cc by,7,0,,prospective,-658,on_time,316,no,COMPLETED
+PMC13517944,NCT05514808,2026,"Sports (Basel, Switzerland)",cc by,3,0,,prospective,-258,overdue,,no,COMPLETED
+PMC13514117,NCT07687680,2026,Journal of functional biomaterials,cc by,4,0,,retrospective,224,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13507522,NCT05532423,2026,Physiological reports,cc by,5,0,,prospective,-97,overdue,,no,COMPLETED
+PMC13507510,NCT07400822,2026,Brain and behavior,cc by,4,0,,after_completion,1664,overdue,,no,COMPLETED
+PMC13504002,NCT06987149,2026,International journal of implant dentistry,cc by,4,0,,unknown,,within_12m_or_active,,no,
+PMC13501536,NCT06050811,2026,Journal of Crohn's & colitis,cc by,1,0,,prospective,-117,overdue,,no,COMPLETED
+PMC13499756,NCT07138365,2026,Clinical oral investigations,cc by,3,0,,after_completion,426,overdue,,no,COMPLETED
+PMC13545530,NCT06970652,2026,JMIR mHealth and uHealth,cc by,2,0,,after_completion,572,overdue,,no,COMPLETED
+PMC13491771,NCT07270107,2026,BMC medical education,cc by,2,0,,after_completion,205,overdue,,no,COMPLETED
+PMC13491690,NCT06219473,2026,BMC oral health,cc by,2,0,,prospective,-29,unknown_status,,no,UNKNOWN
+PMC13492819,NCT05786482,2026,PLoS medicine,cc by,3,0,,prospective,25,overdue,,no,COMPLETED
+PMC13493447,NCT04394338,2026,Hernia : the journal of hernias and abdominal wall surgery,cc by,2,1,pvalue_from_mean_sd_mismatch,retrospective,96,overdue,,no,COMPLETED
+PMC13488215,NCT00832039,2026,Journal of intensive care,cc by,7,0,,prospective,-277,overdue,,no,COMPLETED
+PMC13490203,NCT03883516,2026,Journal of neurology,cc by,4,0,,prospective,-630,overdue,,no,COMPLETED
+PMC13488919,NCT04879537,2026,JMIR aging,cc by,7,0,,prospective,-1,overdue,,no,COMPLETED
+PMC13490353,NCT06418347,2026,Saudi pharmaceutical journal : SPJ : the official publication of the Saudi Pharmaceutical Society,cc by,5,0,,prospective,-3,overdue,,no,COMPLETED
+PMC13481986,NCT05980871,2026,Open forum infectious diseases,cc by,2,0,,prospective,-2,on_time,156,no,TERMINATED
+PMC13488134,NCT06686056,2026,BMC medicine,cc by,3,0,,prospective,-12,overdue,,no,COMPLETED
+PMC13487162,NCT04156035,2026,Translational psychiatry,cc by,1,0,,prospective,-139,overdue,,no,COMPLETED
+PMC13486459,NCT04827927,2026,Intensive care medicine experimental,cc by,3,0,,prospective,-98,overdue,,no,COMPLETED
+PMC13483751,NCT05758961,2026,Journal of medical Internet research,cc by,3,0,,retrospective,139,within_12m_or_active,,no,RECRUITING
+PMC13481490,NCT06123845,2026,European journal of pediatrics,cc by,3,1,pvalue_from_2x2_mismatch,retrospective,1663,unknown_status,,no,UNKNOWN
+PMC13481313,NCT05227677,2026,Journal of diabetes,cc by,1,0,,prospective,-200,on_time,302,no,COMPLETED
+PMC13476574,NCT03972488,2026,EClinicalMedicine,cc by,3,0,,prospective,-229,on_time,366,no,ACTIVE_NOT_RECRUITING
+PMC13476933,NCT06662955,2026,Knee surgery & related research,cc by,3,0,,prospective,5,within_12m_or_active,,no,RECRUITING
+PMC13474692,NCT05941793,2026,Journal of biomedical science,cc by,2,0,,prospective,-62,overdue,,no,COMPLETED
+PMC13476000,NCT07003217,2026,JMIR medical education,cc by,6,0,,unknown,,within_12m_or_active,,no,
+PMC13476843,NCT04940988,2026,JAMA health forum,cc by,2,0,,retrospective,120,overdue,,no,COMPLETED
+PMC13473623,NCT06569355,2026,Signal transduction and targeted therapy,cc by,3,0,,after_completion,237,overdue,,no,COMPLETED
+PMC13472624,NCT06506851,2026,JMIR medical education,cc by,4,0,,after_completion,331,overdue,,no,COMPLETED
+PMC13463982,NCT05851651,2026,EClinicalMedicine,cc by,6,7,total_arm_sum_mismatch,prospective,-23,overdue,,no,COMPLETED
+PMC13463752,NCT03801174,2026,Obesity science & practice,cc by,2,0,,prospective,-12,on_time,329,no,COMPLETED
+PMC13466756,NCT04731168,2026,Journal of clinical medicine,cc by,5,1,clinical_scale_out_of_bounds,prospective,-7,overdue,,no,COMPLETED
+PMC13465354,NCT07457112,2026,"Healthcare (Basel, Switzerland)",cc by,8,5,pvalue_out_of_bounds,after_completion,818,overdue,,no,COMPLETED
+PMC13465558,NCT06480409,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,after_completion,385,overdue,,no,COMPLETED
+PMC13468382,NCT07411482,2026,Nutrients,cc by,3,0,,retrospective,761,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13475968,NCT06056089,2026,PLoS medicine,cc by,4,0,,prospective,-17,unknown_status,,no,UNKNOWN
+PMC13463164,NCT04617938,2026,JAMA network open,cc by,2,0,,prospective,-28,on_time,383,no,COMPLETED
+PMC13453948,NCT04340076,2026,The Lancet regional health. Europe,cc by,3,0,,prospective,-153,overdue,,no,COMPLETED
+PMC13457751,NCT04475783,2026,CVIR endovascular,cc by,2,4,n_gt_N|n_pct_mismatch,prospective,-273,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13740161,NCT06468501,2026,Public health nutrition,cc by,4,0,,prospective,-20,overdue,,no,COMPLETED
+PMC13451934,NCT02299596,2026,Cancer medicine,cc by,3,0,,prospective,-45,overdue,,no,COMPLETED
+PMC13451009,NCT06392178,2026,JMIR diabetes,cc by,3,0,,prospective,9,unknown_status,,no,UNKNOWN
+PMC13451256,NCT05985343,2026,Hernia : the journal of hernias and abdominal wall surgery,cc by,3,0,,prospective,-167,overdue,,no,COMPLETED
+PMC13448778,NCT05291234,2026,Alzheimer's & dementia : the journal of the Alzheimer's Association,cc by,3,0,,unknown,,within_12m_or_active,,no,
+PMC13445531,NCT05066997,2026,EClinicalMedicine,cc by,5,0,,prospective,-47,within_12m_or_active,,no,COMPLETED
+PMC13442497,NCT03281447,2026,Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer,cc by,4,0,,retrospective,563,overdue,,no,COMPLETED
+PMC13444838,NCT03279276,2026,Acta orthopaedica,cc by,2,0,,prospective,-274,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13444159,NCT04244864,2026,BJPsych open,cc by,4,1,total_mean_impossible,prospective,-16,overdue,,no,COMPLETED
+PMC13436849,NCT04595084,2026,JMIR mental health,cc by,6,0,,prospective,-147,overdue,,no,COMPLETED
+PMC13436797,NCT04968275,2026,JMIR formative research,cc by,3,0,,prospective,-45,overdue,,no,COMPLETED
+PMC13430271,NCT05748925,2026,Clinical kidney journal,cc by,7,1,pvalue_from_mean_sd_mismatch,retrospective,140,on_time,307,no,COMPLETED
+PMC13433827,NCT05104073,2026,Pediatric obesity,cc by,3,0,,prospective,-101,on_time,310,no,COMPLETED
+PMC13870644,NCT02591134,2026,The British journal of nutrition,cc by,3,0,,prospective,-252,overdue,,no,COMPLETED
+PMC13432248,NCT04685824,2026,JMIR rehabilitation and assistive technologies,cc by,5,1,ci_order_inverted,prospective,-274,within_12m_or_active,,no,TERMINATED
+PMC13433421,NCT04491110,2026,Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer,cc by,3,0,,prospective,-50,overdue,,no,COMPLETED
+PMC13870840,NCT05016596,2026,The British journal of nutrition,cc by,1,0,,prospective,-111,overdue,,no,COMPLETED
+PMC13420529,NCT04153682,2026,JAC-antimicrobial resistance,cc by,5,9,n_pct_mismatch,prospective,-172,overdue,,no,COMPLETED
+PMC13416232,NCT03202667,2026,Journal of neuroendocrinology,cc by,1,0,,prospective,-171,overdue,,no,COMPLETED
+PMC13402931,NCT04242992,2026,Journal of the International AIDS Society,cc by,3,0,,prospective,-659,on_time,229,no,COMPLETED
+PMC13395513,NCT03521076,2026,Pain reports,cc by,5,0,,prospective,-150,overdue,,no,COMPLETED
+PMC13393670,NCT06154265,2026,JACC. Advances,cc by,1,0,,unknown,,within_12m_or_active,,no,
+PMC13380974,NCT05715242,2026,Obesity science & practice,cc by,4,0,,prospective,-312,on_time,366,no,COMPLETED
+PMC13451609,NCT03942783,2026,"Rheumatology (Oxford, England)",cc by,5,0,,prospective,-195,overdue,,no,COMPLETED
+PMC13370102,NCT07035626,2026,MedComm,cc by,2,0,,prospective,-17,within_12m_or_active,,no,RECRUITING
+PMC13365355,NCT04953936,2026,"Journal of cachexia, sarcopenia and muscle",cc by,2,0,,prospective,-100,unknown_status,,no,UNKNOWN
+PMC13351398,NCT05223491,2026,European urology open science,cc by,3,0,,prospective,-69,overdue,,no,COMPLETED
+PMC13457244,NCT03283982,2026,Surgical endoscopy,cc by,3,0,,prospective,-3,late,465,no,COMPLETED
+PMC13339927,NCT05102253,2026,General psychiatry,cc by,2,0,,prospective,-289,overdue,,no,COMPLETED
+PMC13562170,NCT02923843,2026,European geriatric medicine,cc by,4,2,ci_order_inverted|estimate_outside_ci,prospective,-36,overdue,,no,COMPLETED
+PMC13332803,NCT04077580,2026,JAC-antimicrobial resistance,cc by,5,0,,unknown,,within_12m_or_active,,no,
+PMC13332415,NCT06842628,2026,Applied psychology. Health and well-being,cc by,6,0,,prospective,-11,overdue,,no,COMPLETED
+PMC13385239,NCT03680755,2026,Journal of behavioral medicine,cc by,1,0,,prospective,-328,on_time,201,no,COMPLETED
+PMC13746994,NCT04048824,2026,Journal of anxiety disorders,cc by,1,0,,retrospective,1200,overdue,,no,COMPLETED
+PMC13310756,NCT04613713,2026,Sexual medicine,cc by,2,4,total_arm_sum_mismatch,prospective,-67,unknown_status,,no,UNKNOWN
+PMC13472961,NCT06400823,2026,Nature medicine,cc by,6,0,,prospective,-3,unknown_status,,no,UNKNOWN
+PMC13291393,NCT05045196,2026,Journal of family nursing,cc by,4,0,,prospective,-672,overdue,,no,COMPLETED
+PMC13272180,NCT05841498,2026,The Lancet regional health. Europe,cc by,3,0,,prospective,-13,overdue,,no,COMPLETED
+PMC13555522,NCT03268902,2026,The American journal of clinical nutrition,cc by,2,0,,prospective,-7,overdue,,no,COMPLETED
+PMC13457248,NCT06976320,2026,Surgical endoscopy,cc by,3,0,,prospective,-123,within_12m_or_active,,no,RECRUITING
+PMC13461968,NCT02406222,2026,British journal of haematology,cc by,3,0,,prospective,-377,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13371414,NCT06074861,2026,Journal of clinical periodontology,cc by,3,1,clinical_scale_out_of_bounds,prospective,-68,overdue,,no,COMPLETED
+PMC13235475,NCT06028126,2026,Lancet regional health. Americas,cc by,2,0,,prospective,-31,within_12m_or_active,,no,COMPLETED
+PMC13472939,NCT06309992,2026,Nature medicine,cc by,6,0,,prospective,-25,overdue,,no,COMPLETED
+PMC13503406,NCT06731777,2026,Naunyn-Schmiedeberg's archives of pharmacology,cc by,3,0,,after_completion,704,overdue,,no,COMPLETED
+PMC13472849,NCT06693843,2026,Nature medicine,cc by,9,8,clinical_scale_out_of_bounds|sbp_dbp_inverted,prospective,18,overdue,,no,COMPLETED
+PMC13446205,NCT03834363,2026,The European respiratory journal,cc by,4,1,n_pct_mismatch,prospective,-308,overdue,,no,COMPLETED
+PMC13341412,NCT04230655,2026,"Diabetes, obesity & metabolism",cc by,2,0,,prospective,20,unknown_status,,no,UNKNOWN
+PMC13341373,NCT04076800,2026,"Diabetes, obesity & metabolism",cc by,1,0,,unknown,,within_12m_or_active,,no,
+PMC13341371,NCT06419907,2026,"Diabetes, obesity & metabolism",cc by,2,5,n_pct_mismatch|total_arm_sum_mismatch,prospective,-7,on_time,41,no,COMPLETED
+PMC13356485,NCT03045965,2026,Acta obstetricia et gynecologica Scandinavica,cc by,1,0,,prospective,-136,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13313571,NCT06014177,2026,Annals of emergency medicine,cc by,2,0,,prospective,-22,overdue,,no,COMPLETED
+PMC13450548,NCT06475703,2026,The Journal of hospital infection,cc by,1,0,,prospective,-117,overdue,,no,COMPLETED
+PMC13357871,NCT02505126,2026,"Addiction (Abingdon, England)",cc by,5,0,,prospective,-131,overdue,,no,COMPLETED
+PMC13424664,NCT05321420,2026,American journal of respiratory and critical care medicine,cc by,2,0,,prospective,-111,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13391811,NCT04270838,2026,The Lancet. Infectious diseases,cc by,3,0,,prospective,-738,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13588878,NCT06245928,2026,Irish journal of medical science,cc by,3,4,pvalue_from_mean_sd_mismatch,prospective,29,overdue,,no,COMPLETED
+PMC13341897,NCT03884049,2026,European radiology,cc by,4,0,,prospective,-78,overdue,,no,COMPLETED
+PMC13369226,NCT05153707,2026,International journal of clinical pharmacy,cc by,4,0,,after_completion,314,overdue,,no,COMPLETED
+PMC13703875,NCT03548896,2026,Journal of periodontal research,cc by,1,0,,retrospective,727,unknown_status,,no,UNKNOWN
+PMC13364697,NCT06165445,2026,Molecular psychiatry,cc by,2,0,,after_completion,906,overdue,,no,COMPLETED
+PMC13494196,NCT05018988,2026,The Journal of nutrition,cc by,2,7,clinical_scale_out_of_bounds|pvalue_from_mean_sd_mismatch|total_mean_impossible,retrospective,655,unknown_status,,no,UNKNOWN
+PMC13466951,NCT03771066,2026,The Journal of clinical endocrinology and metabolism,cc by,3,0,,prospective,-26,overdue,,no,COMPLETED
+PMC13479616,NCT03750110,2026,Thorax,cc by,4,1,total_arm_sum_mismatch,retrospective,443,overdue,,no,COMPLETED
+PMC13428070,NCT05704322,2026,Clinical rehabilitation,cc by,5,12,n_gt_N,prospective,-88,overdue,,no,COMPLETED
+PMC13518088,NCT03819153,2026,"Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",cc by,1,0,,prospective,-150,on_time,362,no,COMPLETED
+PMC13394916,NCT03385278,2026,Annals of clinical and translational neurology,cc by,1,1,statcheck_p_mismatch,retrospective,937,unknown_status,,no,UNKNOWN
+PMC13182863,NCT01653535,2026,"Journal of child psychology and psychiatry, and allied disciplines",cc by,1,0,,retrospective,7808,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13432472,NCT04151251,2026,Journal of hospital medicine,cc by,1,0,,prospective,-72,overdue,,no,COMPLETED
+PMC13461868,NCT05475145,2026,European archives of paediatric dentistry : official journal of the European Academy of Paediatric Dentistry,cc by,4,0,,after_completion,2692,overdue,,no,COMPLETED
+PMC13420951,NCT04335643,2026,Arthritis care & research,cc by,5,0,,prospective,-159,overdue,,no,COMPLETED
+PMC13260746,NCT03226730,2026,Violence against women,cc by,6,3,n_pct_mismatch,retrospective,159,overdue,,yes,COMPLETED
+PMC13676569,NCT03128333,2026,Journal of cancer survivorship : research and practice,cc by,1,0,,prospective,-1,overdue,,no,COMPLETED
+PMC13676537,NCT05253872,2026,Journal of cancer survivorship : research and practice,cc by,2,0,,prospective,-44,within_12m_or_active,,no,RECRUITING
+PMC13676532,NCT05064670,2026,Journal of cancer survivorship : research and practice,cc by,2,0,,prospective,-111,overdue,,no,COMPLETED
+PMC13676487,NCT05409664,2026,Journal of cancer survivorship : research and practice,cc by,4,0,,prospective,-182,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13358003,NCT06522984,2026,Journal of cosmetic dermatology,cc by,3,0,,retrospective,44,unknown_status,,no,UNKNOWN
+PMC13746423,NCT06831812,2026,Molecular neurodegeneration,cc by,2,0,,retrospective,245,on_time,59,no,COMPLETED
+PMC13721326,NCT04523064,2026,Diabetology & metabolic syndrome,cc by,6,0,,prospective,-35,overdue,,no,COMPLETED
+PMC13689214,NCT06821022,2026,BMC medical education,cc by,6,0,,retrospective,357,within_12m_or_active,,no,COMPLETED
+PMC13688725,NCT05512910,2026,BMC medicine,cc by,2,0,,prospective,-198,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13680861,NCT03552627,2026,Anaesthesia reports,cc by,1,0,,retrospective,89,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13685177,NCT03560375,2026,BMC geriatrics,cc by,3,0,,prospective,-3,overdue,,no,COMPLETED
+PMC13660616,NCT05217706,2026,The western journal of emergency medicine,cc by,4,1,pvalue_from_2x2_mismatch,prospective,-76,unknown_status,,no,UNKNOWN
+PMC13647784,NCT05643040,2026,BMC anesthesiology,cc by,2,0,,retrospective,83,overdue,,no,COMPLETED
+PMC13507540,NCT02740335,2026,Research and practice in thrombosis and haemostasis,cc by,1,0,,prospective,-429,on_time,246,no,COMPLETED
+PMC13515254,NCT04143633,2026,Microorganisms,cc by,3,0,,retrospective,605,unknown_status,,no,UNKNOWN
+PMC13516096,NCT07109609,2026,Pharmaceutics,cc by,5,1,iqr_order_inverted,prospective,-18,within_12m_or_active,,no,ENROLLING_BY_INVITATION
+PMC13514734,NCT05488951,2026,"Life (Basel, Switzerland)",cc by,2,4,n_pct_mismatch,prospective,27,unknown_status,,no,UNKNOWN
+PMC13514487,NCT07406386,2026,"Life (Basel, Switzerland)",cc by,7,0,,after_completion,1403,overdue,,no,COMPLETED
+PMC13511528,NCT05744167,2026,Brain sciences,cc by,8,0,,prospective,-37,overdue,,no,COMPLETED
+PMC13505169,NCT05751135,2026,Journal of neuroengineering and rehabilitation,cc by,7,0,,prospective,-11,overdue,,no,COMPLETED
+PMC13482983,NCT04324515,2026,BJS open,cc by,5,0,,retrospective,615,unknown_status,,no,UNKNOWN
+PMC13466862,NCT06035757,2026,Journal of clinical medicine,cc by,3,1,pvalue_from_mean_sd_mismatch,prospective,-86,within_12m_or_active,,no,COMPLETED
+PMC13466347,NCT07261007,2026,Journal of clinical medicine,cc by,4,12,pvalue_out_of_bounds|statcheck_p_mismatch,prospective,-12,within_12m_or_active,,no,COMPLETED
+PMC13467512,NCT07061041,2026,Journal of clinical medicine,cc by,4,0,,prospective,0,overdue,,no,COMPLETED
+PMC13465557,NCT06891411,2026,"Healthcare (Basel, Switzerland)",cc by,2,0,,unknown,,within_12m_or_active,,no,
+PMC13468203,NCT02804061,2026,Nutrients,cc by,3,1,statcheck_inequality_violation,prospective,-17,overdue,,no,COMPLETED
+PMC13468337,NCT06389851,2026,Nutrients,cc by,5,0,,prospective,-27,overdue,,no,COMPLETED
+PMC13467743,NCT07641075,2026,Nutrients,cc by,3,0,,after_completion,323,within_12m_or_active,,no,RECRUITING
+PMC13452469,NCT05426278,2026,Cureus,cc by,5,0,,prospective,-113,unknown_status,,no,UNKNOWN
+PMC13448022,NCT04128956,2026,Research and practice in thrombosis and haemostasis,cc by,3,1,estimate_outside_ci,prospective,-149,within_12m_or_active,,no,TERMINATED
+PMC13436816,NCT02550769,2026,BJS open,cc by,3,0,,retrospective,152,overdue,,no,COMPLETED
+PMC13425793,NCT06604325,2026,Cureus,cc by,7,0,,prospective,-14,unknown_status,,no,UNKNOWN
+PMC13425768,NCT04080817,2026,Neurological research and practice,cc by,4,0,,unknown,,within_12m_or_active,,no,
+PMC13424636,NCT05461755,2026,Lasers in medical science,cc by,5,0,,prospective,-131,overdue,,no,COMPLETED
+PMC13424140,NCT06271850,2026,Scientific reports,cc by,5,0,,prospective,-5,overdue,,no,COMPLETED
+PMC13424660,NCT05619653,2026,Nature communications,cc by,3,0,,prospective,-28,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13415881,NCT05801042,2026,Communications medicine,cc by,2,1,statcheck_p_mismatch,prospective,3,overdue,,no,COMPLETED
+PMC13412010,NCT04755816,2026,JMIR mHealth and uHealth,cc by,2,0,,prospective,-138,on_time,364,no,TERMINATED
+PMC13382324,NCT05591625,2026,EClinicalMedicine,cc by,5,0,,prospective,-137,unknown_status,,no,UNKNOWN
+PMC13384052,NCT04388865,2026,Crohn's & colitis 360,cc by,6,0,,prospective,-292,overdue,,no,COMPLETED
+PMC13404777,NCT05107700,2026,Pulmonary circulation,cc by,2,0,,prospective,-6,overdue,,no,COMPLETED
+PMC13414551,NCT07126717,2026,"Pharmaceuticals (Basel, Switzerland)",cc by,5,0,,after_completion,91,overdue,,no,COMPLETED
+PMC13413313,NCT06721182,2026,"Life (Basel, Switzerland)",cc by,4,0,,prospective,-17,overdue,,no,COMPLETED
+PMC13412274,NCT06448104,2026,Journal of clinical medicine,cc by,2,0,,prospective,-95,overdue,,no,COMPLETED
+PMC13412627,NCT07165041,2026,Journal of clinical medicine,cc by,5,1,clinical_scale_out_of_bounds,retrospective,64,within_12m_or_active,,no,COMPLETED
+PMC13412344,NCT05884372,2026,Journal of clinical medicine,cc by,3,0,,prospective,-109,overdue,,no,COMPLETED
+PMC13411469,NCT07157800,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,prospective,-12,overdue,,no,COMPLETED
+PMC13409749,NCT05808244,2026,"Healthcare (Basel, Switzerland)",cc by,5,0,,prospective,-93,overdue,,no,COMPLETED
+PMC13410020,NCT07123883,2026,"Healthcare (Basel, Switzerland)",cc by,2,0,,prospective,-7,overdue,,no,COMPLETED
+PMC13410285,NCT06685302,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,prospective,-84,overdue,,no,COMPLETED
+PMC13411942,NCT03732222,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,prospective,-2,overdue,,no,COMPLETED
+PMC13406210,NCT07628153,2026,Brain sciences,cc by,2,0,,after_completion,1421,overdue,,no,COMPLETED
+PMC13406876,NCT03794388,2026,Cancers,cc by,2,0,,prospective,-134,late,999,no,COMPLETED
+PMC13410065,NCT06813690,2026,International journal of environmental research and public health,cc by,5,0,,prospective,-56,overdue,,no,COMPLETED
+PMC13410496,NCT05733260,2026,International journal of environmental research and public health,cc by,3,0,,prospective,-75,unknown_status,,no,UNKNOWN
+PMC13410259,NCT02450097,2026,International journal of molecular sciences,cc by,3,0,,retrospective,113,overdue,,no,COMPLETED
+PMC13404593,NCT06515028,2026,Biology,cc by,4,0,,prospective,-46,overdue,,no,COMPLETED
+PMC13404200,NCT05275608,2026,"Antioxidants (Basel, Switzerland)",cc by,2,0,,prospective,-259,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13407038,NCT06529484,2026,"Children (Basel, Switzerland)",cc by,4,0,,prospective,-81,overdue,,no,COMPLETED
+PMC13408020,NCT02978729,2026,Alzheimer's & dementia : the journal of the Alzheimer's Association,cc by,6,0,,retrospective,98,overdue,,no,COMPLETED
+PMC13414332,NCT05604586,2026,Metabolites,cc by,5,0,,retrospective,67,overdue,,no,COMPLETED
+PMC13413192,NCT05305209,2026,Journal of personalized medicine,cc by,6,0,,unknown,,within_12m_or_active,,no,
+PMC13406373,NCT05430724,2026,Medicine,cc by,7,0,,prospective,0,overdue,,no,COMPLETED
+PMC13401301,NCT05647460,2026,BMC oral health,cc by,8,0,,retrospective,60,unknown_status,,no,UNKNOWN
+PMC13451870,NCT06664229,2026,JMIR aging,cc by,4,0,,retrospective,73,within_12m_or_active,,no,RECRUITING
+PMC13420154,NCT04453709,2026,Epidemiology and psychiatric sciences,cc by,3,0,,prospective,-420,on_time,359,no,COMPLETED
+PMC13404837,NCT01849575,2026,Open heart,cc by,2,0,,prospective,26,late,880,yes,ACTIVE_NOT_RECRUITING
+PMC13394852,NCT05880498,2026,JMIR AI,cc by,4,0,,retrospective,460,overdue,,no,COMPLETED
+PMC13394866,NCT05070624,2026,Journal of medical Internet research,cc by,5,1,n_pct_mismatch,prospective,-353,overdue,,no,COMPLETED
+PMC13395845,NCT05249946,2026,European journal of nutrition,cc by,2,0,,prospective,0,unknown_status,,no,UNKNOWN
+PMC13559901,NCT07333859,2026,The Turkish journal of gastroenterology : the official journal of Turkish Society of Gastroenterology,cc by,5,0,,prospective,-43,within_12m_or_active,,no,COMPLETED
+PMC13389996,NCT04078685,2026,Heart rhythm O2,cc by,2,7,n_gt_N|pvalue_from_mean_sd_mismatch|total_arm_sum_mismatch|total_sd_impossible,unknown,,within_12m_or_active,,no,
+PMC13673852,NCT06420544,2026,Child and adolescent psychiatry and mental health,cc by,9,0,,prospective,-18,unknown_status,,no,UNKNOWN
+PMC13388443,NCT03069638,2026,European journal of pediatrics,cc by,2,1,n_pct_mismatch,prospective,-43,overdue,,no,COMPLETED
+PMC13500562,NCT04423302,2026,Nature communications,cc by,4,1,clinical_scale_out_of_bounds,prospective,-41,overdue,,no,COMPLETED
+PMC13386768,NCT04583891,2026,JAMA network open,cc by,4,0,,prospective,-398,on_time,394,no,COMPLETED
+PMC13384972,NCT05746676,2026,Clinical oral investigations,cc by,6,0,,retrospective,32,unknown_status,,no,UNKNOWN
+PMC13383524,NCT04557878,2026,BMC oral health,cc by,4,0,,prospective,-21,overdue,,no,COMPLETED
+PMC13397739,NCT05981625,2026,BMC oral health,cc by,5,0,,prospective,-478,overdue,,no,COMPLETED
+PMC13381036,NCT05609981,2026,Age and ageing,cc by,6,0,,prospective,-8,overdue,,no,COMPLETED
+PMC13428202,NCT06786559,2026,JMIR rehabilitation and assistive technologies,cc by,4,0,,prospective,-54,within_12m_or_active,,no,NOT_YET_RECRUITING
+PMC13379729,NCT02687555,2026,Clinical psychology & psychotherapy,cc by,2,0,,prospective,15,overdue,,no,COMPLETED
+PMC13386228,NCT06831682,2026,Journal of rehabilitation medicine,cc by,2,0,,after_completion,710,overdue,,no,COMPLETED
+PMC13422306,NCT06957860,2026,BMC oral health,cc by,4,0,,after_completion,521,overdue,,no,COMPLETED
+PMC13377808,NCT06649760,2026,BMC oral health,cc by,5,0,,prospective,-34,overdue,,no,COMPLETED
+PMC13421665,NCT04522661,2026,Communications medicine,cc by,5,0,,prospective,-364,overdue,,no,COMPLETED
+PMC13374400,NCT03719521,2026,BMJ open,cc by,4,11,clinical_scale_out_of_bounds|n_pct_mismatch,prospective,-166,overdue,,no,COMPLETED
+PMC13562902,NCT06018389,2026,Journal of the American Academy of Child and Adolescent Psychiatry,cc by,3,1,estimate_outside_ci,prospective,15,within_12m_or_active,,no,ENROLLING_BY_INVITATION
+PMC13375207,NCT05264740,2026,JMIR formative research,cc by,1,0,,prospective,-344,on_time,392,no,COMPLETED
+PMC13369291,NCT06160830,2026,Food science & nutrition,cc by,3,0,,prospective,-2,unknown_status,,no,UNKNOWN
+PMC13373461,NCT06093113,2026,Journal of medical Internet research,cc by,4,0,,prospective,-68,unknown_status,,no,UNKNOWN
+PMC13371656,NCT07033403,2026,BMC oral health,cc by,3,0,,prospective,2,overdue,,no,COMPLETED
+PMC13373018,NCT03878316,2026,"Alcohol, clinical & experimental research",cc by,3,0,,prospective,-1203,late,612,no,COMPLETED
+PMC13372267,NCT05343390,2026,JMIR medical education,cc by,3,0,,retrospective,158,on_time,323,no,COMPLETED
+PMC13870763,NCT05118412,2026,The British journal of nutrition,cc by,3,0,,prospective,3,overdue,,no,COMPLETED
+PMC13361092,NCT07251686,2026,"Healthcare (Basel, Switzerland)",cc by,3,7,pvalue_from_mean_sd_mismatch,retrospective,74,overdue,,no,COMPLETED
+PMC13361212,NCT05304338,2026,"Healthcare (Basel, Switzerland)",cc by,5,0,,unknown,,within_12m_or_active,,no,
+PMC13362344,NCT06971809,2026,"Healthcare (Basel, Switzerland)",cc by,5,0,,prospective,-86,overdue,,no,COMPLETED
+PMC13651166,NCT05802680,2026,BMC psychiatry,cc by,1,0,,retrospective,404,within_12m_or_active,,no,RECRUITING
+PMC13416303,NCT06610630,2026,JMIR mHealth and uHealth,cc by,3,0,,prospective,-10,overdue,,no,COMPLETED
+PMC13367532,NCT03902431,2026,JMIR cardio,cc by,2,0,,prospective,-178,overdue,,no,COMPLETED
+PMC13362299,NCT02129244,2026,IJTLD open,cc by,4,3,pvalue_from_2x2_mismatch,prospective,-155,late,1984,no,COMPLETED
+PMC13408465,NCT02021591,2026,Journal of medical Internet research,cc by,4,0,,prospective,-12,overdue,,no,COMPLETED
+PMC13544258,NCT05676515,2026,JBRA assisted reproduction,cc by,1,0,,retrospective,73,overdue,,no,COMPLETED
+PMC13335805,NCT05869656,2026,European heart journal. Digital health,cc by,1,1,n_pct_mismatch,prospective,-7,overdue,,no,COMPLETED
+PMC13355729,NCT06223854,2026,Current developments in nutrition,cc by,1,0,,prospective,-113,overdue,,no,COMPLETED
+PMC13640335,NCT05953233,2026,Trials,cc by,1,0,,prospective,-446,within_12m_or_active,,no,RECRUITING
+PMC13352034,NCT06087822,2026,EClinicalMedicine,cc by,4,0,,prospective,6,overdue,,no,COMPLETED
+PMC13352031,NCT05306145,2026,EClinicalMedicine,cc by,3,0,,prospective,-115,overdue,,no,COMPLETED
+PMC13355147,NCT03590028,2026,JAMA network open,cc by,4,0,,prospective,-102,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13355149,NCT06909019,2026,JAMA health forum,cc by,3,0,,prospective,-6,late,511,no,COMPLETED
+PMC13358805,NCT03489057,2026,Journal of medical Internet research,cc by,6,0,,prospective,-78,late,603,no,COMPLETED
+PMC13349216,NCT04900506,2026,JB & JS open access,cc by,3,0,,prospective,-261,within_12m_or_active,,no,COMPLETED
+PMC13640110,NCT07021157,2026,BMC nephrology,cc by,6,0,,unknown,,within_12m_or_active,,no,
+PMC13358276,NCT03549923,2026,Open heart,cc by,2,1,n_pct_mismatch,prospective,-205,overdue,,no,COMPLETED
+PMC13380035,NCT07380152,2026,The Brazilian journal of infectious diseases : an official publication of the Brazilian Society of Infectious Diseases,cc by,4,1,n_pct_mismatch,after_completion,1212,overdue,,no,COMPLETED
+PMC13870769,NCT06231706,2026,The British journal of nutrition,cc by,3,0,,prospective,-11,overdue,,no,COMPLETED
+PMC13347144,NCT06919588,2026,Brain and behavior,cc by,3,0,,after_completion,366,overdue,,no,COMPLETED
+PMC13345349,NCT04352010,2026,Journal of medical Internet research,cc by,5,1,n_pct_mismatch,prospective,-19,unknown_status,,no,UNKNOWN
+PMC13392536,NCT03826342,2026,Journal of medical Internet research,cc by,4,0,,prospective,-76,on_time,364,no,COMPLETED
+PMC13629078,NCT04461301,2026,BMC geriatrics,cc by,1,0,,prospective,-579,within_12m_or_active,,no,RECRUITING
+PMC13375543,NCT03875209,2026,Nature medicine,cc by,3,0,,prospective,-188,overdue,,no,COMPLETED
+PMC13339846,NCT06452238,2026,BMC anesthesiology,cc by,4,2,pvalue_from_2x2_mismatch,prospective,-13,overdue,,no,COMPLETED
+PMC13338806,NCT05415748,2026,JAMA network open,cc by,2,0,,retrospective,263,late,874,no,COMPLETED
+PMC13330259,NCT04511494,2026,The Lancet regional health. Europe,cc by,1,0,,prospective,-113,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13337218,NCT06402487,2026,Brain : a journal of neurology,cc by,3,2,n_pct_mismatch,prospective,-2,overdue,,no,COMPLETED
+PMC13424000,NCT05721014,2026,Aging clinical and experimental research,cc by,2,0,,retrospective,473,overdue,,no,COMPLETED
+PMC13339401,NCT06570811,2026,BMC pharmacology & toxicology,cc by,7,0,,prospective,8,overdue,,no,COMPLETED
+PMC13617929,NCT03975894,2026,BMC pregnancy and childbirth,cc by,6,0,,prospective,15,unknown_status,,no,UNKNOWN
+PMC13379699,NCT06704984,2026,Journal of medical Internet research,cc by,5,0,,after_completion,619,overdue,,no,COMPLETED
+PMC13385999,NCT05534581,2026,"Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",cc by,3,0,,prospective,-35,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13335151,NCT05635760,2026,Molecular autism,cc by,4,0,,retrospective,53,overdue,,no,COMPLETED
+PMC13425373,NCT03909815,2026,"Lancet (London, England)",cc by,2,0,,prospective,-284,overdue,,no,COMPLETED
+PMC13324886,NCT02879656,2026,Acta orthopaedica,cc by,3,0,,prospective,-555,overdue,,no,COMPLETED
+PMC13320236,NCT04262934,2026,Clinical kidney journal,cc by,3,0,,retrospective,749,unknown_status,,no,UNKNOWN
+PMC13328705,NCT04213820,2026,Translational psychiatry,cc by,2,0,,retrospective,93,unknown_status,,no,UNKNOWN
+PMC13324862,NCT05731570,2026,JAMA network open,cc by,2,0,,prospective,-5,unknown_status,,no,UNKNOWN
+PMC13321463,NCT07152899,2026,European journal of neurology,cc by,2,0,,after_completion,1533,overdue,,no,COMPLETED
+PMC13315694,NCT06119165,2026,Current developments in nutrition,cc by,3,0,,prospective,-35,overdue,,no,COMPLETED
+PMC13316531,NCT06184685,2026,Journal of traditional and complementary medicine,cc by,8,0,,after_completion,776,overdue,,no,COMPLETED
+PMC13308976,NCT06317584,2026,Nursing open,cc by,2,0,,prospective,-66,overdue,,no,COMPLETED
+PMC13375581,NCT03875573,2026,Nature medicine,cc by,2,1,n_pct_mismatch,prospective,-271,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13296589,NCT06117761,2026,Nursing in critical care,cc by,4,4,total_arm_sum_mismatch,prospective,-47,unknown_status,,no,UNKNOWN
+PMC13338770,NCT04878328,2026,The Lancet. Public health,cc by,2,1,n_pct_mismatch,prospective,-349,on_time,372,no,COMPLETED
+PMC13367576,NCT05583097,2026,The British journal of surgery,cc by,2,0,,retrospective,237,overdue,,no,COMPLETED
+PMC13281132,NCT02673931,2026,Acta anaesthesiologica Scandinavica,cc by,3,0,,prospective,-57,unknown_status,,no,UNKNOWN
+PMC13311466,NCT04557124,2026,Journal of the International Neuropsychological Society : JINS,cc by,5,1,ci_implied_pvalue_mismatch,prospective,-78,on_time,121,no,COMPLETED
+PMC13369221,NCT06768593,2026,Surgical endoscopy,cc by,4,0,,prospective,-21,overdue,,no,COMPLETED
+PMC13375643,NCT05355337,2026,Nature medicine,cc by,4,0,,prospective,-295,overdue,,no,COMPLETED
+PMC13323217,NCT04788316,2026,Obesity surgery,cc by,1,0,,prospective,-750,overdue,,no,COMPLETED
+PMC13309206,NCT05456932,2026,Alimentary pharmacology & therapeutics,cc by,4,5,n_pct_mismatch|total_arm_sum_mismatch,prospective,-101,unknown_status,,no,UNKNOWN
+PMC13375528,NCT06445075,2026,Nature medicine,cc by,3,0,,prospective,1,overdue,,no,COMPLETED
+PMC13494189,NCT03401970,2026,The Journal of nutrition,cc by,2,0,,prospective,-133,overdue,,no,COMPLETED
+PMC13224353,NCT06229002,2026,Biological psychiatry global open science,cc by,2,0,,prospective,-35,within_12m_or_active,,no,RECRUITING
+PMC13375533,NCT05073835,2026,Nature medicine,cc by,4,2,clinical_scale_out_of_bounds|total_sd_impossible,prospective,-412,late,434,no,COMPLETED
+PMC13388518,NCT06917222,2026,European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery,cc by,3,0,,prospective,-30,within_12m_or_active,,no,RECRUITING
+PMC13186012,NCT02558647,2026,The Lancet regional health. Europe,cc by,3,0,,prospective,-131,unknown_status,,no,UNKNOWN
+PMC13494203,NCT03037294,2026,The American journal of clinical nutrition,cc by,4,0,,prospective,23,overdue,,no,COMPLETED
+PMC13494188,NCT03235804,2026,The Journal of nutrition,cc by,1,0,,prospective,-613,overdue,,yes,COMPLETED
+PMC13375639,NCT03669367,2026,Nature medicine,cc by,2,0,,prospective,-312,overdue,,no,COMPLETED
+PMC13375559,NCT06584916,2026,Nature medicine,cc by,2,0,,prospective,-10,on_time,363,no,COMPLETED
+PMC13537269,NCT05184452,2026,The lancet. HIV,cc by,3,0,,prospective,-20,on_time,337,no,COMPLETED
+PMC13156677,NCT05318612,2026,The Lancet regional health. Europe,cc by,4,34,n_gt_N|n_pct_mismatch,prospective,-16,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13375544,NCT05350969,2026,Nature medicine,cc by,6,0,,prospective,-82,late,581,no,COMPLETED
+PMC13494108,NCT03708419,2026,The American journal of clinical nutrition,cc by,3,2,duplicate_data_arm_block,prospective,-40,overdue,,no,COMPLETED
+PMC13494192,NCT05166980,2026,The Journal of nutrition,cc by,3,0,,prospective,-301,overdue,,no,COMPLETED
+PMC13323928,NCT02948309,2026,Palliative medicine,cc by,4,0,,retrospective,104,overdue,,no,COMPLETED
+PMC13308974,NCT03770962,2026,Acta obstetricia et gynecologica Scandinavica,cc by,5,0,,prospective,-12,overdue,,no,COMPLETED
+PMC13378775,NCT04544618,2026,Journal of surgical oncology,cc by,1,2,statcheck_p_mismatch,prospective,-469,overdue,,no,COMPLETED
+PMC13338647,NCT05324709,2026,Journal of adolescence,cc by,4,0,,prospective,-32,overdue,,no,COMPLETED
+PMC13242453,NCT01774019,2026,Annals of surgical oncology,cc by,2,0,,prospective,-141,on_time,359,no,COMPLETED
+PMC13242391,NCT05942118,2026,Annals of surgical oncology,cc by,5,0,,prospective,23,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13157145,NCT06667570,2026,Journal of vascular surgery. Venous and lymphatic disorders,cc by,2,0,,prospective,3,overdue,,no,COMPLETED
+PMC13531501,NCT05636358,2026,The British journal of general practice : the journal of the Royal College of General Practitioners,cc by,3,0,,retrospective,619,overdue,,no,COMPLETED
+PMC13393121,NCT04636437,2026,Clinical infectious diseases : an official publication of the Infectious Diseases Society of America,cc by,1,0,,prospective,-256,on_time,236,no,COMPLETED
+PMC13259595,NCT05326386,2026,American heart journal,cc by,3,0,,prospective,-175,overdue,,no,COMPLETED
+PMC13451404,NCT06525454,2026,Journal of endocrinological investigation,cc by,3,0,,prospective,-14,overdue,,no,COMPLETED
+PMC13380390,NCT06177119,2026,Journal of periodontology,cc by,2,0,,after_completion,4332,unknown_status,,no,UNKNOWN
+PMC13357506,NCT03589989,2026,Sleep,cc by,4,0,,prospective,-27,overdue,,no,COMPLETED
+PMC13388483,NCT04122716,2026,"Sports medicine (Auckland, N.Z.)",cc by,4,5,n_gt_N,retrospective,687,unknown_status,,no,UNKNOWN
+PMC13479204,NCT04230369,2026,Thorax,cc by,2,4,n_pct_mismatch,prospective,-53,unknown_status,,no,UNKNOWN
+PMC13265620,NCT01723852,2026,"Journal of child psychology and psychiatry, and allied disciplines",cc by,4,0,,prospective,-56,overdue,,no,COMPLETED
+PMC13329190,NCT03022812,2026,"Pain medicine (Malden, Mass.)",cc by,4,0,,prospective,-107,overdue,,no,COMPLETED
+PMC13290052,NCT03192020,2026,Plastic and reconstructive surgery,cc by,3,0,,prospective,-99,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13727967,NCT06377605,2026,Anesthesiology and pain medicine,cc by,2,0,,retrospective,38,overdue,,no,COMPLETED
+PMC13425177,NCT02505542,2026,EULAR rheumatology open,cc by,2,0,,prospective,15,on_time,390,no,COMPLETED
+PMC13419868,NCT05951803,2026,Cureus,cc by,4,0,,prospective,-1,unknown_status,,no,UNKNOWN
+PMC13414605,NCT07565766,2026,"Pharmaceuticals (Basel, Switzerland)",cc by,2,0,,after_completion,4833,overdue,,no,COMPLETED
+PMC13413098,NCT06485349,2026,"Life (Basel, Switzerland)",cc by,1,0,,prospective,-124,unknown_status,,no,UNKNOWN
+PMC13414403,NCT03905551,2026,"Medicina (Kaunas, Lithuania)",cc by,5,0,,after_completion,1517,overdue,,no,COMPLETED
+PMC13431325,NCT07418892,2026,"Sports (Basel, Switzerland)",cc by,5,0,,after_completion,540,overdue,,no,COMPLETED
+PMC13398182,NCT07437521,2026,Journal of functional morphology and kinesiology,cc by,13,0,,retrospective,112,within_12m_or_active,,no,COMPLETED
+PMC13362497,NCT05814601,2026,Journal of clinical medicine,cc by,4,0,,prospective,-62,unknown_status,,no,UNKNOWN
+PMC13362070,NCT05345613,2026,Journal of clinical medicine,cc by,5,0,,prospective,-21,within_12m_or_active,,no,RECRUITING
+PMC13361744,NCT03826615,2026,Journal of clinical medicine,cc by,3,0,,prospective,-2,overdue,,no,COMPLETED
+PMC13361619,NCT07040878,2026,Journal of clinical medicine,cc by,2,0,,retrospective,33,within_12m_or_active,,no,RECRUITING
+PMC13361183,NCT05988827,2026,Journal of clinical medicine,cc by,2,1,pvalue_from_mean_sd_mismatch,prospective,-42,overdue,,no,COMPLETED
+PMC13362693,NCT06875674,2026,Nutrients,cc by,5,1,clinical_scale_out_of_bounds,after_completion,365,overdue,,no,COMPLETED
+PMC13363438,NCT04453150,2026,Nutrients,cc by,3,0,,retrospective,86,overdue,,no,COMPLETED
+PMC13361664,NCT07410897,2026,"Healthcare (Basel, Switzerland)",cc by,3,1,clinical_scale_out_of_bounds,retrospective,68,within_12m_or_active,,no,COMPLETED
+PMC13362167,NCT05888727,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,prospective,-257,on_time,234,no,COMPLETED
+PMC13433490,NCT03331744,2026,World journal of pediatrics : WJP,cc by,3,0,,prospective,6,unknown_status,,no,UNKNOWN
+PMC13333259,NCT06981572,2026,Cureus,cc by,5,1,n_pct_mismatch,prospective,27,overdue,,no,COMPLETED
+PMC13355881,NCT07417020,2026,Cureus,cc by,2,0,,after_completion,711,overdue,,no,COMPLETED
+PMC13317045,NCT06756074,2026,World journal of surgical oncology,cc by,7,0,,prospective,-22,within_12m_or_active,,no,RECRUITING
+PMC13318208,NCT04192409,2026,Journal of medical Internet research,cc by,3,1,statcheck_p_mismatch,prospective,-63,overdue,,no,COMPLETED
+PMC13319172,NCT05325151,2026,Cancer causes & control : CCC,cc by,2,0,,prospective,-69,within_12m_or_active,,no,COMPLETED
+PMC13554476,NCT06117072,2026,The Turkish journal of gastroenterology : the official journal of Turkish Society of Gastroenterology,cc by,4,7,clinical_scale_out_of_bounds|estimate_outside_ci,after_completion,1571,overdue,,no,COMPLETED
+PMC13591857,NCT05313581,2026,Child and adolescent psychiatry and mental health,cc by,2,1,clinical_scale_out_of_bounds,prospective,-8,overdue,,no,COMPLETED
+PMC13365888,NCT04624139,2026,Journal of medical Internet research,cc by,3,0,,prospective,-2,overdue,,no,COMPLETED
+PMC13315490,NCT07182370,2026,European journal of nutrition,cc by,1,0,,after_completion,596,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13309811,NCT06882551,2026,Pakistan journal of medical sciences,cc by,3,0,,after_completion,589,overdue,,no,COMPLETED
+PMC13576222,NCT03463772,2026,Journal of ovarian research,cc by,3,0,,prospective,-46,unknown_status,,no,UNKNOWN
+PMC13313725,NCT05371600,2026,Medicine,cc by,3,2,pvalue_from_mean_sd_mismatch|total_sd_impossible,prospective,-207,overdue,,no,COMPLETED
+PMC13573375,NCT07111611,2026,BMC pediatrics,cc by,3,0,,after_completion,2701,overdue,,no,COMPLETED
+PMC13672788,NCT04964999,2026,NPJ microgravity,cc by,6,0,,prospective,-67,unknown_status,,no,UNKNOWN
+PMC13308909,NCT06382441,2026,Journal of medical Internet research,cc by,6,0,,retrospective,125,overdue,,no,COMPLETED
+PMC13305237,NCT03408119,2026,Nutrients,cc by,2,0,,retrospective,50,overdue,,no,COMPLETED
+PMC13305044,NCT05971992,2026,Nutrients,cc by,5,0,,retrospective,162,overdue,,no,COMPLETED
+PMC13304964,NCT07109843,2026,Nutrients,cc by,2,0,,prospective,-32,within_12m_or_active,,no,RECRUITING
+PMC13304370,NCT07598305,2026,"Medicina (Kaunas, Lithuania)",cc by,3,0,,after_completion,1615,overdue,,no,COMPLETED
+PMC13301730,NCT04758065,2026,Journal of clinical medicine,cc by,4,0,,prospective,-21,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING
+PMC13301032,NCT07542236,2026,"Life (Basel, Switzerland)",cc by,2,0,,after_completion,89,within_12m_or_active,,no,COMPLETED
+PMC13299292,NCT06673147,2026,"Healthcare (Basel, Switzerland)",cc by,3,0,,prospective,-4,overdue,,no,COMPLETED
+PMC13298204,NCT04856501,2026,"Children (Basel, Switzerland)",cc by,4,1,statcheck_p_mismatch,retrospective,255,within_12m_or_active,,no,RECRUITING
+PMC13300477,NCT07201116,2026,International journal of environmental research and public health,cc by,6,0,,retrospective,299,overdue,,no,COMPLETED
+PMC13299741,NCT07439900,2026,"Healthcare (Basel, Switzerland)",cc by,4,1,statcheck_p_mismatch,after_completion,711,within_12m_or_active,,no,ACTIVE_NOT_RECRUITING

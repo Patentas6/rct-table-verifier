@@ -14,14 +14,16 @@
   }
 
   // ---------- Tab Navigation ----------
+  function switchTab(targetId) {
+    document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b.dataset.target === targetId));
+    document.querySelectorAll(".panel").forEach((p) => p.classList.toggle("active", p.id === targetId));
+    if (targetId === "panelLedger") loadLedgerOnce();
+  }
+
   document.querySelectorAll(".tab-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
-      document.querySelectorAll(".panel").forEach((p) => p.classList.remove("active"));
-      btn.classList.add("active");
-      document.getElementById(btn.dataset.target).classList.add("active");
-    });
+    btn.addEventListener("click", () => switchTab(btn.dataset.target));
   });
+  document.getElementById("jumpLedgerBtn")?.addEventListener("click", () => switchTab("panelLedger"));
 
   // ---------- Shared Table + Finding Renderer ----------
   function buildCellSeverityMap(findings) {
@@ -362,6 +364,158 @@
     });
   });
 
+  // ---------- View 4: All-of-Medicine 1,000+ RCT Searchable Public Ledger ----------
+  let ledgerData = null;
+  let ledgerLoading = false;
+  let ledgerFilter = "all";
+  let ledgerPage = 1;
+  const LEDGER_PAGE_SIZE = 50;
+
+  function loadLedgerOnce() {
+    if (ledgerData || ledgerLoading) return;
+    ledgerLoading = true;
+    fetch("./ledger_1000.json")
+      .then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      })
+      .then((data) => {
+        ledgerData = data;
+        ledgerLoading = false;
+        renderLedgerKPIs(data.summary);
+        renderLedgerRows();
+      })
+      .catch((err) => {
+        ledgerLoading = false;
+        document.getElementById("ledgerTableWrap").innerHTML = `<div class="finding-card hard_error">Failed to load <code>ledger_1000.json</code>: ${escapeHtml(err.message)}</div>`;
+      });
+  }
+
+  function renderLedgerKPIs(s) {
+    document.getElementById("ledgerKpis").innerHTML = `
+      <div class="kpi-card"><div class="kpi-val">${s.total_rcts}</div><div class="kpi-lbl">Validated RCTs (${s.total_tables} tables)</div></div>
+      <div class="kpi-card"><div class="kpi-val">${s.unique_journals} / ${s.unique_ncts}</div><div class="kpi-lbl">Journals / Unique NCTs</div></div>
+      <div class="kpi-card"><div class="kpi-val crimson">${s.hard_error_papers} (${s.hard_error_rate_pct}%)</div><div class="kpi-lbl">Automated Hard-Error Flags</div></div>
+      <div class="kpi-card"><div class="kpi-val amber">${s.non_prospective} (${s.non_prospective_pct}%)</div><div class="kpi-lbl">Non-Prospective (${s.after_completion} After Comp.)</div></div>
+      <div class="kpi-card"><div class="kpi-val amber">${s.completed_missing_results} / ${s.results_late}</div><div class="kpi-lbl">Overdue &gt;12m / Late Results</div></div>
+    `;
+  }
+
+  function getFilteredLedgerRows() {
+    if (!ledgerData) return [];
+    const q = (document.getElementById("ledgerSearchInput")?.value || "").trim().toLowerCase();
+    return ledgerData.rows.filter((r) => {
+      if (ledgerFilter === "hard_error" && !(r.hard_n > 0)) return false;
+      if (ledgerFilter === "after_completion" && r.reg_timing !== "after_completion") return false;
+      if (ledgerFilter === "retrospective" && r.reg_timing !== "retrospective") return false;
+      if (ledgerFilter === "overdue" && r.res_status !== "overdue") return false;
+      if (ledgerFilter === "late" && r.res_status !== "late") return false;
+      if (ledgerFilter === "po_missing" && !r.po_missing) return false;
+      if (q) {
+        const hay = `${r.pmcid} ${r.nct} ${r.journal} ${r.title}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderLedgerRows() {
+    if (!ledgerData) return;
+    const filtered = getFilteredLedgerRows();
+    const totalPages = Math.max(1, Math.ceil(filtered.length / LEDGER_PAGE_SIZE));
+    if (ledgerPage > totalPages) ledgerPage = totalPages;
+    if (ledgerPage < 1) ledgerPage = 1;
+    const start = (ledgerPage - 1) * LEDGER_PAGE_SIZE;
+    const slice = filtered.slice(start, start + LEDGER_PAGE_SIZE);
+
+    document.getElementById("ledgerMatchCount").textContent = `${filtered.length} / ${ledgerData.rows.length} RCTs`;
+    document.getElementById("ledgerPageInfo").textContent = `Page ${ledgerPage} of ${totalPages}`;
+    document.getElementById("ledgerPrevBtn").disabled = ledgerPage <= 1;
+    document.getElementById("ledgerNextBtn").disabled = ledgerPage >= totalPages;
+
+    const timingLabel = (r) => {
+      if (r.reg_timing === "after_completion") return `<span class="sev-badge hard_error">After Comp.</span>`;
+      if (r.reg_timing === "retrospective") return `<span class="sev-badge soft_check">Retro (+${r.reg_delay ?? "?"}d)</span>`;
+      if (r.reg_timing === "prospective") return `<span class="sev-badge clean">Prospective</span>`;
+      return `<span class="muted">Unknown</span>`;
+    };
+
+    const resLabel = (r) => {
+      if (r.res_status === "overdue") return `<span class="sev-badge soft_check">Overdue &gt;12m</span>`;
+      if (r.res_status === "late") return `<span class="sev-badge soft_check">Late (+${r.res_delay ?? "?"}d)</span>`;
+      if (r.res_status === "on_time") return `<span class="sev-badge clean">On Time</span>`;
+      if (r.res_status === "unknown_status") return `<span class="muted">UNKNOWN</span>`;
+      return `<span class="muted">Active/&lt;12m</span>`;
+    };
+
+    let html = `<table class="audit-table"><thead><tr>
+      <th>PMCID</th><th>NCT</th><th>Journal (Year)</th><th>Title</th><th>Tbl</th><th>Hard Flags</th><th>Reg. Timing</th><th>Results</th><th>Inspect Live</th>
+    </tr></thead><tbody>`;
+    if (!slice.length) {
+      html += `<tr><td colspan="9" style="text-align:center;padding:18px;color:#475569;">No trials match the current filter/search.</td></tr>`;
+    } else {
+      for (const r of slice) {
+        const hardBadge = r.hard_n > 0
+          ? `<span class="sev-badge hard_error">${r.hard_n}</span> <span class="mono" style="font-size:0.75rem;">${escapeHtml(r.hard_ids.slice(0, 2).join(", "))}</span>`
+          : `<span class="muted">0</span>`;
+        html += `<tr>
+          <td class="mono"><a href="https://pmc.ncbi.nlm.nih.gov/articles/${encodeURIComponent(r.pmcid)}/" target="_blank" rel="noopener">${escapeHtml(r.pmcid)}</a></td>
+          <td class="mono"><a href="https://clinicaltrials.gov/study/${encodeURIComponent(r.nct)}" target="_blank" rel="noopener">${escapeHtml(r.nct)}</a></td>
+          <td>${escapeHtml(r.journal)} <span class="muted">(${escapeHtml(r.year)})</span></td>
+          <td style="max-width:300px;">${escapeHtml(r.title)}</td>
+          <td class="mono">${r.tables}</td>
+          <td>${hardBadge}</td>
+          <td>${timingLabel(r)}</td>
+          <td>${resLabel(r)}${r.po_missing ? ' <span class="sev-badge hard_error">PO Gap</span>' : ""}</td>
+          <td><div style="display:flex;gap:4px;">
+            <button type="button" class="mini-btn ledger-xml-btn" data-pmcid="${escapeHtml(r.pmcid)}">Check XML</button>
+            <button type="button" class="mini-btn ledger-nct-btn" data-nct="${escapeHtml(r.nct)}">Check NCT</button>
+          </div></td>
+        </tr>`;
+      }
+    }
+    html += `</tbody></table>`;
+    const wrap = document.getElementById("ledgerTableWrap");
+    wrap.innerHTML = html;
+
+    wrap.querySelectorAll(".ledger-xml-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        switchTab("panelChecker");
+        document.getElementById("pmcInput").value = btn.dataset.pmcid;
+        document.getElementById("pmcLookupBtn").click();
+      });
+    });
+    wrap.querySelectorAll(".ledger-nct-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        switchTab("panelRegistry");
+        document.getElementById("nctInput").value = btn.dataset.nct;
+        runLiveNctCheck(btn.dataset.nct);
+      });
+    });
+  }
+
+  document.getElementById("ledgerSearchInput")?.addEventListener("input", () => {
+    ledgerPage = 1;
+    renderLedgerRows();
+  });
+  document.querySelectorAll(".ledger-filter-btn[data-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".ledger-filter-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      ledgerFilter = btn.dataset.filter;
+      ledgerPage = 1;
+      renderLedgerRows();
+    });
+  });
+  document.getElementById("ledgerPrevBtn")?.addEventListener("click", () => {
+    ledgerPage--;
+    renderLedgerRows();
+  });
+  document.getElementById("ledgerNextBtn")?.addEventListener("click", () => {
+    ledgerPage++;
+    renderLedgerRows();
+  });
+
   // ---------- View 2: Live Sandbox Presets & Parsers ----------
   const PRESETS = {
     clean: [
@@ -565,7 +719,7 @@
   sandboxEl.value = PRESETS.bp_swap;
   runAndRenderLive(parseDelimitedText(sandboxEl.value, "Sandbox Preset (BP Swap)"), "Sandbox Preset (BP Swap)");
 
-  document.querySelectorAll(".preset-btn").forEach((btn) => {
+  document.querySelectorAll(".preset-btn[data-preset]").forEach((btn) => {
     btn.addEventListener("click", () => {
       sandboxEl.value = PRESETS[btn.dataset.preset];
       runAndRenderLive(parseDelimitedText(sandboxEl.value, btn.textContent), btn.textContent);

@@ -14,17 +14,18 @@
     <header class="hero">
       <div class="badge-row">
         <span class="privacy-pill"><span class="dot-green"></span> Uses No AI at All · Zero Cloud Uploads · 100% Browser-Local Math</span>
-        <span class="edition-pill">Instant Browser Edition (v0.3.0 Benchmark)</span>
+        <span class="edition-pill">1,050-RCT All-of-Medicine Ledger · v0.4.0</span>
       </div>
       <h1>RCT Table Verifier</h1>
       <p class="hero-sub">
-        Deterministic arithmetic, confidence-interval, denominator, and physiological verification for clinical trial tables.
+        Deterministic arithmetic, confidence-interval, denominator, physiological, and ClinicalTrials.gov verification across clinical trials.
         Uses <strong>no AI at all when checking a study</strong> — your Word, Excel, CSV, or XML files never leave your device.
       </p>
       <div class="hero-links">
         <a class="btn btn-primary" href="https://github.com/Patentas6/rct-table-verifier" target="_blank" rel="noopener">GitHub Repository</a>
-        <a class="btn" href="https://github.com/Patentas6/rct-table-verifier/releases/tag/v0.3.0" target="_blank" rel="noopener">Download Desktop App / CLI (v0.3.0)</a>
+        <a class="btn" href="https://github.com/Patentas6/rct-table-verifier/releases/tag/v0.3.0" target="_blank" rel="noopener">Download Desktop App / CLI</a>
         <a class="btn" href="https://osf.io/preprints/metaarxiv/3yavx_v1" target="_blank" rel="noopener">MetaArXiv Preprint (279 RCTs)</a>
+        <button type="button" class="btn btn-emerald" id="jumpLedgerBtn">Explore 1,050-RCT Live Ledger &rarr;</button>
       </div>
     </header>
 
@@ -39,6 +40,7 @@
       <button type="button" class="tab-btn active" data-target="panelShowcase">Verified Real-Trial Showcase (6 RCTs)</button>
       <button type="button" class="tab-btn" data-target="panelChecker">Live In-Browser Checker (Zero Upload)</button>
       <button type="button" class="tab-btn" data-target="panelRegistry">Registration &amp; Outcome Integrity (279 RCTs)</button>
+      <button type="button" class="tab-btn" data-target="panelLedger">All-of-Medicine 1,000+ RCT Ledger</button>
     </nav>
 
     <!-- View 1: Verified Real-Trial Showcase -->
@@ -126,6 +128,49 @@
       <div class="card">
         <h2 style="margin:0 0 10px;font-size:1.1rem;">Notable Timestamped Examples From the 279-Trial Audit</h2>
         <div id="registryExamplesWrap"></div>
+      </div>
+    </section>
+
+    <!-- View 4: All-of-Medicine 1,000+ RCT Searchable Public Ledger -->
+    <section id="panelLedger" class="panel">
+      <div class="card" style="background:#f8fafc;border-color:#cbd5e1;padding:14px 18px;margin-bottom:16px;">
+        <strong>Automated Deterministic Screening Across 1,000+ Recent CC-BY/CC0 RCTs (2025–2026):</strong>
+        Table math flags require manual PDF verification; registry timing and results metrics reflect official ClinicalTrials.gov timestamps and do not imply misconduct.
+      </div>
+
+      <div class="kpi-grid" id="ledgerKpis">
+        <div class="kpi-card"><div class="kpi-val">Loading...</div><div class="kpi-lbl">Loading 1,000+ RCT Ledger</div></div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+          <h2 style="margin:0;font-size:1.12rem;">Searchable Public RCT Integrity Ledger</h2>
+          <span class="muted mono" id="ledgerMatchCount"></span>
+        </div>
+
+        <div class="pmc-row" style="margin-bottom:10px;">
+          <input type="text" id="ledgerSearchInput" placeholder="Search by PMCID, NCT ID, Journal, or Title (e.g., Lancet, NCT06, stroke, oncology)...">
+        </div>
+
+        <div class="preset-row" id="ledgerFilters">
+          <button type="button" class="ledger-filter-btn preset-btn active" data-filter="all">All</button>
+          <button type="button" class="ledger-filter-btn preset-btn" data-filter="hard_error">Hard Error Flags</button>
+          <button type="button" class="ledger-filter-btn preset-btn" data-filter="after_completion">After Completion Reg</button>
+          <button type="button" class="ledger-filter-btn preset-btn" data-filter="retrospective">Retrospective Reg</button>
+          <button type="button" class="ledger-filter-btn preset-btn" data-filter="overdue">Overdue Results &gt;12m</button>
+          <button type="button" class="ledger-filter-btn preset-btn" data-filter="late">Late Results &gt;395d</button>
+          <button type="button" class="ledger-filter-btn preset-btn" data-filter="po_missing">Outcome Missing in Paper</button>
+        </div>
+
+        <div class="table-scroll" id="ledgerTableWrap">
+          <p class="status-line" style="padding:12px;">Click this tab or wait a moment to load the 1,050-trial ledger...</p>
+        </div>
+
+        <div class="pager-bar">
+          <button type="button" class="btn" id="ledgerPrevBtn">&larr; Prev 50</button>
+          <span class="mono muted" id="ledgerPageInfo">Page 1</span>
+          <button type="button" class="btn" id="ledgerNextBtn">Next 50 &rarr;</button>
+        </div>
       </div>
     </section>
 

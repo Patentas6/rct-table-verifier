@@ -393,6 +393,29 @@ table.audit-table td.cell-soft_check {
 }
 
 .preset-btn:hover { background: #e2e8f0; }
+.ledger-filter-btn.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+.pager-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.mini-btn {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--primary);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.mini-btn:hover { background: var(--primary-soft); border-color: #93c5fd; }
 
 textarea#sandboxInput {
   width: 100%;
