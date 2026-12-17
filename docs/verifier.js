@@ -119,8 +119,7 @@
                   const dp = decimalsCount(m[2]);
                   const tol = 0.5 * Math.pow(10, -dp) + 0.15;
                   if (Math.abs(exactPct - repPct) > tol) {
-                    const impliedN = (repPct / 100) * N;
-                    if (exactPct > repPct + 1.5 && impliedN > nVal) {
+                    if (exactPct > repPct + tol) {
                       findings.push({
                         severity: "HARD_ERROR",
                         check_id: "n_pct_mismatch",
@@ -308,8 +307,8 @@
           }
         }
 
-        // Total mean & SD Law of Total Variance across 2+ arms + 1 Total column
-        if (totalCols.length === 1 && armCols.length >= 2) {
+        // Total mean & SD Law of Total Variance across 2+ arms + 1 Total column (continuous rows only, never n (%))
+        if (rowContinuous && totalCols.length === 1 && armCols.length >= 2 && !/\bn\s*\(\s*%\s*\)/i.test(rlLow)) {
           const tCol = totalCols[0];
           const tMS = String(row[tCol] || "").trim().match(MEAN_SD_RE);
           const armMS = armCols.map((c) => {
