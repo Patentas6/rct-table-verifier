@@ -1,6 +1,7 @@
 """Unit tests for headless desktop audit hook and offline Excel table exporter."""
 from __future__ import annotations
 
+import json
 from pathlib import Path
 import sys
 import tempfile
@@ -13,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from engine.desktop_app import run_audit_for_ui  # noqa: E402
+from engine.desktop_app import main as desktop_main, run_audit_for_ui  # noqa: E402
 from engine.export_tables import export_verified_workbook  # noqa: E402
 
 
@@ -79,6 +80,29 @@ class TestDesktopAndExcelExport(unittest.TestCase):
             audit = run_audit_for_ui(xlsx_in)
             self.assertEqual(1, audit.table_count)
             self.assertEqual([], [f for f in audit.findings if f.severity == "HARD_ERROR"])
+
+    def test_desktop_main_self_test_mode(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            td_path = Path(td)
+            doc_path = td_path / "self_test.docx"
+            out_json = td_path / "self_test_out.json"
+
+            doc = docx.Document()
+            tbl = doc.add_table(rows=3, cols=2)
+            tbl.cell(0, 0).text = "Variable"
+            tbl.cell(0, 1).text = "Arm A (n = 50)"
+            tbl.cell(1, 0).text = "Systolic BP (mmHg)"
+            tbl.cell(1, 1).text = "75 ± 8"
+            tbl.cell(2, 0).text = "Diastolic BP (mmHg)"
+            tbl.cell(2, 1).text = "125 ± 10"
+            doc.save(doc_path)
+
+            rc = desktop_main(["--self-test", str(doc_path), "--self-test-out", str(out_json)])
+            self.assertEqual(0, rc)
+            data = json.loads(out_json.read_text(encoding="utf-8"))
+            self.assertEqual(1, data["tables"])
+            self.assertGreaterEqual(data["hard_errors"], 1)
+            self.assertGreater(data["xlsx_bytes"], 1000)
 
 
 if __name__ == "__main__":

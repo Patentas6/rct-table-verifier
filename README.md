@@ -1,8 +1,8 @@
-# RCT Table Verifier (`v0.3.0`)
+# RCT Table Verifier (`v0.4.0`)
 
 **A 100% deterministic, zero-LLM pre-submission & literature verification engine for clinical trial tables (`.docx`, `.xlsx`, and JATS `.xml`) and ClinicalTrials.gov alignment.**
 
-> **Try it in your browser (Zero Upload / Zero AI):** **[Live Interactive Web Demo & Showcase (`patentas6.github.io/rct-table-verifier`)](https://patentas6.github.io/rct-table-verifier/)** — inspect `6` real verified RCT errors or drop your own `.docx`/`.xlsx`/`.xml` file checked 100% locally in browser memory.
+> **Try it in your browser (Zero Upload / Zero AI):** **[Live Interactive Web Demo & 1,050-RCT Ledger (`patentas6.github.io/rct-table-verifier`)](https://patentas6.github.io/rct-table-verifier/)** — or download the **[1-Click Windows App (`RCT_Table_Verifier.exe`, v0.4.0)](https://github.com/Patentas6/rct-table-verifier/releases/tag/v0.4.0)** (no Python setup required).
 
 Every single `HARD_ERROR` flag is grounded purely in exact arithmetic, interval rounding bounds (`±0.5 ULP`), classical test-family envelopes (`Student/Welch`, `Pearson/Yates/Fisher`, `Normal/t`), Law of Total Variance, Altman–Bland CI checks, physiological bounds, and `statcheck` — with **no generative AI or LLM inference inside the verification pipeline**.
 
@@ -23,7 +23,7 @@ Across three complete, non-overlapping Europe PMC `CC-BY`/`CC0` RCT cohorts (**`
 
 - **All-of-Medicine Live Public Ledger (`1,050` RCTs, `2025–2026`):** Deterministic screening across **`1,050` open-access RCTs (`3,757` tables across `421` journals & `1,040` unique NCTs)** ([allmed_1000_audit_report.md](corpus_allmed/allmed_1000_audit_report.md) · [CSV Ledger](corpus_allmed/allmed_1000_summary.csv)) — flagging **`197/1,050` (`18.8%`)** automated table `HARD_ERROR` papers, **`294/1,050` (`28.0%`)** non-prospective ClinicalTrials.gov registrations (`125` submitted after primary completion), and **`539`** overdue unreported trials (`>12` months), searchable live in Tab 4 of the [Web Demo](https://patentas6.github.io/rct-table-verifier/).
 - **Registration & Outcome Integrity (`279` RCTs):** Deterministic audit of registration timing (`74/279` = `26.5%` non-prospective, including `32` submitted after primary completion), FDAAA 12-month results timeliness (`34` late, `131` completed `>12m` without results), and registered-vs-posted primary outcomes ([corpus/registry_outcome_audit_report.md](corpus/registry_outcome_audit_report.md)) — also try the **Live NCT Integrity Checker** directly on the [Web Demo](https://patentas6.github.io/rct-table-verifier/).
-- **Unit Tests:** **`26 / 26` passing** (including registration timing, FDAAA timeliness, outcome alignment, offline desktop app & Excel workbook export, `.docx`/`.xlsx`/HTML pre-submission QC reports, Carlisle–Stouffer, GRIMMER, copy-paste duplication, and cross-specialty regressions).
+- **Unit Tests:** **`27 / 27` passing** (including headless `--self-test` verification inside the standalone Windows `.exe`, registration timing, FDAAA timeliness, outcome alignment, offline desktop app & Excel workbook export, `.docx`/`.xlsx`/HTML pre-submission QC reports, Carlisle–Stouffer, GRIMMER, copy-paste duplication, and cross-specialty regressions).
 - **Weekly Watchdog:** Automated weekly scanner ([engine/watchdog.py](engine/watchdog.py) + [.github/workflows/weekly_watchdog.yml](.github/workflows/weekly_watchdog.yml)) for newly published Europe PMC `CC-BY` RCTs.
 
 See the upgraded **`279`-trial** write-up in [corpus/preprint_meta_research_note.md](corpus/preprint_meta_research_note.md) and visual PDF/PMC evidence across [corpus/pdf_verification/](corpus/pdf_verification/) and [corpus_parkinsons/pdf_verification/](corpus_parkinsons/pdf_verification/).
@@ -46,8 +46,10 @@ pip install -e .
 python -m unittest discover -s engine/tests -v
 ```
 
-### 3. 1-Click Offline Desktop App & Verified Excel Export (No Terminal)
-Double-click **[Launch_RCT_Verifier.bat](Launch_RCT_Verifier.bat)** on Windows (or drag and drop a `.docx`, `.xlsx`, or `.xml` file onto it), or launch from Python on any OS:
+### 3. 1-Click Windows `.exe` & Offline Desktop App (No Terminal or Python Required)
+Download **[`RCT_Table_Verifier.exe` (`v0.4.0` Release)](https://github.com/Patentas6/rct-table-verifier/releases/tag/v0.4.0)** directly and double-click to audit `.docx`, `.xlsx`, or `.xml` files 100% offline with zero Python setup *(note: unsigned open-source Windows executables may trigger a Microsoft Defender SmartScreen prompt on first run; verify the `SHA-256` hash in `SHA256SUMS.txt` on the release page before launching)*.
+
+From source, you can also double-click **[Launch_RCT_Verifier.bat](Launch_RCT_Verifier.bat)** on Windows (or drag and drop a `.docx`, `.xlsx`, or `.xml` file onto it), or run from Python on any OS:
 ```bash
 python -m engine.desktop_app
 ```

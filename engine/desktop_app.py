@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 from collections import Counter
+import json
+import multiprocessing
 from pathlib import Path
 import sys
 import tempfile
@@ -198,9 +200,48 @@ def launch_desktop_app(initial_file: Path | None = None) -> int:
     return 0
 
 
+def run_self_test(input_path: Path, out_json: Path | None = None) -> dict[str, int | str]:
+    """Run headless verification + Excel export (usable inside a frozen --windowed .exe)."""
+    audit = run_audit_for_ui(input_path)
+    counts = Counter(f.severity for f in audit.findings)
+    with tempfile.TemporaryDirectory() as td:
+        xlsx_path = Path(td) / f"{input_path.stem}_verified_tables.xlsx"
+        export_verified_workbook(audit, xlsx_path)
+        xlsx_bytes = xlsx_path.stat().st_size
+    summary: dict[str, int | str] = {
+        "file": str(input_path),
+        "tables": audit.table_count,
+        "hard_errors": counts.get("HARD_ERROR", 0),
+        "soft_checks": counts.get("SOFT_CHECK", 0),
+        "ocr_warnings": counts.get("OCR_WARNING", 0),
+        "xlsx_bytes": xlsx_bytes,
+    }
+    if out_json is not None:
+        out_json.parent.mkdir(parents=True, exist_ok=True)
+        out_json.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    if sys.stdout is not None:
+        print(json.dumps(summary))
+    return summary
+
+
 def main(argv: list[str] | None = None) -> int:
-    args = sys.argv[1:] if argv is None else argv
-    init_path = Path(args[0]).expanduser().resolve() if args else None
+    import argparse
+
+    multiprocessing.freeze_support()
+    parser = argparse.ArgumentParser(description="RCT Table Verifier — 100% Offline Desktop QC")
+    parser.add_argument("input_path", nargs="?", default=None, help="Optional file to open in the GUI.")
+    parser.add_argument("--self-test", type=Path, default=None, help="Run headless verification + Excel export on a file and exit.")
+    parser.add_argument("--self-test-out", type=Path, default=None, help="Optional JSON output path for --self-test.")
+    ns = parser.parse_args(sys.argv[1:] if argv is None else argv)
+
+    if ns.self_test is not None:
+        test_path = ns.self_test.expanduser().resolve()
+        if not test_path.exists():
+            raise FileNotFoundError(f"Self-test file not found: {test_path}")
+        run_self_test(test_path, ns.self_test_out.expanduser().resolve() if ns.self_test_out else None)
+        return 0
+
+    init_path = Path(ns.input_path).expanduser().resolve() if ns.input_path else None
     return launch_desktop_app(init_path)
 
 
